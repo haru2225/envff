@@ -1,4 +1,4 @@
-"""NPT MD of a polymer melt with Foyer's OPLS-AA in OpenMM, for the comparison with the MD of the files soapff writes
+"""NPT MD of a polymer melt with Foyer's OPLS-AA in OpenMM, for the comparison with the MD of the files envff writes
 (md_lammps.py): the same start (md_prepare.py), 413 K and 1 bar.
 
     python md_openmm.py WORK PS P1 [P2 ...]       (foyer, openmm) -> WORK/openmm_<p>.csv (time ps, density g/cm3, T K)

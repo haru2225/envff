@@ -1,4 +1,4 @@
-# soapff library: ClayFF (Cygan, Liang, Kalinichev, J. Phys. Chem. B 108, 1255 (2004)), the default clay library of soapff.
+# envff library: ClayFF (Cygan, Liang, Kalinichev, J. Phys. Chem. B 108, 1255 (2004)), the default clay library of envff.
 #
 # Typed in the two steps of every library.  1. The bonds from the distance
 # and the bond length of each pair of elements ([bond_lengths] below: halfway between the longest bond and the shortest
@@ -19,7 +19,7 @@
 # 240 atoms of brucite give 3 rows).  The slabs (0.999) and the water and ion files (0.99) come after the crystals and add no
 # row but the ow and hw of water.data (the SOAP sees only the atoms within 4 bonds, so the atoms of a slab are those of its
 # crystal), and an ion (no bond) takes the type of its element, not of a row.  To add a mineral, make your own library:
-#     soapff.new_library("myclay", extends="clayff");  soapff.add_reference("myclay", "mymineral.data")
+#     envff.new_library("myclay", extends="clayff");  envff.add_reference("myclay", "mymineral.data")
 # (the data file of the mineral with its ClayFF types and charges, like the files in clayff/bulk/).
 
 [library]

@@ -1,6 +1,6 @@
 # Figures 3 and 6 of the paper
 
-Run from the root of the repository with soapff importable (`PYTHONPATH=src`).
+Run from the root of the repository with envff importable (`PYTHONPATH=src`).
 
 - `pca.py`: Fig. 3, the SOAP vectors of the O rows of the `clayff` table (Na montmorillonite) and of the `oplsaa` table (the
   O of the 88 references) on their first two principal components, coloured by type (the type is not used to find the
@@ -14,7 +14,7 @@ Run from the root of the repository with soapff importable (`PYTHONPATH=src`).
   - `oplsaa`: the 18 test structures of `../oplsaa/test` that are not MD frames.
 
 ```
-SOAPFF_CACHE=WORK/cache PYTHONPATH=src python examples/paper_figures/soap_params.py run clayff WORK   # also clayff_edge, oplsaa
+ENVFF_CACHE=WORK/cache PYTHONPATH=src python examples/paper_figures/soap_params.py run clayff WORK   # also clayff_edge, oplsaa
 python examples/paper_figures/soap_params.py summary WORK     # -> figdata/soap_params/results.json
 python examples/paper_figures/soap_params.py figure           # -> figs/soap_params.png
 ```

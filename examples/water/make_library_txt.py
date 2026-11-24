@@ -1,4 +1,4 @@
-"""The library files of soapff for TIP3P (tip3p.txt) and SPC/E (spce.txt) water with their ions, from the OpenMM force-field
+"""The library files of envff for TIP3P (tip3p.txt) and SPC/E (spce.txt) water with their ions, from the OpenMM force-field
 files amber14/tip3p.xml and amber14/spce.xml, and their references (a water box with NaCl, and each ion alone).
 
     python make_library_txt.py LIBDIR      (a Python with OpenMM)  ->  LIBDIR/tip3p.txt, LIBDIR/spce.txt, LIBDIR/tip3p/, LIBDIR/spce/
@@ -26,7 +26,7 @@ g = lambda x: f"{x:.10g}"
 
 
 def name_of(t):
-    """OpenMM type or class name -> soapff type name (OW, HW, the ion names)"""
+    """OpenMM type or class name -> envff type name (OW, HW, the ion names)"""
     if t.split("-")[0] in ("tip3p", "spce") and t.endswith("-O"):
         return "OW"
     if t.split("-")[0] in ("tip3p", "spce") and t.endswith("-H"):
@@ -99,7 +99,7 @@ H O 1.25
 
 
 def typed(ff, top, pos):
-    """symbols, positions (A), soapff type and charge of every atom, as OpenMM assigns them, with the template, atom name and
+    """symbols, positions (A), envff type and charge of every atom, as OpenMM assigns them, with the template, atom name and
     residue index for the reader"""
     data = ff._SystemData(top)
     tmpl = ff._matchAllResiduesToTemplates(data, top, {}, False)
@@ -113,7 +113,7 @@ def typed(ff, top, pos):
 
 def write_extxyz(path, d, comment=""):
     """extxyz without a cell: species, positions, fftype, ffcharge, the template / atom name / residue for the reader, and
-    the bonds (the 1-based ids of the bonded atoms, '-' for none) that soapff needs in a reference"""
+    the bonds (the 1-based ids of the bonded atoms, '-' for none) that envff needs in a reference"""
     n = len(d["symbols"])
     nbr = [[] for _ in range(n)]
     for i, j in d["bonds"]:
@@ -159,7 +159,7 @@ for model, xml, title, refs in (
     files = water_refs(model, ff, os.path.join(OUT, model))
     T, B, A = tables(xml)
     with open(os.path.join(OUT, f"{model}.txt"), "w") as f:
-        f.write(f"""# soapff library: {title}.
+        f.write(f"""# envff library: {title}.
 # Parameters converted from OpenMM {mm.__version__} (amber14/{xml}) by examples/water/make_library_txt.py.
 # The water is rigid: system.settings ends with fix shake on the O-H bonds and the H-O-H angle (in a minimisation LAMMPS
 # turns the constraints into stiff restraints).  The force constants below are used without it (System.commands(rigid=False)).

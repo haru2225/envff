@@ -8,10 +8,10 @@ two polymer chains in its interlayer (packmol), and the right types and charges 
   the clayff library has one montmorillonite (Mg in 1 of 8 octahedral sites) and tetrahedral Al only in micas (1 in 4).
 - the interlayer: 22 A between the O planes, with as many Na+ as substitutions, two chains of chains/PEO or chains/PVA and
   water at about 1 g/cm3 (packmol, periodic in x and y).
-- the right answer: the mineral, the ClayFF type of the bond-graph rule of ClayFF (soapff_cui.core.rule_types) with the
+- the right answer: the mineral, the ClayFF type of the bond-graph rule of ClayFF (envff_cui.core.rule_types) with the
   charges of ClayFF Table 1; the water ow/hw (-0.82, +0.41), Na+ (+1); the chains, Foyer's (chains.py).
 
-    python build.py        (soapff)  ->  structures/{PEO,PVA}_start.extxyz (fftype, ffcharge: the right answer)"""
+    python build.py        (envff)  ->  structures/{PEO,PVA}_start.extxyz (fftype, ffcharge: the right answer)"""
 import os
 import subprocess
 import tempfile
@@ -20,10 +20,10 @@ import numpy as np
 from ase import Atoms
 from ase.io import read, write
 
-from soapff_cui import core
+from envff_cui import core
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LIB = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff")
+LIB = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff")
 GAP = 22.0                   # A between the O planes of the interlayer
 SYSTEMS = {"PEO": dict(kind="oct", n=16, dmin=5.0, seed=1), "PVA": dict(kind="tet", n=18, dmin=4.0, seed=2)}
 WATER = 0.0334               # molecules per A3 (1 g/cm3)

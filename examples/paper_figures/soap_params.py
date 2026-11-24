@@ -11,11 +11,11 @@ bundled one with this [soap] (its SOAP table computed again), and the static tes
   oplsaa       the 18 test structures of examples/oplsaa/test that are not MD frames (the chains, the copolymers and the
                amorphous cells); the answer: the types and charges of Foyer (fftype, ffcharge)
 
-For each: the atoms with another type or charge than the answer, the atoms below the threshold 0.9 (soapff.build would stop),
+For each: the atoms with another type or charge than the answer, the atoms below the threshold 0.9 (envff.build would stop),
 the lowest similarity and the smallest margin (the similarity of the chosen row minus that of the most similar row with
 another type or charge).
 
-    SOAPFF_CACHE=WORK/cache PYTHONPATH=src python examples/paper_figures/soap_params.py run GROUP WORK   (GROUP: clayff, clayff_edge, oplsaa)
+    ENVFF_CACHE=WORK/cache PYTHONPATH=src python examples/paper_figures/soap_params.py run GROUP WORK   (GROUP: clayff, clayff_edge, oplsaa)
     python examples/paper_figures/soap_params.py summary WORK      -> figdata/soap_params/results.json
     python examples/paper_figures/soap_params.py figure          -> figs/soap_params.png (Fig. 7 of the paper)"""
 import glob
@@ -63,8 +63,8 @@ def structures(group):
 def library(group, name, soap, work):
     if name == "default":
         return group
-    import soapff
-    s = dict(soapff.load_library(group).soap, **soap)
+    import envff
+    s = dict(envff.load_library(group).soap, **soap)
     tag = name.replace("=", "")
     path = os.path.join(work, "libs", f"{group}_{tag}.txt")
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -74,7 +74,7 @@ def library(group, name, soap, work):
 
 
 def run(group, work):
-    import soapff
+    import envff
     quiet = lambda *a: None                                                                  # noqa: E731
     out = os.path.join(work, "out", group)
     os.makedirs(out, exist_ok=True)
@@ -89,7 +89,7 @@ def run(group, work):
             continue
         lib = library(group, name, soap, work)
         t0 = time.time()
-        soapff.load_library(lib).table_path(log=quiet)
+        envff.load_library(lib).table_path(log=quiet)
         res = dict(setting=name, soap=soap, table_seconds=round(time.time() - t0, 1), structures={})
         atoms_out = {}
         t1 = time.time()
@@ -97,8 +97,8 @@ def run(group, work):
             d = os.path.join(work, "tmp", group)
             shutil.rmtree(d, ignore_errors=True)
             try:
-                s = soapff.build(lib, src, d, strict=False, log=quiet)
-            except soapff.TypingError as e:            # an atom without a type, or a force-field term without parameters
+                s = envff.build(lib, src, d, strict=False, log=quiet)
+            except envff.TypingError as e:            # an atom without a type, or a force-field term without parameters
                 n = len(ft) if ft is not None else len(answer[sname][0])
                 res["structures"][sname] = dict(atoms=n, wrong_type=0, wrong_charge=0, below_threshold=0,
                                                 min_similarity=np.nan, min_margin=None, other_stops=[str(e)[:300]],
@@ -176,7 +176,7 @@ def summary(work):
 
 def figure():
     """figs/soap_params.png: against each SOAP setting, the atoms typed otherwise than the answer (top) and the structures on
-    which soapff.build stops (bottom: an atom below the threshold, bonds that do not fit the type, or a molecule whose charge is
+    which envff.build stops (bottom: an atom below the threshold, bonds that do not fit the type, or a molecule whose charge is
     not a whole number)"""
     import matplotlib
     matplotlib.use("Agg")
@@ -219,7 +219,7 @@ def figure():
                 ax.set_xticks(xs)
                 ax.set_xlabel(xlab[key])
     AX[0, 0].set_ylabel("atoms with\nanother type")
-    AX[1, 0].set_ylabel("structures on which\nsoapff stops")
+    AX[1, 0].set_ylabel("structures on which\nenvff stops")
     AX[0, 1].text(BASE["n_max"], 28, "the libraries", ha="center", va="center", fontsize=7.5, color="#666",
                   bbox=dict(fc="white", ec="none", pad=0.5))
     h, l_ = AX[0, 0].get_legend_handles_labels()

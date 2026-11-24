@@ -1,11 +1,11 @@
 """The 16 clayff test structures in the reference arrangement (the 10 (001) slabs with water and the 6 water shapes) ->
-IN/NAME.npz (elements, positions, cell, soapff's types) and IN/NAME.txt, the input of run_atom.m: line 1 Box_dim
+IN/NAME.npz (elements, positions, cell, envff's types) and IN/NAME.txt, the input of run_atom.m: line 1 Box_dim
 (GROMACS order, Angstrom), then one atom per line: molid resname type x y z.  As in a .gro file of a solvated clay, the
 mineral is one molecule (MIN, element names), and each water molecule (SOL: Ow Hw Hw) and each ion (ION) its own.
-usage (soapff's Python): python dump_clay.py IN"""
+usage (envff's Python): python dump_clay.py IN"""
 import glob, os, sys
 import numpy as np
-from soapff_cui import core
+from envff_cui import core
 EX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = sys.argv[1]
 IONS = {"Na", "K", "Cs", "Ca", "Ba", "Cl"}

@@ -1,4 +1,4 @@
-"""The MD of the 2-layer Na-montmorillonite hydrate (../initial.xyz, 1,554 atoms; the force field built by soapff with the
+"""The MD of the 2-layer Na-montmorillonite hydrate (../initial.xyz, 1,554 atoms; the force field built by envff with the
 bundled clayff library: ClayFF + flexible SPC water), written in LAMMPS and run with its Python module
 (pip install "lammps[mpi]"), or with an lmp executable (--lmp).  ../initial.xyz -> start/: minimisation, 10 ps NVT
 relaxation, 10 ps NVT, 100 ps NPT along z (1 atm), 300 K, 0.5 fs (../../clay_md.py), trajectory every 10 ps, compute msd of
@@ -13,7 +13,7 @@ import os
 import subprocess
 import sys
 
-import soapff
+import envff
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", ".."))           # clay_md.py
@@ -42,7 +42,7 @@ def execute(s, force_field, commands, lmp_cmd=None):
 
 
 def start(lmp_cmd=None):
-    s = soapff.build("clayff", os.path.join(HERE, "..", "initial.xyz"), START)
+    s = envff.build("clayff", os.path.join(HERE, "..", "initial.xyz"), START)
     execute(s, s.commands(), clay_md.minimize() + clay_md.md(s, timestep_fs=TIMESTEP_FS, **START_MD), lmp_cmd)
 
 

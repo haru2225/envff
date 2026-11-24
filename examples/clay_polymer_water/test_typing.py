@@ -1,7 +1,7 @@
 """The typing of the clay + polymer + water tests with clayff_oplsaa: the start structures (structures/*_start.extxyz), from
 the elements, positions and cell alone, compared with the right answer of build.py.
 
-    python test_typing.py      (soapff)  ->  results/typing.json"""
+    python test_typing.py      (envff)  ->  results/typing.json"""
 import json
 import os
 import tempfile
@@ -9,10 +9,10 @@ import tempfile
 import numpy as np
 from ase.io import read
 
-import soapff
+import envff
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CLAYFF = set(soapff.library.load("clayff_oplsaa").types) - set(soapff.library.load("oplsaa").types)   # mineral, water, ions
+CLAYFF = set(envff.library.load("clayff_oplsaa").types) - set(envff.library.load("oplsaa").types)   # mineral, water, ions
 
 
 def score(at, s, truth_t, truth_q):
@@ -36,7 +36,7 @@ def main():
         start = read(os.path.join(HERE, "structures", f"{name}_start.extxyz"))
         T, Q = start.arrays["fftype"], start.arrays["ffcharge"]
         with tempfile.TemporaryDirectory() as d:
-            s = soapff.build("clayff_oplsaa", start, os.path.join(d, "start"), log=lambda *a: None)
+            s = envff.build("clayff_oplsaa", start, os.path.join(d, "start"), log=lambda *a: None)
             res[name] = score(start, s, T, Q)
         v = res[name]
         print(name, v["atoms"], "wrong", v["wrong"], "min similarity",

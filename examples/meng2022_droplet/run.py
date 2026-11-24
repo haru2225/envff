@@ -1,14 +1,14 @@
 """The initial structure of Meng et al., Appl. Clay Sci. 224, 106513 (2022): a NaCl droplet on montmorillonite (0 0 1)
 (their Droplet-1: 9171 water, 112 Na+ and 112 Cl-, 3.83 wt%, diameter ~80 A, ~5 A above the surface, box 209.2 x 217.4 x 201 A)
-made with soapff (paper: test (6) and Fig. "Meng"): the (0 0 1) slab of dry Na montmorillonite (the bulk reference of the
-clayff library, src/soapff/libraries/clayff/bulk/; pymatgen, the vacuum above it) with c set to 201 A, repeated 20 x 12
+made with envff (paper: test (6) and Fig. "Meng"): the (0 0 1) slab of dry Na montmorillonite (the bulk reference of the
+clayff library, src/envff/libraries/clayff/bulk/; pymatgen, the vacuum above it) with c set to 201 A, repeated 20 x 12
 (206.9 x 215.5 A); water, Na+ and Cl- inside one sphere (packmol: inside sphere) holding 9171 molecules at 1 g/cm3 (radius
-40.3 A), its bottom 5 A above the surface; the force field (soapff.build("clayff", ...)), compared with the right answer
-(the ClayFF types of the bond-graph rule and Table 1 charges, soapff_cui.core.clayff_answer).  The structure is large
+40.3 A), its bottom 5 A above the surface; the force field (envff.build("clayff", ...)), compared with the right answer
+(the ClayFF types of the bond-graph rule and Table 1 charges, envff_cui.core.clayff_answer).  The structure is large
 (105,977 atoms); packmol's xyz files are written but not kept in the repository.  A structure.extxyz kept is used again.
 
-    python run.py      (with a Python where soapff is installed; packmol must be installed; ~5 minutes)
-                       ->  paper/ (structure.extxyz; soapff's system.data, system.settings, charges.csv, report.json;
+    python run.py      (with a Python where envff is installed; packmol must be installed; ~5 minutes)
+                       ->  paper/ (structure.extxyz; envff's system.data, system.settings, charges.csv, report.json;
                            packmol/), results.json"""
 import json
 import os
@@ -18,11 +18,11 @@ import time
 import ase.io
 import numpy as np
 
-import soapff
-from soapff_cui import core, surfaces, water as W
+import envff
+from envff_cui import core, surfaces, water as W
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REFS = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff", "bulk")
+REFS = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff", "bulk")
 N_WATER, N_SALT, GAP = 9171, 112, 5.0
 
 
@@ -54,13 +54,13 @@ def build():
 
 
 def typed(f):
-    """soapff.build("clayff") of the structure, against the right answer"""
+    """envff.build("clayff") of the structure, against the right answer"""
     t0 = time.time()
     st = core.read_structure(f)
-    s = soapff.build("clayff", f, os.path.dirname(f), log=lambda *a: None)
+    s = envff.build("clayff", f, os.path.dirname(f), log=lambda *a: None)
     a_t, a_q = core.clayff_answer(st)
     return dict(**core.score(s.types, s.charges, a_t, a_q), min_similarity=round(s.report["min_similarity_soap"], 4),
-                charge_sum=round(s.report["charge_sum"], 4), seconds_soapff=round(time.time() - t0))
+                charge_sum=round(s.report["charge_sum"], 4), seconds_envff=round(time.time() - t0))
 
 
 if __name__ == "__main__":

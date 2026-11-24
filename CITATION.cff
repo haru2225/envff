@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use soapff, please cite it as below."
-title: "soapff: atom typing and force-field distribution with reference structures"
+message: "If you use envff, please cite it as below."
+title: "envff: atom typing and force-field distribution with reference structures"
 authors:
   - family-names: Kono
     given-names: Haruto
     affiliation: Tohoku University
-version: 1.0.1
-date-released: 2026-11-21
+version: 2.0.0
+date-released: 2026-11-24
 license: MIT
-repository-code: "https://github.com/haru2225/soapff"
+repository-code: "https://github.com/haru2225/envff"

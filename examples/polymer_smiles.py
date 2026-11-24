@@ -1,8 +1,8 @@
 """A polymer from its SMILES in a few lines: a PMMA 10-mer (H at both ends) made in 3D with hydrogens by RDKit, its OPLS-AA
-force field from soapff (library oplsaa), and MD at 413 K in LAMMPS (its Python module).  The SMILES gives only the
-elements and the positions to soapff: no types, charges or bond orders are taken from RDKit.
+force field from envff (library oplsaa), and MD at 413 K in LAMMPS (its Python module).  The SMILES gives only the
+elements and the positions to envff: no types, charges or bond orders are taken from RDKit.
 
-    python examples/polymer_smiles.py [ps]        (soapff, pip install rdkit "lammps[mpi]"; default 100 ps)"""
+    python examples/polymer_smiles.py [ps]        (envff, pip install rdkit "lammps[mpi]"; default 100 ps)"""
 import sys
 
 from ase import Atoms
@@ -10,7 +10,7 @@ from lammps import lammps
 from rdkit import Chem
 from rdkit.Chem import AllChem
 
-import soapff
+import envff
 
 ps = float(sys.argv[1]) if len(sys.argv) > 1 else 100.0
 
@@ -21,7 +21,7 @@ AllChem.MMFFOptimizeMolecule(mol)
 chain = Atoms([a.GetSymbol() for a in mol.GetAtoms()], positions=mol.GetConformer().GetPositions())
 
 # the force field: no cell, so the chain is put in a periodic box with 10 A of padding
-pmma = soapff.build("oplsaa", chain, "polymer_smiles_out")
+pmma = envff.build("oplsaa", chain, "polymer_smiles_out")
 print(pmma.report["molecule_kinds"], pmma.report["terms"])
 for row in pmma.table()[:6]:                               # charges.csv: the type, charge and similarity of every atom
     print(row["element"], row["type"], row["charge"], row["similarity_soap"])

@@ -2,11 +2,11 @@
 packmol and minimised; these frames are melts at 413 K and 1 bar, after md_prepare.py (OpenMM, 350 ps) and the NPT MD of
 md_lammps.py (LAMMPS, one frame every 10 ps in WORK/lammps_<p>/traj.lammpstrj).
 
-    python test_frames.py WORK results/frames.json P1 [P2 ...]     (soapff)  ->  also WORK/frames_<p>.npz (every atom)
+    python test_frames.py WORK results/frames.json P1 [P2 ...]     (envff)  ->  also WORK/frames_<p>.npz (every atom)
 
-Each frame (elements, coordinates and the box only) is given to soapff.build(oplsaa); its types and charges are compared with
+Each frame (elements, coordinates and the box only) is given to envff.build(oplsaa); its types and charges are compared with
 those Foyer gave the start, and its bonds (made from the types) with Foyer's bonds of the start (WORK/start_<p>.json) (WORK/start_<p>.extxyz: the atoms keep their order in the data file and in the dump).  Each frame is
-typed with strict=False, and whether soapff would have stopped on it (an atom below the threshold, a molecule whose charge is
+typed with strict=False, and whether envff would have stopped on it (an atom below the threshold, a molecule whose charge is
 not a whole number, an atom with no bond) is recorded: a frame with wrong atoms that does not stop is a force field written
 with errors."""
 import json
@@ -19,7 +19,7 @@ import ase.io
 import numpy as np
 from ase import Atoms
 
-import soapff
+import envff
 
 W, OUT = os.path.abspath(sys.argv[1]), sys.argv[2]
 res = {}
@@ -42,8 +42,8 @@ for p in sys.argv[3:]:
         at = Atoms(fr.get_chemical_symbols(), positions=fr.positions, cell=fr.cell, pbc=True)
         with tempfile.TemporaryDirectory(dir=W) as d:
             try:
-                s = soapff.build("oplsaa", at, d, strict=False, log=lambda *a: None)
-            except soapff.TypingError as e:                  # stops even with strict=False (an atom with no bond)
+                s = envff.build("oplsaa", at, d, strict=False, log=lambda *a: None)
+            except envff.TypingError as e:                  # stops even with strict=False (an atom with no bond)
                 per.append(dict(frame=k, wrong=None, stops=True, error=str(e)[:300]))
                 continue
             tab = s.table()

@@ -1,4 +1,4 @@
-"""The melt densities at 413 K and 1 bar of the NPT MD with the files soapff writes (LAMMPS, md_lammps.py) and with Foyer's
+"""The melt densities at 413 K and 1 bar of the NPT MD with the files envff writes (LAMMPS, md_lammps.py) and with Foyer's
 OPLS-AA (OpenMM, md_openmm.py), and the measured densities of Fetters et al. (1994).
 
     python md_density.py WORK SKIP_PS results/md_density.json P1 [P2 ...]

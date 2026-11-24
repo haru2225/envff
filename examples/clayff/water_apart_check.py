@@ -1,19 +1,19 @@
-"""The water molecules taken apart in step 1 (paper: "水との界面"): soapff bonds two atoms nearer than the bond length of their
-elements and then takes the water molecules (an O bonded to two H only) apart from the rest (soapff.molecular.water_apart),
+"""The water molecules taken apart in step 1 (paper: "水との界面"): envff bonds two atoms nearer than the bond length of their
+elements and then takes the water molecules (an O bonded to two H only) apart from the rest (envff.molecular.water_apart),
 so that a water O nearer than the Al-O or Mg-O bond length to an edge Al or Mg is not bonded to it.  This script runs step 1
 on the clay test structures with water and counts the bonds between water and the rest that are taken out: the packmol
 interfaces and shapes, the NaCl droplet, the last frames of the MD with water (water_md_frames.py) and the edge particle with a
 water film.  None is taken out in any of them (the water O stay farther from the cations than the bond lengths), so their types
-are those of soapff before the water was taken apart.  The nano-gouge (../nanogouge/typing_test.py) is the case where they are.
+are those of envff before the water was taken apart.  The nano-gouge (../nanogouge/typing_test.py) is the case where they are.
 
-    python water_apart_check.py          (soapff)  ->  ../results/clayff_water_apart_check.json"""
+    python water_apart_check.py          (envff)  ->  ../results/clayff_water_apart_check.json"""
 import glob
 import json
 import os
 
-from soapff import library
-from soapff import molecular as M
-from soapff_cui import core
+from envff import library
+from envff import molecular as M
+from envff_cui import core
 
 EX = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(EX, "results", "clayff_water_apart_check.json")

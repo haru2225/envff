@@ -11,9 +11,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-import soapff  # noqa: E402
-from soapff import molecular as M  # noqa: E402
-from soapff_cui import core  # noqa: E402
+import envff  # noqa: E402
+from envff import molecular as M  # noqa: E402
+from envff_cui import core  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUTD = os.path.join(HERE, "figdata", "pca")
@@ -28,7 +28,7 @@ def pca(X):
 
 
 num = {}
-lib = soapff.load_library("clayff")
+lib = envff.load_library("clayff")
 T = M.load_table(lib.table_path(log=lambda *a: None))
 org = np.array([str(x).split(":")[0] for x in T["label"]])
 o = (T["element"] == "O") & (np.char.find(org, "montmorillonite") >= 0)
@@ -37,7 +37,7 @@ t1 = np.array([core.TYPE_ALIAS.get(str(x), str(x)) for x in T["type"][o]])
 num["clayff"] = dict(o_rows=int(o.sum()), explained=[round(float(v), 3) for v in v1[:2]],
                      rows_per_type={t: int((t1 == t).sum()) for t in sorted(set(t1))})
 
-lib = soapff.load_library("oplsaa")
+lib = envff.load_library("oplsaa")
 T = np.load(lib.table_path(log=lambda *a: None), allow_pickle=True)
 o = T["element"].astype(str) == "O"
 P2, v2 = pca(T["X"][o].astype(np.float64))

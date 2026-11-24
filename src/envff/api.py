@@ -1,4 +1,4 @@
-"""soapff.build(library, structure): a structure file of any format in, the force field of the library for LAMMPS out
+"""envff.build(library, structure): a structure file of any format in, the force field of the library for LAMMPS out
 (system.data, system.settings).  What is done with it (minimisation, MD, ...) is written in LAMMPS, e.g. with its Python
 module:  lmp = lammps(); lmp.commands_list(system.commands()); lmp.command("fix 1 all npt ...")."""
 import collections
@@ -18,12 +18,12 @@ def read_structure(path, **ase_kwargs):
     xsf, ...; ase_kwargs go to ase.io.read, e.g. format= or index=) and LAMMPS data files (.data, .lmp, .lammps; elements from
     the type names in the comments of Masses, else from the masses)"""
     if not isinstance(path, (str, os.PathLike)):
-        raise TypeError("give the path of a structure file (or pass an ase.Atoms to soapff.build)")
+        raise TypeError("give the path of a structure file (or pass an ase.Atoms to envff.build)")
     path = os.fspath(path)
     if not os.path.isfile(path):
         raise FileNotFoundError(path)
     if path.endswith((".data", ".lmp", ".lammps")) or ".data" in os.path.basename(path) and not ase_kwargs:
-        from soapff_cui.core import read_lammps_data
+        from envff_cui.core import read_lammps_data
         return read_lammps_data(path)[0]
     import ase.io
     at = ase.io.read(path, **ase_kwargs)
@@ -50,7 +50,7 @@ def boxed(at, padding=10.0):
 
 # ------------------------------------------------------------------------------------------------- the result
 class System:
-    """an output folder of soapff: system.data, system.settings (the force field for LAMMPS), charges.csv, report.json"""
+    """an output folder of envff: system.data, system.settings (the force field for LAMMPS), charges.csv, report.json"""
 
     def __init__(self, out_dir, report=None, atoms=None):
         self.out_dir = os.path.abspath(out_dir)
@@ -59,7 +59,7 @@ class System:
 
     def __repr__(self):
         r = self.report
-        return (f"<soapff System {r.get('library_name', os.path.basename(str(r.get('library', ''))))}: {r.get('atoms')} atoms, "
+        return (f"<envff System {r.get('library_name', os.path.basename(str(r.get('library', ''))))}: {r.get('atoms')} atoms, "
                 f"net charge {r.get('charge_sum', 0.0):+.4f} e, {self.out_dir}>")
 
     @property
@@ -117,28 +117,28 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
           reserve_water=False, log=print):
     """type every atom of `structure` with `library` and write its force field for LAMMPS.
 
-    library    a library name (soapff.libraries() lists them: clayff, clayff_edge, oplsaa, clayff_oplsaa, tip3p, spce, ...)
+    library    a library name (envff.libraries() lists them: clayff, clayff_edge, oplsaa, clayff_oplsaa, tip3p, spce, ...)
                or the path of a library .txt file
     structure  a structure file of any format ASE reads (cif, xyz, extxyz, pdb, POSCAR, ...) or a LAMMPS data file, or an
                ase.Atoms
-    out_dir    the output folder (default: <structure name>_soapff in the current folder): system.data, system.settings,
+    out_dir    the output folder (default: <structure name>_envff in the current folder): system.data, system.settings,
                charges.csv, report.json
     cutoff     the cutoff of LJ and of the real-space Coulomb (A; default: the library's)
     kspace     the long-range Coulomb, e.g. "pppm 1.0e-5" (default: the library's; MSM or slab are chosen for non-periodic
                boundaries)
     boundary   the LAMMPS boundary, e.g. "p p f" (along a non-periodic axis the widest empty gap is moved to the box faces)
-    strict     stop (soapff.TypingError) when an atom is not in the library (its environment has no counterpart in the
+    strict     stop (envff.TypingError) when an atom is not in the library (its environment has no counterpart in the
                references) instead of writing the force field with the nearest reference
     padding    a structure without a cell (xyz, pdb without CRYST1) is put in a box this much larger (A)
     reserve_water  also write the water types of the library (the O and H of the water molecules of its references), their
                bond and angle types and room for their bonds, so that water can be added in LAMMPS (e.g. a swelling curve)
-    Returns a soapff.System: its commands() are the force field for the LAMMPS Python module (lmp.commands_list), and its
+    Returns a envff.System: its commands() are the force field for the LAMMPS Python module (lmp.commands_list), and its
     folder holds the same as files (include system.settings in a LAMMPS input).  Minimisation, MD and analysis are not
-    soapff's: they are written in LAMMPS."""
+    envff's: they are written in LAMMPS."""
     lib = _library.load(library)
     if out_dir is None:
         stem = os.path.splitext(os.path.basename(os.fspath(structure)))[0] if isinstance(structure, (str, os.PathLike)) else "structure"
-        out_dir = f"{stem}_soapff"
+        out_dir = f"{stem}_envff"
     out_dir = os.path.abspath(out_dir)
     os.makedirs(out_dir, exist_ok=True)
     from . import lammps as W
@@ -183,7 +183,7 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
             return f"SOAP similarity {res['sim1'][i]:.3f} < {thr} (nearest {res['label'][i]})"
         detail = "; ".join(f"{el[i]}{i + 1}: {why(i)}" for i in idx[:8]) + (" ..." if len(idx) > 8 else "")
         msg = (f"{len(idx)} atoms are not in the library {lib.name}: {detail}.  Add a reference structure with these "
-               f"environments to the library (soapff.add_reference), or check the structure (missing hydrogens, overlapping "
+               f"environments to the library (envff.add_reference), or check the structure (missing hydrogens, overlapping "
                f"molecules, close contacts)")
         if strict:
             raise M.TypingError(msg)
@@ -223,7 +223,7 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
         msg = (f"{len(odd)} molecules have a charge that is not a whole number, so atoms in them are mistyped: "
                + "; ".join(f"molecule {k + 1} ({int((mol == k).sum())} atoms) charge {qm[k]:+.4f} e, smallest margins: "
                            f"{suspects(k)}" for k in odd[:3]) + (" ..." if len(odd) > 3 else "")
-               + ".  Add a reference structure with these environments to the library (soapff.add_reference)")
+               + ".  Add a reference structure with these environments to the library (envff.add_reference)")
         if strict:
             raise M.TypingError(msg)
         warn.append(msg)
@@ -287,20 +287,20 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
 
 # ------------------------------------------------------------------------------------------------- user libraries
 def user_library_dir():
-    d = os.path.join(os.path.expanduser("~"), ".soapff", "libraries")
+    d = os.path.join(os.path.expanduser("~"), ".envff", "libraries")
     os.makedirs(d, exist_ok=True)
     return d
 
 
 def new_library(name, extends=None, folder=None, reference=""):
-    """write a library file NAME.txt (in ~/.soapff/libraries unless `folder`): extends=BASE starts from a library (its
+    """write a library file NAME.txt (in ~/.envff/libraries unless `folder`): extends=BASE starts from a library (its
     references and parameters), to which references and parameter rows are added; returns its path"""
     folder = folder or user_library_dir()
     os.makedirs(folder, exist_ok=True)
     path = os.path.join(folder, name + ".txt")
     if os.path.exists(path):
         raise FileExistsError(path)
-    L = [f"# soapff library {name}", "[library]", f"name      = {name}", f"reference = {reference}"]
+    L = [f"# envff library {name}", "[library]", f"name      = {name}", f"reference = {reference}"]
     L += [f"extends   = {extends}"] if extends else []
     L += [""]
     if not extends:
@@ -325,14 +325,14 @@ def new_library(name, extends=None, folder=None, reference=""):
 
 def add_reference(library, structure, types=None, charges=None, bonds=None, name=None, prune=None):
     """add a reference structure to a library file (never to a bundled one: make your own with
-    soapff.new_library(name, extends=...)).  structure: a file that already carries the types, charges and bonds (extxyz with
+    envff.new_library(name, extends=...)).  structure: a file that already carries the types, charges and bonds (extxyz with
     fftype / ffcharge / bonds, or a LAMMPS data file with type names and Bonds), or an ase.Atoms / any structure file with
     `types`, `charges` and `bonds` (the bonded pairs, 0-based atom indices) given.
     The file is copied (or written) next to the library, in <library>_refs/, and listed in [references].  Returns its path."""
     path = _library.find(os.fspath(library) if not isinstance(library, _library.Library) else library.path)
     if os.path.commonpath([path, _library.BUNDLED]) == _library.BUNDLED:
-        raise PermissionError(f"{path} is bundled with soapff: make your own library with "
-                              f"soapff.new_library('mine', extends='{os.path.basename(path)[:-4]}') and add the reference to it")
+        raise PermissionError(f"{path} is bundled with envff: make your own library with "
+                              f"envff.new_library('mine', extends='{os.path.basename(path)[:-4]}') and add the reference to it")
     lib_dir = os.path.join(os.path.dirname(path), os.path.basename(path)[:-4] + "_refs")
     os.makedirs(lib_dir, exist_ok=True)
     if types is None:

@@ -1,4 +1,4 @@
-"""soapff in a few lines.  soapff types every atom of a structure file with a library and writes the force field for
+"""envff in a few lines.  envff types every atom of a structure file with a library and writes the force field for
 LAMMPS; what is done with it (minimisation, MD) is written in LAMMPS, here with its Python module.
 
     python examples/quickstart.py [--run]        (from the root of the repository; --run needs pip install "lammps[mpi]")"""
@@ -7,24 +7,24 @@ import sys
 
 import ase.io
 
-import soapff
+import envff
 
-for lib in soapff.libraries():                        # the libraries that can be given by name
+for lib in envff.libraries():                        # the libraries that can be given by name
     print(f"{lib['name']:14s} {lib['reference'][:90]}")
 
 # ClayFF: kaolinite with water on its basal plane (any format ASE reads: here extxyz; cif, POSCAR, xyz with a cell, ... alike)
-clay = soapff.build("clayff", "examples/clayff/kaolinite_water.extxyz", "quickstart_out/kaolinite_water")
+clay = envff.build("clayff", "examples/clayff/kaolinite_water.extxyz", "quickstart_out/kaolinite_water")
 print(clay, clay.type_names)
 
 # a PMMA chain from a plain xyz file (elements and positions only, no cell -> put in a box with 10 A of padding)
 os.makedirs("quickstart_out", exist_ok=True)
 ase.io.write("quickstart_out/pmma.xyz", ase.io.read("examples/oplsaa/test/chain_PMMA.extxyz"), format="xyz")
-pmma = soapff.build("oplsaa", "quickstart_out/pmma.xyz", "quickstart_out/pmma")
+pmma = envff.build("oplsaa", "quickstart_out/pmma.xyz", "quickstart_out/pmma")
 print(pmma, pmma.report["terms"], pmma.report["molecule_kinds"])
 print(pmma.table()[:3])                                # charges.csv: id, element, type, charge, molecule, similarities, ...
 
 # a polyethylene melt: 9 chains of C100 in a periodic box, equilibrated at 413 K (examples/oplsaa/md_prepare.py)
-pe = soapff.build("oplsaa", "examples/oplsaa/md/start_PE.extxyz", "quickstart_out/pe")
+pe = envff.build("oplsaa", "examples/oplsaa/md/start_PE.extxyz", "quickstart_out/pe")
 print(pe, pe.types[:3], pe.charges[:3])
 print(pe.commands()[:6], "...")                        # the force field as LAMMPS commands (system.settings)
 

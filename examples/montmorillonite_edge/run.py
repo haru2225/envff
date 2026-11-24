@@ -1,9 +1,9 @@
 """The optional library "Montmorillonite edge (Underwood & Bourg 2020)" on the montmorillonite particle with edges on every
 side (paper: test (7)).  The particle files are the references of the clayff_edge library,
-src/soapff/libraries/clayff/edge/ (clay_montmorillonite.data, .settings and clay_montmorillonite_2.data, the particle twice
+src/envff/libraries/clayff/edge/ (clay_montmorillonite.data, .settings and clay_montmorillonite_2.data, the particle twice
 along c).
-  1. the particle (2,292 atoms) and the particle twice (4,584 atoms) as elements, coordinates and box only -> soapff's force
-     field (soapff.build("clayff_edge", ...)); types and charges against the files, the pair coefficients against the
+  1. the particle (2,292 atoms) and the particle twice (4,584 atoms) as elements, coordinates and box only -> envff's force
+     field (envff.build("clayff_edge", ...)); types and charges against the files, the pair coefficients against the
      library, the numbers of bonds and angles;
   2. a LAMMPS single point (Ewald 1e-5, cutoff 10 A, special_bonds 0 0 0) of the written system.data / system.settings against
      the original files (the original data file needs a blank line after "Angle Coeffs" to be read by LAMMPS: a copy is fixed);
@@ -14,8 +14,8 @@ along c).
      particle_water.extxyz kept from packmol is used again.
 LAMMPS runs with its Python module, or the lmp executable of $LMP (../clay_md.py).
 
-    python run.py            (soapff and the LAMMPS Python module, pip install "lammps[mpi]", or LMP=/path/to/lmp; packmol)
-                              ->  out_*/ (structure.extxyz; soapff's system.data, system.settings, charges.csv, report.json;
+    python run.py            (envff and the LAMMPS Python module, pip install "lammps[mpi]", or LMP=/path/to/lmp; packmol)
+                              ->  out_*/ (structure.extxyz; envff's system.data, system.settings, charges.csv, report.json;
                                   the minimisation: its commands in.min, its log log.min), single_point/, results.json"""
 import json
 import os
@@ -28,14 +28,14 @@ import ase.io
 import numpy as np
 from ase import Atoms
 
-import soapff
-from soapff_cui import core, water as W
+import envff
+from envff_cui import core, water as W
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 import clay_md  # noqa: E402  (examples/clay_md.py: the LAMMPS commands of the clay examples)
 
-REFS = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff", "edge")
+REFS = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff", "edge")
 EWALD = "kspace_style ewald 1.0e-4"          # this test: Ewald 1e-4 instead of the PPPM of system.settings
 quiet = lambda *a: None
 
@@ -51,7 +51,7 @@ def bare(name):
 def minimize(d):
     """the two-stage minimisation (clay_md.minimize) of the force field in `d` with Ewald 1e-4 after system.settings, with the
     LAMMPS Python module (log: log.min); the same commands are written to in.min (lmp -in in.min in the folder)"""
-    s = soapff.System(d)
+    s = envff.System(d)
     L = open(clay_md.run(s, [EWALD] + clay_md.minimize(), "in.min", "log.min")).read().splitlines()
     k = [i for i, l in enumerate(L) if "Energy initial, next-to-last, final" in l]
     return dict(stop=[l.split("=")[1].strip() for l in L if "Stopping criterion" in l],
@@ -80,14 +80,14 @@ def single_point(commands, log):
 
 
 res = {}
-lib = soapff.load_library("clayff_edge")
+lib = envff.load_library("clayff_edge")
 lj = {t: [v["epsilon"], v["sigma"]] for t, v in lib.types.items()}
 # 1. the particle and the particle twice with the edge library
 for name in ("clay_montmorillonite", "clay_montmorillonite_2"):
     f, q, t = bare(name)
     d = os.path.join(HERE, "out_" + name)
     shutil.rmtree(d, ignore_errors=True)
-    sy = soapff.build("clayff_edge", f, d, log=quiet)
+    sy = envff.build("clayff_edge", f, d, log=quiet)
     shutil.copy(f, os.path.join(d, "structure.extxyz"))
     rows = sy.table()
     D = open(os.path.join(d, "system.data")).read().splitlines()
@@ -114,7 +114,7 @@ original = ["units real", "atom_style full", "bond_style harmonic", "angle_style
             "special_bonds lj/coul 0.0 0.0 0.0", f'read_data "{os.path.join(sp, "original.data")}"',
             f'include "{os.path.join(sp, "original.settings")}"']
 written = [c.replace("kspace_style pppm 1.0e-5", "kspace_style ewald 1.0e-5")
-           for c in soapff.System(os.path.join(HERE, "out_clay_montmorillonite")).commands()]
+           for c in envff.System(os.path.join(HERE, "out_clay_montmorillonite")).commands()]
 res["single_point"] = {x: single_point(c, os.path.join(sp, "log." + x)) for x, c in (("original", original), ("written", written))}
 print("single point", res["single_point"], flush=True)
 # 3. the particle with a water film and NaCl
@@ -133,7 +133,7 @@ if not os.path.isfile(f):
 st = ase.io.read(f)
 d = os.path.join(HERE, "out_particle_water")
 shutil.rmtree(d, ignore_errors=True)
-sy = soapff.build("clayff_edge", f, d, log=quiet)
+sy = envff.build("clayff_edge", f, d, log=quiet)
 shutil.copy(f, os.path.join(d, "structure.extxyz"))
 # the right answer: the particle file for the particle; the molecules added: ow, hw, Na, Cl
 _, q0, t0 = bare("clay_montmorillonite")

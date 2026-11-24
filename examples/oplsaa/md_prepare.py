@@ -5,7 +5,7 @@ compressed and equilibrated with Foyer's OPLS-AA in OpenMM.
 
 Minimisation, 50 ps NVT at 600 K, 100 ps NPT at 413 K and 1000 bar (compression), 200 ps NPT at 413 K and 1 bar; Langevin
 (1/ps), Monte Carlo barostat, 1 fs, flexible bonds, PME 1e-5, LJ cut at 12 A with the long-range correction (as the files
-of soapff: pair_modify tail yes).  Platform: polymers.platform() (OpenCL in single precision when there is a GPU)."""
+of envff: pair_modify tail yes).  Platform: polymers.platform() (OpenCL in single precision when there is a GPU)."""
 import os
 import sys
 

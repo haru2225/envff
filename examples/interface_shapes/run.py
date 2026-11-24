@@ -1,7 +1,7 @@
 """Initial structures on a basal (0 0 1) surface made with packmol's constraints (paper: test (5); Fig. "shapes" shows the
-last one, the water film with Na+ and Cl-).  The (0 0 1) slab of dry Na montmorillonite or muscovite 2M1 as soapff_cui.surfaces
+last one, the water film with Na+ and Cl-).  The (0 0 1) slab of dry Na montmorillonite or muscovite 2M1 as envff_cui.surfaces
 cuts it (pymatgen, >= 16 A of mineral, 40 A of vacuum above it), repeated 3 x 2 in the a-b plane; the water (and ions) placed
-by soapff_cui.water.pack (tolerance 2 A, seed 1) in a region given by constraints in packmol's frame
+by envff_cui.water.pack (tolerance 2 A, seed 1) in a region given by constraints in packmol's frame
 (x' = x - y cot(gamma), z normal to the slab; z1 = the top of the slab):
   sphere      a droplet: inside sphere (radius 10 A, centre 13 A above z1)
   hemisphere  a droplet on the surface: inside sphere (radius 13 A, centre 2 A above z1) + over plane z = z1 + 2 (muscovite)
@@ -10,12 +10,12 @@ by soapff_cui.water.pack (tolerance 2 A, seed 1) in a region given by constraint
   xygauss     a water film with a mound: inside box + below xygauss
   ions        a water film (2-22 A above z1) with 8 Na+ and 8 Cl-: inside box (muscovite)
 The number of water molecules: 1 g/cm3 in the free volume of the region (water.estimate).
-Then the force field of soapff (soapff.build("clayff", ...)), compared with the right answer (the ClayFF types of the
-bond-graph rule and Table 1 charges, soapff_cui.core.clayff_answer), and a LAMMPS minimisation (Ewald 1e-4, as in
+Then the force field of envff (envff.build("clayff", ...)), compared with the right answer (the ClayFF types of the
+bond-graph rule and Table 1 charges, envff_cui.core.clayff_answer), and a LAMMPS minimisation (Ewald 1e-4, as in
 ../interfaces_001_water).  A structure.extxyz kept from packmol is used again.
 
-    python run.py            (soapff and the LAMMPS Python module, pip install "lammps[mpi]", or LMP=/path/to/lmp; packmol)
-                              ->  <case>/ (structure.extxyz; soapff's system.data, system.settings, charges.csv, report.json;
+    python run.py            (envff and the LAMMPS Python module, pip install "lammps[mpi]", or LMP=/path/to/lmp; packmol)
+                              ->  <case>/ (structure.extxyz; envff's system.data, system.settings, charges.csv, report.json;
                                   packmol/; the minimisation: its commands in.min, its log log.min), results.json"""
 import json
 import os
@@ -24,14 +24,14 @@ import sys
 
 import ase.io
 
-import soapff
-from soapff_cui import core, surfaces, water as W
+import envff
+from envff_cui import core, surfaces, water as W
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 import clay_md  # noqa: E402  (examples/clay_md.py: the LAMMPS commands of the clay examples)
 
-REFS = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff", "bulk")
+REFS = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff", "bulk")
 EWALD = "kspace_style ewald 1.0e-4"          # this test: Ewald 1e-4 instead of the PPPM of system.settings
 
 
@@ -70,7 +70,7 @@ def case(slab, kind):
 def minimize(d):
     """the two-stage minimisation (clay_md.minimize) of the force field in `d` with Ewald 1e-4 after system.settings, with the
     LAMMPS Python module (log: log.min); the same commands are written to in.min (lmp -in in.min in the folder)"""
-    s = soapff.System(d)
+    s = envff.System(d)
     L = open(clay_md.run(s, [EWALD] + clay_md.minimize(), "in.min", "log.min")).read().splitlines()
     k = [i for i, l in enumerate(L) if "Energy initial, next-to-last, final" in l]
     return dict(stop=[l.split("=")[1].strip() for l in L if "Stopping criterion" in l],
@@ -95,7 +95,7 @@ if __name__ == "__main__":
             packed = dict(packmol_converged=rep["converged"], placed={x["molecule"]: x["n"] for x in rep["items"]},
                           nearest_atom=min(x["min_distance"] for x in rep["items"]))
         st = core.read_structure(f)
-        s = soapff.build("clayff", f, d, log=lambda *a: None)
+        s = envff.build("clayff", f, d, log=lambda *a: None)
         t0, q0 = core.clayff_answer(st)
         res[kind] = dict(atoms=len(st), **packed, **core.score(s.types, s.charges, t0, q0),
                          min_similarity=round(s.report["min_similarity_soap"], 4), charge_sum=round(s.report["charge_sum"], 4),

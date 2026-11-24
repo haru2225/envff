@@ -1,11 +1,11 @@
-"""soapff from the command line (python -m soapff, or the soapff command):
+"""envff from the command line (python -m envff, or the envff command):
 
-    soapff list                                        the libraries that can be given by name
-    soapff info oplsaa [--table]                       a library: file, references, types (--table: compute its table)
-    soapff build oplsaa cell_PE.extxyz -o out          the force field: out/system.data, out/system.settings (include it in
+    envff list                                        the libraries that can be given by name
+    envff info oplsaa [--table]                       a library: file, references, types (--table: compute its table)
+    envff build oplsaa cell_PE.extxyz -o out          the force field: out/system.data, out/system.settings (include it in
                                                        a LAMMPS input, or lmp.commands_list(System.commands()) in Python)
-    soapff new mine --extends clayff                   ~/.soapff/libraries/mine.txt
-    soapff add-reference mine annite.data              a reference with its types and charges (extxyz fftype/ffcharge, LAMMPS data)
+    envff new mine --extends clayff                   ~/.envff/libraries/mine.txt
+    envff add-reference mine annite.data              a reference with its types and charges (extxyz fftype/ffcharge, LAMMPS data)
 """
 import argparse
 import os
@@ -58,7 +58,7 @@ def cmd_info(a):
         if d:
             print(f"[{sec}]".ljust(13) + "  ".join(f"{k}={v}" for k, v in d.items()))
     path = lib.table_path(build=a.table)
-    print(f"table        {path or 'not computed yet (computed by the first build, or soapff info --table)'}")
+    print(f"table        {path or 'not computed yet (computed by the first build, or envff info --table)'}")
     return 0
 
 
@@ -86,7 +86,7 @@ def cmd_add_reference(a):
 
 
 def parser():
-    p = argparse.ArgumentParser(prog="soapff", description="the force field of any structure for LAMMPS, from a library of "
+    p = argparse.ArgumentParser(prog="envff", description="the force field of any structure for LAMMPS, from a library of "
                                 "reference structures (SOAP)")
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("list", help="the libraries that can be given by name")
@@ -100,9 +100,9 @@ def parser():
     s.set_defaults(func=cmd_info)
 
     s = sub.add_parser("build", help="type a structure with a library and write its force field for LAMMPS (system.data, system.settings)")
-    s.add_argument("library", help="name (soapff list) or path of a library .txt file")
+    s.add_argument("library", help="name (envff list) or path of a library .txt file")
     s.add_argument("structure", help="any structure file ASE reads (cif, xyz, extxyz, pdb, POSCAR, ...) or a LAMMPS data file")
-    s.add_argument("-o", "--out", help="output folder (default: <structure>_soapff)")
+    s.add_argument("-o", "--out", help="output folder (default: <structure>_envff)")
     s.add_argument("--cutoff", type=float, help="pair cutoff, A (default: that of the library)")
     s.add_argument("--kspace", help="e.g. 'pppm 1.0e-5', 'ewald 1.0e-6', none (default: that of the library)")
     s.add_argument("--boundary", default="p p p", help="LAMMPS boundary (default 'p p p')")
@@ -113,7 +113,7 @@ def parser():
                    "their bonds, so that water can be added in LAMMPS")
     s.set_defaults(func=cmd_build)
 
-    s = sub.add_parser("new", help="write a new library file (in ~/.soapff/libraries unless --folder)")
+    s = sub.add_parser("new", help="write a new library file (in ~/.envff/libraries unless --folder)")
     s.add_argument("name")
     s.add_argument("--extends", help="start from this library (its references and parameters)")
     s.add_argument("--folder")
@@ -137,7 +137,7 @@ def main(argv=None):
     try:
         return a.func(a)
     except (LibraryError, TypingError, FileNotFoundError, FileExistsError, PermissionError) as e:
-        print(f"soapff: {type(e).__name__}: {e}", file=sys.stderr)
+        print(f"envff: {type(e).__name__}: {e}", file=sys.stderr)
         return 1
 
 

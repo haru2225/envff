@@ -1,5 +1,5 @@
-# soapff library: montmorillonite with edges (T. R. Underwood, I. C. Bourg, J. Phys. Chem. C 124, 3702 (2020), after Lammers et
-# al.), the optional clay library of soapff.
+# envff library: montmorillonite with edges (T. R. Underwood, I. C. Bourg, J. Phys. Chem. C 124, 3702 (2020), after Lammers et
+# al.), the optional clay library of envff.
 #
 # The force field of the reference particle (clayff/edge/clay_montmorillonite.data and .settings): its LJ, O-H bond, M-O-H
 # and edge metal-O-metal angles in the tables below, its charges in the reference atoms; the water and the ions added are

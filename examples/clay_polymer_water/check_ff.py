@@ -1,4 +1,4 @@
-"""Is the force field of clayff_oplsaa ClayFF and OPLS-AA?  The force field soapff writes with clayff_oplsaa for a start
+"""Is the force field of clayff_oplsaa ClayFF and OPLS-AA?  The force field envff writes with clayff_oplsaa for a start
 structure is compared, atom by atom and term by term, with the force fields clayff and oplsaa write for their own atoms
 (the mineral, water and ions with clayff, the molecules with oplsaa, each in the cell of the structure):
 
@@ -8,7 +8,7 @@ structure is compared, atom by atom and term by term, with the force fields clay
   oplsaa by geometric means: within the molecules the LJ is Szczerba and Kalinichev's, not OPLS-AA's);
 - the 1-4 pairs are scaled by 0.5 (special_bonds of oplsaa; ClayFF has no 1-4 pair: no path of three of its bonds).
 
-    python check_ff.py         (soapff)  ->  results/check_ff.json"""
+    python check_ff.py         (envff)  ->  results/check_ff.json"""
 import json
 import os
 import tempfile
@@ -16,7 +16,7 @@ import tempfile
 import numpy as np
 from ase.io import read
 
-import soapff
+import envff
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SECTIONS = {"Bonds": "bond", "Angles": "angle", "Dihedrals": "dihedral", "Impropers": "improper"}
@@ -72,16 +72,16 @@ def same(a, b, rel=1e-8):
 
 def main(name):
     at = read(os.path.join(HERE, "structures", f"{name}_start.extxyz"))
-    opls = set(soapff.library.load("oplsaa").types)
+    opls = set(envff.library.load("oplsaa").types)
     part = {"oplsaa": np.nonzero(np.isin(at.arrays["fftype"], list(opls)))[0]}
     part["clayff"] = np.setdiff1d(np.arange(len(at)), part["oplsaa"])
     with tempfile.TemporaryDirectory() as d:
-        soapff.build("clayff_oplsaa", at, os.path.join(d, "one"), log=lambda *a: None)
+        envff.build("clayff_oplsaa", at, os.path.join(d, "one"), log=lambda *a: None)
         T, Q, LJ, TERMS, LINES = read_ff(os.path.join(d, "one"))
         want_terms = {k: [] for k in TERMS}
         res = dict(structure=name, atoms=len(at), settings=LINES, parts={})
         for lib, idx in part.items():
-            soapff.build(lib, at[idx], os.path.join(d, lib), log=lambda *a: None)
+            envff.build(lib, at[idx], os.path.join(d, lib), log=lambda *a: None)
             t, q, lj, terms, lines = read_ff(os.path.join(d, lib))
             for k, r in terms.items():
                 want_terms[k] += [(tuple(int(idx[i]) for i in a), c) for a, c in r]

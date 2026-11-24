@@ -1,8 +1,8 @@
 """Na-montmorillonite of Cygan et al. (2004), Na3(Si31Al)(Al14Mg2)O80(OH)16, built like theirs: pyrophyllite (the
-dioctahedral 2:1 layer of the soapff library, COD 9000809 with H added) as 2 x 2 x 1 unit cells (4 cells, one TOT layer per
+dioctahedral 2:1 layer of the envff library, COD 9000809 with H added) as 2 x 2 x 1 unit cells (4 cells, one TOT layer per
 cell), one tetrahedral Si -> Al, then the two octahedral Al -> Mg chosen by the static ClayFF energy (every pair of the 16
 octahedral sites, with 3 Na+ in the interlayer, each relaxed with the box free; 4 random Na placements per pair, the lowest
-energy kept).  Pairs that would make an O bonded to both the tetrahedral Al and a Mg (ClayFF obss, not in the soapff
+energy kept).  Pairs that would make an O bonded to both the tetrahedral Al and a Mg (ClayFF obss, not in the envff
 library) are reported but not chosen.  Dry (no water); d001 starts at 10 A.  The relaxations run in the LAMMPS Python
 module (pip install "lammps[mpi]"), one serial LAMMPS per process of the pool.
     python build_structure.py [nproc]  -> dry.extxyz (elements, positions, cell only), screening.csv
@@ -21,10 +21,10 @@ from lammps import lammps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "../../src"))
-from soapff_cui.core import read_lammps_data, write_system, TYPE_ALIAS  # noqa: E402
-from soapff_cui._clayff.ff import ff_types, CLAYFF_Q  # noqa: E402
+from envff_cui.core import read_lammps_data, write_system, TYPE_ALIAS  # noqa: E402
+from envff_cui._clayff.ff import ff_types, CLAYFF_Q  # noqa: E402
 
-REF =os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "soapff", "libraries", "clayff", "bulk",
+REF =os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "envff", "libraries", "clayff", "bulk",
                    "pyrophyllite_bulk.data")
 D001 = 10.0
 

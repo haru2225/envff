@@ -7,11 +7,11 @@ A smectite layer with water, Na⁺ and two polymer chains (PEO or PVA) in its in
 | Step | Script | Environment | Output |
 |---|---|---|---|
 | 1. compact 20-mer chains (600 K Langevin MD in a sphere), typed by Foyer | `chains.py` | foyer, openmm, parmed (as `../oplsaa`) | `chains/{PEO,PVA}.extxyz` |
-| 2. layer, substitutions, packmol, right answer | `build.py` | soapff (+ packmol) | `structures/{PEO,PVA}_start.extxyz` |
-| 3. typing of the start structures | `test_typing.py` | soapff | `results/typing.json` |
-| 4. the force field of `clayff_oplsaa` vs those of `clayff` and `oplsaa` | `check_ff.py` | soapff | `results/check_ff.json` |
+| 2. layer, substitutions, packmol, right answer | `build.py` | envff (+ packmol) | `structures/{PEO,PVA}_start.extxyz` |
+| 3. typing of the start structures | `test_typing.py` | envff | `results/typing.json` |
+| 4. the force field of `clayff_oplsaa` vs those of `clayff` and `oplsaa` | `check_ff.py` | envff | `results/check_ff.json` |
 
-The layer is the 2:1 layer of the pyrophyllite crystal of `clayff`, repeated to 31.0 × 35.9 Å, with substitutions at random apart from each other: PEO, 16 octahedral Mg (a montmorillonite); PVA, 18 tetrahedral Al (a beidellite). The interlayer is 22 Å between the O planes. The right answer: the mineral, the ClayFF type of the bond-graph rule (`soapff_cui.core.rule_types`) with the charges of ClayFF Table 1; water ow/hw; Na⁺; the chains, Foyer's.
+The layer is the 2:1 layer of the pyrophyllite crystal of `clayff`, repeated to 31.0 × 35.9 Å, with substitutions at random apart from each other: PEO, 16 octahedral Mg (a montmorillonite); PVA, 18 tetrahedral Al (a beidellite). The interlayer is 22 Å between the O planes. The right answer: the mineral, the ClayFF type of the bond-graph rule (`envff_cui.core.rule_types`) with the charges of ClayFF Table 1; water ow/hw; Na⁺; the chains, Foyer's.
 
 ## Results
 

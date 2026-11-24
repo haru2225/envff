@@ -6,6 +6,7 @@ dist/
 .DS_Store
 # outputs of the examples
 *_soapff/
+*_envff/
 quickstart_out/
 polymer_smiles_out/
 *.lammpstrj

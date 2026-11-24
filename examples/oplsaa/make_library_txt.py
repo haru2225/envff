@@ -1,6 +1,6 @@
-"""The parameters of the soapff library oplsaa from Foyer's OPLS-AA (foyer/forcefields/xml/oplsaa.xml), as text.
+"""The parameters of the envff library oplsaa from Foyer's OPLS-AA (foyer/forcefields/xml/oplsaa.xml), as text.
 
-    python make_library_txt.py ../../src/soapff/libraries/oplsaa.txt          (needs foyer; the references are added by
+    python make_library_txt.py ../../src/envff/libraries/oplsaa.txt          (needs foyer; the references are added by
                                                                               make_refs.py)
 - [types]: every type of the file with an element, its mass, the LJ parameters of NonbondedForce (kJ/mol, nm -> kcal/mol,
   A) and its class (the bonds, angles and dihedrals of OPLS-AA are given by class);
@@ -60,7 +60,7 @@ def check(C, terms):
     assert np.ptp(diff) < 1e-9 * max(1.0, np.abs(rb).max()), (C, terms)
 
 
-L = ["# soapff library: OPLS-AA (Jorgensen, Maxwell, Tirado-Rives 1996) as distributed with Foyer (oplsaa.xml), for polymers.",
+L = ["# envff library: OPLS-AA (Jorgensen, Maxwell, Tirado-Rives 1996) as distributed with Foyer (oplsaa.xml), for polymers.",
      f"# Parameters converted from foyer {foyer.__version__} forcefields/xml/oplsaa.xml by examples/oplsaa/make_library_txt.py.",
      "#",
      "# Types and charges in two steps: the bonds from the distance and the bond length of each pair of elements ([bond_lengths];",

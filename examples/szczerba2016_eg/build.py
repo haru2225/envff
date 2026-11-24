@@ -7,10 +7,10 @@ arrangements), as many as the octahedral charge of SWy-1 (0.28 per half unit cel
 cells), Ca2+ in the interlayers (9 per interlayer), 0.8 H2O phuc (51 per interlayer) and 1.7 or 1.5 EG phuc (109 or 96 per
 interlayer).  The interlayers are opened to 21 A for packmol (2 A kept between the packed atoms and the O planes).
 
-The right answer: the mineral, the ClayFF type of the bond-graph rule of ClayFF (soapff_cui.core.rule_types) with the
+The right answer: the mineral, the ClayFF type of the bond-graph rule of ClayFF (envff_cui.core.rule_types) with the
 charges of ClayFF Table 1; water ow/hw (-0.82, +0.41); Ca (+2); EG, Foyer's (refs/EG.extxyz).
 
-    python build.py            (soapff)  ->  structures/SWy-1_EG{1.7,1.5}_start.extxyz (fftype, ffcharge)"""
+    python build.py            (envff)  ->  structures/SWy-1_EG{1.7,1.5}_start.extxyz (fftype, ffcharge)"""
 import os
 import subprocess
 import tempfile
@@ -19,10 +19,10 @@ import numpy as np
 from ase import Atoms
 from ase.io import read, write
 
-from soapff_cui import core
+from envff_cui import core
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CRYSTAL = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff", "bulk", "pyrophyllite_bulk.data")
+CRYSTAL = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff", "bulk", "pyrophyllite_bulk.data")
 HALF_CELLS = 64                 # half unit cells (O10(OH)2) per layer: 8 x 4 unit cells
 OCT_CHARGE = 0.28               # SWy-1, Table 1 of Szczerba & Kalinichev (tetrahedral charge 0)
 WATER_PHUC = 0.8

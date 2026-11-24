@@ -1,9 +1,9 @@
-"""The check behind examples/polymer_smiles.py: the PMMA 10-mer that RDKit makes from its SMILES gets from soapff (library
+"""The check behind examples/polymer_smiles.py: the PMMA 10-mer that RDKit makes from its SMILES gets from envff (library
 oplsaa, elements and positions only) the same OPLS-AA types and charges as from Foyer.
 
     python smiles_check.py foyer   RDKit and Foyer (the environment of polymers.py): writes extra/PMMA_10mer_rdkit.extxyz
                                    and its .json, the chain of polymer_smiles.py typed by Foyer
-    python smiles_check.py WORK    soapff: types that chain in WORK and writes results/smiles_check.json"""
+    python smiles_check.py WORK    envff: types that chain in WORK and writes results/smiles_check.json"""
 import json
 import os
 import sys
@@ -32,9 +32,9 @@ def foyer():
 
 
 def check(work):
-    import soapff
+    import envff
     ref = ase.io.read(PATH)
-    s = soapff.build("oplsaa", PATH, work, log=lambda *a: None)
+    s = envff.build("oplsaa", PATH, work, log=lambda *a: None)
     tt, qq = np.array(s.types), s.charges
     r = dict(structure=os.path.relpath(PATH, HERE), smiles=SMILES, atoms=len(ref),
              wrong_type=int((tt != ref.arrays["fftype"]).sum()),

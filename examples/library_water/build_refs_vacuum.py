@@ -1,4 +1,4 @@
-"""Reference systems of water and aqueous ions in vacuum for the clayff libraries (src/soapff/libraries/clayff/water/vac_*.data,
+"""Reference systems of water and aqueous ions in vacuum for the clayff libraries (src/envff/libraries/clayff/water/vac_*.data,
 the refs/vac_*/system.data written here): the environment of a water molecule or an ion at a free water surface (a water
 molecule is typed on its own bonds, taken apart from the mineral in step 1, so a water at the surface of a film or a droplet on
 a mineral sees this environment).  packmol, flexible SPC water, ClayFF Table 1 ions, not relaxed, no MD.  The stored files
@@ -9,7 +9,7 @@ were typed by an earlier soapff, with the water and the ions by rule; the bundle
   vac_water_droplet    water sphere of radius 13 A in a 50 A cube
   vac_<salt>_film      the 20 A film with NaCl, KCl, CsCl (7 + 7 ions), CaCl2, BaCl2 (5 cations + 10 Cl-); the concentration of the liquids of build_refs.py
 
-    python build_refs_vacuum.py     (with a Python where soapff is installed)  ->  refs/vac_*/ (structure.extxyz, system.data)"""
+    python build_refs_vacuum.py     (with a Python where envff is installed)  ->  refs/vac_*/ (structure.extxyz, system.data)"""
 import os
 import subprocess
 import tempfile
@@ -18,8 +18,8 @@ import ase.io
 import numpy as np
 from ase import Atoms
 
-import soapff
-from soapff_cui import water
+import envff
+from envff_cui import water
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = 24.83
@@ -61,5 +61,5 @@ if __name__ == "__main__":
         os.makedirs(d, exist_ok=True)
         s = build(kind, size, ions)
         ase.io.write(os.path.join(d, "structure.extxyz"), s, format="extxyz")
-        r = soapff.build("clayff", os.path.join(d, "structure.extxyz"), d, log=quiet).report
+        r = envff.build("clayff", os.path.join(d, "structure.extxyz"), d, log=quiet).report
         print(name, r["atoms"], "atoms", flush=True)

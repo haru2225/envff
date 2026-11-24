@@ -14,7 +14,7 @@ density.  region(): any slice of z, optionally limited in a and b (fractions of 
 region of constraints (Monte Carlo), the part of it outside the van der Waals spheres of the atoms, and the molecules that
 fill it at a density.  pack(): packmol places items (molecule, number, constraints), keeping `tolerance` from every atom
 and from each other, and marks them (per-atom array "added"); packmol_input() is the input it runs.  add_water(): the
-regions of gaps()/region() filled with water and ions (each region an inside-box constraint).  soapff.build then types
+regions of gaps()/region() filled with water and ions (each region an inside-box constraint).  envff.build then types
 the mineral, the water and the ions together (the water molecules taken apart from the mineral in step 1)."""
 import os
 import shutil
@@ -102,7 +102,7 @@ def find_packmol(path=None):
 
 def _xyz(path, sym, pos):
     with open(path, "w") as f:
-        f.write(f"{len(sym)}\nsoapff\n")
+        f.write(f"{len(sym)}\nenvff\n")
         for e, p in zip(sym, pos):
             f.write(f"{e} {p[0]:.6f} {p[1]:.6f} {p[2]:.6f}\n")
 
@@ -352,7 +352,7 @@ def _prepare(at, items, tolerance=2.0, seed=1):
     fixed[:, 0] %= ax
     fixed[:, 1] %= by
     zmin, zmax = fixed[:, 2].min() - 10.0, fixed[:, 2].max() + 10.0
-    L = [f"# soapff-cui (soapff_cui.water.pack): the structure ({len(s)} atoms) fixed, with its images along c",
+    L = [f"# envff-cui (envff_cui.water.pack): the structure ({len(s)} atoms) fixed, with its images along c",
          f"# frame: x' = x - y cot(gamma) (shear {shear:.6f}); structure and regions moved by {f:+.4f} c along c "
          "(the coordinates below are moved)",
          f"tolerance {tolerance:g}", "filetype xyz", "output packed.xyz", f"seed {int(seed)}",
@@ -390,7 +390,7 @@ def pack(at, items, tolerance=2.0, seed=1, packmol=None, workdir=None, log=print
     s, f, c, shear, fixed = pr["s"], pr["f"], pr["c"], pr["shear"], pr["fixed"]
     h = np.radians(HOH / 2)
     template = np.array([[0, 0, 0], [OH * np.sin(h), OH * np.cos(h), 0], [-OH * np.sin(h), OH * np.cos(h), 0]])
-    tmp = workdir or tempfile.mkdtemp(prefix="soapff_packmol_")
+    tmp = workdir or tempfile.mkdtemp(prefix="envff_packmol_")
     os.makedirs(tmp, exist_ok=True)
     try:
         _xyz(os.path.join(tmp, "solid.xyz"), pr["sym"], fixed)
@@ -438,7 +438,7 @@ def pack(at, items, tolerance=2.0, seed=1, packmol=None, workdir=None, log=print
         s += new
     s.positions -= f * c
     s.wrap()
-    # the placed molecules are marked (per-atom array "added", kept in extxyz; soapff does not use it)
+    # the placed molecules are marked (per-atom array "added", kept in extxyz; envff does not use it)
     prev = np.asarray(at.arrays["added"], bool) if "added" in at.arrays else np.zeros(n0, bool)
     s.set_array("added", np.concatenate([prev, np.ones(len(s) - n0, bool)]))
     log(f"packmol {'converged' if converged else 'did NOT converge (packed.xyz_FORCED: overlaps may remain)'}: "

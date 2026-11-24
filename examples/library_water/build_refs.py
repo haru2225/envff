@@ -1,17 +1,17 @@
-"""Systems with water and aqueous ions: structures made with soapff (packmol, soapff_cui.water) and its force field (flexible
+"""Systems with water and aqueous ions: structures made with envff (packmol, envff_cui.water) and its force field (flexible
 SPC water, ClayFF Table 1 ions), then a 300 K MD with LAMMPS.  The packmol liquids (refs/<liquid>/system.data) are references
-of the clayff library (src/soapff/libraries/clayff/water/); the last MD frames (refs/<system>/final.data) are the test
+of the clayff library (src/envff/libraries/clayff/water/); the last MD frames (refs/<system>/final.data) are the test
 frames of ../clayff/water_md_frames.py (none is a reference).
 
   water/           liquid water, 512 molecules in a 24.83 A cube
   NaCl/ KCl/ CsCl/ 8 cations + 8 Cl- in 496 water molecules (about 0.9 mol/L)
   CaCl2/ BaCl2/    6 cations + 12 Cl- in 494 water molecules (about 0.7 mol/L)
-  if_<mineral>/    the library's basal (0 0 1) slab (src/soapff/libraries/clayff/basal/) with the vacuum above it filled with
+  if_<mineral>/    the library's basal (0 0 1) slab (src/envff/libraries/clayff/basal/) with the vacuum above it filled with
                    water (1 g/cm3, packmol seed 2; the test structures of ../interfaces_001_water/ use seed 1)
   hydrate_2W/      the 2-layer Na-montmorillonite hydrate of ../montmorillonite_2W/ (hydrate_2W_start.data, the
                    system.data of its diffusion/start/ run)
 
-MD (the commands of ../clay_md.py, the same as the in.lammps soapff wrote before): minimisation, 5 ps NVT relaxation, then
+MD (the commands of ../clay_md.py, the same as the in.lammps envff wrote before): minimisation, 5 ps NVT relaxation, then
 the liquids and the hydrate 5 ps NVT + 20 ps NPT at 1 atm (liquids isotropic, hydrate full cell), the interfaces 25 ps NVT;
 0.5 fs, frames every 1 ps.  The same commands are written to refs/<system>/in.lammps (include system.settings), for an lmp
 executable.  The stored systems were typed by an earlier soapff, with the water and the ions by rule; the bundled clayff
@@ -33,14 +33,14 @@ import numpy as np
 import ase.io
 from ase import Atoms
 
-import soapff
-from soapff_cui import core, water
+import envff
+from envff_cui import core, water
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))                 # clay_md.py
 import clay_md  # noqa: E402
 
-REFS = os.path.join(HERE, "..", "..", "src", "soapff", "libraries", "clayff")
+REFS = os.path.join(HERE, "..", "..", "src", "envff", "libraries", "clayff")
 L = 24.83                                                    # cube edge (A): 512 water molecules at 1 g/cm3
 SOLUTIONS = {"water": (512, []), "NaCl": (496, [("Na", 8), ("Cl", 8)]), "KCl": (496, [("K", 8), ("Cl", 8)]),
              "CsCl": (496, [("Cs", 8), ("Cl", 8)]), "CaCl2": (494, [("Ca", 6), ("Cl", 12)]),
@@ -52,7 +52,7 @@ quiet = lambda *a: None
 
 def liquid(nw, ions, seed=2, tolerance=2.0):
     """water (+ ions) filling the periodic cube: packmol directly, periodic in x, y and z (water.pack needs a structure to place
-    them around); the water geometry of soapff_cui.water (O-H 1.0 A, H-O-H 109.47 deg)"""
+    them around); the water geometry of envff_cui.water (O-H 1.0 A, H-O-H 109.47 deg)"""
     h = np.radians(water.HOH / 2)
     mol = {"water": (["O", "H", "H"], [[0, 0, 0], [water.OH * np.sin(h), 0, water.OH * np.cos(h)],
                                        [-water.OH * np.sin(h), 0, water.OH * np.cos(h)]])}
@@ -90,7 +90,7 @@ def run(name, inputs_only=False):
     os.makedirs(d, exist_ok=True)
     at, md = structure(name)
     ase.io.write(os.path.join(d, "structure.extxyz"), at, format="extxyz")
-    s = soapff.build("clayff", os.path.join(d, "structure.extxyz"), d, log=quiet)
+    s = envff.build("clayff", os.path.join(d, "structure.extxyz"), d, log=quiet)
     r = s.report
     commands = clay_md.minimize() + clay_md.md(s, temp=300.0, dump_ps=1.0, **md)
     clay_md.input_file(s, commands)                           # the same commands for lmp -in in.lammps

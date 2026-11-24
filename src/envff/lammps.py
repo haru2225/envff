@@ -1,4 +1,4 @@
-"""The LAMMPS files of soapff: system.data (atoms, charges, bonds, angles, dihedrals, impropers) and system.settings (units,
+"""The LAMMPS files of envff: system.data (atoms, charges, bonds, angles, dihedrals, impropers) and system.settings (units,
 styles, coefficients, special_bonds, kspace, the walls of fixed faces, and SHAKE for the rigid molecules of the library).
 These are the force field and nothing else: minimisation, velocities, thermostats, barostats, runs and output are written
 by the user, in LAMMPS (e.g. its Python module: lmp.commands_list(system.commands()))."""
@@ -6,8 +6,8 @@ import os
 
 import numpy as np
 
-from soapff_cui._clayff.ff import lammps_frame
-from soapff_cui.core import center_nonperiodic, kspace_setup, parse_boundary
+from envff_cui._clayff.ff import lammps_frame
+from envff_cui.core import center_nonperiodic, kspace_setup, parse_boundary
 
 TIMESTEP_FS = 1.0          # recommended time step (fs) when the library gives none (report.json)
 
@@ -87,7 +87,7 @@ def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, bounda
     p, xl = lammps_frame(wrapped, wrap=False)
     lx, ly, lz, xy, xz, yz = p.get_lammps_prism()
     tilted = any(abs(v) > 1e-8 for v in (xy, xz, yz))
-    L = [f"soapff: library {lib.name}, types and charges from the references (SOAP)", "",
+    L = [f"envff: library {lib.name}, types and charges from the references (SOAP)", "",
          f"{len(at)} atoms", f"{len(tnames)} atom types", f"{len(topo['bonds'])} bonds", f"{len(bkeys)} bond types",
          f"{len(topo['angles'])} angles", f"{len(akeys)} angle types", f"{len(dihedrals)} dihedrals",
          f"{len(dtypes)} dihedral types", f"{len(topo['impropers'])} impropers", f"{len(ikeys)} improper types"]
@@ -122,7 +122,7 @@ def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, bounda
         coul, ks_lines, note = kspace_setup(kspace or lm.get("kspace_style", "pppm 1.0e-5"), bnd, periodic, tilted)
         if coul == "msm":
             ps[0] = ps[0].replace("coul/long", "coul/msm")
-    S = [f"# soapff settings: library {lib.name} ({lib.reference}); types and charges in "
+    S = [f"# envff settings: library {lib.name} ({lib.reference}); types and charges in "
          f"system.data from the references of the library", "units real", "atom_style full", f"boundary {' '.join(bnd)}",
          f"pair_style {' '.join(ps)}"]
     if lm.get("pair_modify"):

@@ -3,13 +3,13 @@ the systems of ../library_water/build_refs.py (liquid water, the NaCl, KCl, CsCl
 slabs of the 11 minerals with water, the 2-layer Na-montmorillonite hydrate; 300 K, 25-30 ps, flexible SPC water) and the
 2-layer hydrate after its 100 ps NPT (../montmorillonite_2W/diffusion/start/final.data).  No frame is a reference of clayff.
 
-Each frame (elements, coordinates, box) is typed in the two steps of soapff (soapff.molecular.type_atoms with the table of
-the bundled clayff library) and compared with the types of its MD input (system.data: same atom order).  Also reported: whether soapff would
+Each frame (elements, coordinates, box) is typed in the two steps of envff (envff.molecular.type_atoms with the table of
+the bundled clayff library) and compared with the types of its MD input (system.data: same atom order).  Also reported: whether envff would
 stop (an atom below 0.9, an atom whose bonds are not those of its reference atom), and the distances that decide the bond
 length of H-O: the longest O-H bond and the shortest H...O of an H to an O it is not bonded to (hydrogen bonds), with the
 bond length of the library (H-O 1.25 A) and the one of the default rule (halfway in the references: 1.54 A).
 
-    python water_md_frames.py          (soapff)  ->  ../results/clayff_water_md_frames.json"""
+    python water_md_frames.py          (envff)  ->  ../results/clayff_water_md_frames.json"""
 import glob
 import json
 import os
@@ -18,9 +18,9 @@ import numpy as np
 from ase.io import read
 from ase.neighborlist import neighbor_list
 
-import soapff
-from soapff import molecular as M
-from soapff_cui import core
+import envff
+from envff import molecular as M
+from envff_cui import core
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EX = os.path.join(HERE, "..")
@@ -54,7 +54,7 @@ def oh_distances(at):
 
 
 def main():
-    lib = soapff.load_library("clayff")
+    lib = envff.load_library("clayff")
     T = M.load_table(lib.table_path(log=lambda *a: None))
     res = dict(bond_lengths={k: v["r"] for k, v in T["bond_lengths"].items()}, frames={})
     for name, d in frames():

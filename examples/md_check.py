@@ -1,4 +1,4 @@
-"""Short MD with the force fields soapff writes, run in LAMMPS from Python (the LAMMPS Python module): TIP3P and SPC/E
+"""Short MD with the force fields envff writes, run in LAMMPS from Python (the LAMMPS Python module): TIP3P and SPC/E
 boxes of 216 waters (rigid: SHAKE, part of the force field), NVT then NPT; and kaolinite with water (ClayFF), NVT.
 
     python examples/md_check.py WORKDIR      (from the root of the repository) -> WORKDIR/md.json"""
@@ -13,7 +13,7 @@ from ase.build import molecule
 from lammps import lammps
 from lammps.formats import LogFile
 
-import soapff
+import envff
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import clay_md  # noqa: E402
@@ -35,7 +35,7 @@ box.write(os.path.join(W, "water216.extxyz"))
 
 for lib in ("tip3p", "spce"):
     t0 = time.time()
-    s = soapff.build(lib, os.path.join(W, "water216.extxyz"), os.path.join(W, lib), log=lambda *a: None)
+    s = envff.build(lib, os.path.join(W, "water216.extxyz"), os.path.join(W, lib), log=lambda *a: None)
     log = os.path.join(s.out_dir, "log.lammps")
     lmp = lammps(cmdargs=["-log", log, "-screen", "none"])
     lmp.commands_list(s.commands())          # the force field, with SHAKE on the water (fix rigid)
@@ -63,7 +63,7 @@ for lib in ("tip3p", "spce"):
     print(lib, out[lib], flush=True)
 
 t0 = time.time()
-s = soapff.build("clayff", "examples/clayff/kaolinite_water.extxyz", os.path.join(W, "kaolinite_water"), log=lambda *a: None)
+s = envff.build("clayff", "examples/clayff/kaolinite_water.extxyz", os.path.join(W, "kaolinite_water"), log=lambda *a: None)
 lmp = clay_md.start(s)                           # LAMMPS with the force field
 lmp.commands_list(clay_md.minimize() + clay_md.md(s, temp=300.0, relax_ps=0.5, nvt_ps=2.0))
 lmp.close()

@@ -1,7 +1,7 @@
-"""LAMMPS forces (kcal/mol/A) on every atom with soapff's force field (library oplsaa), compared with the forces of
+"""LAMMPS forces (kcal/mol/A) on every atom with envff's force field (library oplsaa), compared with the forces of
 Foyer's OPLS-AA in OpenMM (forces_openmm.py).  LAMMPS is run from Python (the LAMMPS Python module).
 
-    python forces_lammps.py TESTDIR openmm.npz WORK results/forces.json          (soapff, LAMMPS Python module)
+    python forces_lammps.py TESTDIR openmm.npz WORK results/forces.json          (envff, LAMMPS Python module)
 
 - chains in vacuum: the system.data and the coefficients of system.settings with lj/cut/coul/cut 999 A and boundary f f f
   (no cutoff, as OpenMM's NoCutoff);
@@ -16,7 +16,7 @@ import sys
 import numpy as np
 from lammps import lammps
 
-import soapff
+import envff
 
 T, OMM, W, OUT = sys.argv[1:5]
 omm = np.load(OMM)
@@ -39,10 +39,10 @@ res, pairs = {}, {}
 for name in sorted(omm.files):
     f = os.path.join(T, name + ".extxyz")
     if name.startswith("cell_"):
-        s = soapff.build("oplsaa", f, os.path.join(W, name), kspace="ewald 1.0e-8", **quiet)
+        s = envff.build("oplsaa", f, os.path.join(W, name), kspace="ewald 1.0e-8", **quiet)
         fl = forces(s, s.commands())
     else:
-        s = soapff.build("oplsaa", f, os.path.join(W, name), **quiet)
+        s = envff.build("oplsaa", f, os.path.join(W, name), **quiet)
         S = s.commands()
         first = lambda l: l.split()[0]                                          # noqa: E731
         styles = [l for l in S if first(l) in ("bond_style", "angle_style", "dihedral_style", "improper_style",

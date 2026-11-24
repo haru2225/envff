@@ -1,5 +1,5 @@
 """Many edge-bearing particles in one cell (paper: Table "clay test cases" and Fig. "nanogouge"): the initial state of a
-nano-gouge (Underwood & Bourg 2020), typed by soapff from its elements, coordinates and box alone.
+nano-gouge (Underwood & Bourg 2020), typed by envff from its elements, coordinates and box alone.
 
 build_gouge.py places N montmorillonite particles with edges on every side (the particle of ../montmorillonite_edge,
 2,292 atoms) at random positions and orientations in a periodic box (no two atoms of two particles nearer than 3.5 A; of
@@ -7,19 +7,19 @@ build_gouge.py places N montmorillonite particles with edges on every side (the 
 a water/clay mass ratio of 3 (Underwood & Bourg, J. Phys. Chem. C 124, 3702 (2020)).  Its data file carries the types of the
 particle (those of the particle's files) and ow, hw.  Typed here:
   wet      the initial state as built (particles, their Na+, water).  The water is put on a jittered grid with random
-           orientations, and a few molecules overlap (an H 1.1-1.25 A from the O of another molecule): soapff bonds them
+           orientations, and a few molecules overlap (an H 1.1-1.25 A from the O of another molecule): envff bonds them
            (H-O bond length 1.25 A) and stops on these atoms, whose bonds are not those of their type;
   wet_min  the same after a minimisation with the builder's force field (../clay_md.py: minimize; PPPM 1e-4, cutoff
            10 A), the first step of an MD of the nano-gouge.  Water O come nearer than the Al-O and Mg-O
-           bond lengths to edge Al and Mg (from 1.92 and 2.19 A): soapff takes the water molecules apart from the particles
+           bond lengths to edge Al and Mg (from 1.92 and 2.19 A): envff takes the water molecules apart from the particles
            (water_apart in the results: the bonds taken out), so that they are not bonded to these metals;
   dry      the same particles without the water: the edges in vacuum, next to the edges and faces of other particles.
-Each is typed with the edge library (soapff.build("clayff_edge", ...), strict) and compared with the types and charges of the
-data file.  For the smallest N also a LAMMPS single point (Ewald 1e-5, cutoff 10 A, special_bonds 0 0 0) of soapff's force
+Each is typed with the edge library (envff.build("clayff_edge", ...), strict) and compared with the types and charges of the
+data file.  For the smallest N also a LAMMPS single point (Ewald 1e-5, cutoff 10 A, special_bonds 0 0 0) of envff's force
 field against the builder's data and settings files (wet_min: the minimised data file; dry: the water deleted in LAMMPS).
 
-    python typing_test.py WORK [N ...]      (default N: 3 12; soapff and the LAMMPS Python module)
-        -> typing_results.json; WORK/gouge_N<N>.*: the builder's files, WORK/out_N<N>_{wet,wet_min,dry}/: soapff's files"""
+    python typing_test.py WORK [N ...]      (default N: 3 12; envff and the LAMMPS Python module)
+        -> typing_results.json; WORK/gouge_N<N>.*: the builder's files, WORK/out_N<N>_{wet,wet_min,dry}/: envff's files"""
 import csv
 import json
 import os
@@ -32,8 +32,8 @@ import numpy as np
 from ase import Atoms
 from lammps import lammps
 
-import soapff
-from soapff_cui import core
+import envff
+from envff_cui import core
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import clay_md  # noqa: E402  (examples/clay_md.py: the minimisation of the clay examples)
@@ -58,7 +58,7 @@ def build(n):
 
 
 def typed(at, truth, q0, name):
-    """at (elements, coordinates, box) -> soapff.build('clayff_edge') in WORK/out_<name>; compared with truth and q0"""
+    """at (elements, coordinates, box) -> envff.build('clayff_edge') in WORK/out_<name>; compared with truth and q0"""
     f = os.path.join(WORK, name + ".extxyz")
     a = Atoms(at.get_chemical_symbols(), positions=at.positions, cell=at.cell, pbc=True)
     a.wrap()
@@ -66,8 +66,8 @@ def typed(at, truth, q0, name):
     d = os.path.join(WORK, "out_" + name)
     t0 = time.time()
     try:
-        soapff.build("clayff_edge", f, d, log=quiet)
-    except soapff.TypingError as e:
+        envff.build("clayff_edge", f, d, log=quiet)
+    except envff.TypingError as e:
         return dict(atoms=len(at), stopped=str(e)[:600], seconds=round(time.time() - t0, 1))
     sec = time.time() - t0
     rows = list(csv.DictReader(open(os.path.join(d, "charges.csv"))))
@@ -140,9 +140,9 @@ for n in NS:
                              + [f"group water type {meta['type_hw']} {meta['type_ow']}", "delete_atoms group water bond yes"])):
             if "stopped" not in r[kind]:
                 written = [c.replace("kspace_style pppm 1.0e-5", "kspace_style ewald 1.0e-5")
-                           for c in soapff.System(os.path.join(WORK, f"out_N{n}_{kind}")).commands()]
+                           for c in envff.System(os.path.join(WORK, f"out_N{n}_{kind}")).commands()]
                 sp[kind] = {x: single_point(c, os.path.join(WORK, f"log.sp_N{n}_{kind}_{x}"))
-                            for x, c in (("builder", built + ["kspace_style ewald 1.0e-5"]), ("soapff", written))}
+                            for x, c in (("builder", built + ["kspace_style ewald 1.0e-5"]), ("envff", written))}
                 print(n, kind, "single point", sp[kind], flush=True)
         r["single_point"] = sp
     res[f"N{n}"] = r

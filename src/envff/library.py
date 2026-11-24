@@ -1,4 +1,4 @@
-"""soapff libraries: a text file (.txt) that names the force field, the reference structures (atoms with a known type and
+"""envff libraries: a text file (.txt) that names the force field, the reference structures (atoms with a known type and
 charge) and the parameters, so that a library can be read, copied and extended by hand.
 
 Format (one file per library; '#' starts a comment):
@@ -40,9 +40,9 @@ Format (one file per library; '#' starts a comment):
                                                                   with the type names in the comments of Masses and Bonds;
                                                                   Si, Al, Mg, Fe and Ti are bonded to the O within 2.5 A)
 
-Libraries are found by name in $SOAPFF_LIBRARY_PATH, ~/.soapff/libraries and the libraries bundled with soapff (in this
-order), or given as a path.  The table of SOAP vectors of the references is computed once and kept in ~/.cache/soapff
-($SOAPFF_CACHE); any change of the references or of [soap] makes a new one."""
+Libraries are found by name in $ENVFF_LIBRARY_PATH, ~/.envff/libraries and the libraries bundled with envff (in this
+order), or given as a path.  The table of SOAP vectors of the references is computed once and kept in ~/.cache/envff
+($ENVFF_CACHE); any change of the references or of [soap] makes a new one."""
 import hashlib
 import json
 import os
@@ -63,12 +63,12 @@ class LibraryError(ValueError):
 
 def search_path():
     """the folders where libraries are looked for by name"""
-    env = [p for p in os.environ.get("SOAPFF_LIBRARY_PATH", "").split(os.pathsep) if p]
-    return env + [os.path.join(os.path.expanduser("~"), ".soapff", "libraries"), BUNDLED]
+    env = [p for p in os.environ.get("ENVFF_LIBRARY_PATH", "").split(os.pathsep) if p]
+    return env + [os.path.join(os.path.expanduser("~"), ".envff", "libraries"), BUNDLED]
 
 
 def cache_dir():
-    d = os.environ.get("SOAPFF_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "soapff")
+    d = os.environ.get("ENVFF_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "envff")
     os.makedirs(d, exist_ok=True)
     return d
 
@@ -153,7 +153,7 @@ class Library:
         raw = parse(self.path)
         bad = sorted(set(raw["library"]) - set(LIBRARY_KEYS))
         if bad:
-            raise LibraryError(f"{self.path}: [library] takes {', '.join(LIBRARY_KEYS)} only, not {', '.join(bad)} (soapff "
+            raise LibraryError(f"{self.path}: [library] takes {', '.join(LIBRARY_KEYS)} only, not {', '.join(bad)} (envff "
                                f"has no engines: every library is typed and written the same way, its force field in "
                                f"[types], [bonds], [angles], [dihedrals], [impropers] and [lammps])")
         parent = raw["library"].get("extends")
@@ -187,7 +187,7 @@ class Library:
         self.impropers = self._table("impropers", 4, 3)
 
     def __repr__(self):
-        return f"<soapff Library {self.name} ({len(self.references)} references) {self.path}>"
+        return f"<envff Library {self.name} ({len(self.references)} references) {self.path}>"
 
     # ------------------------------------------------------------------------------------------- tables
     def _references(self):
@@ -274,7 +274,7 @@ class Library:
         if not os.path.isfile(out):
             if not build:
                 return None
-            log(f"soapff: library {self.name}: computing the SOAP table of {len(self.references)} references "
+            log(f"envff: library {self.name}: computing the SOAP table of {len(self.references)} references "
                 f"(once; kept in {out})")
             tmp = out[:-4] + f".tmp{os.getpid()}.npz"
             from .molecular import build_table
@@ -293,9 +293,9 @@ def dscribe_version():
 
 
 def software_versions():
-    """the versions of soapff and dscribe, for report.json"""
+    """the versions of envff and dscribe, for report.json"""
     from . import __version__
-    return dict(soapff=__version__, dscribe=dscribe_version())
+    return dict(envff=__version__, dscribe=dscribe_version())
 
 
 def load(name_or_path):

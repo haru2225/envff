@@ -1,4 +1,4 @@
-"""OpenMM forces (kcal/mol/A) on every atom with Foyer's OPLS-AA, for the comparison with the forces of the files soapff
+"""OpenMM forces (kcal/mol/A) on every atom with Foyer's OPLS-AA, for the comparison with the forces of the files envff
 writes (forces_lammps.py).
 
     python forces_openmm.py TESTDIR OUT.npz          (foyer, parmed, openmm)

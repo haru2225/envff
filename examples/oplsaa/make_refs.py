@@ -1,6 +1,6 @@
 """The references of the library oplsaa and the test structures, typed by Foyer (OPLS-AA, oplsaa.xml).
 
-    python make_refs.py LIBDIR TESTDIR        (rdkit, openbabel, foyer, openmm; LIBDIR = ../../src/soapff/libraries)
+    python make_refs.py LIBDIR TESTDIR        (rdkit, openbabel, foyer, openmm; LIBDIR = ../../src/envff/libraries)
 
 References (LIBDIR/oplsaa/*.extxyz, listed in [references] of LIBDIR/oplsaa.txt), for each of the 11 polymers of
 polymers.POLYMERS: a 5-mer as built (Open Babel, an extended chain, then minimised with Foyer's force field), another

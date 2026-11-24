@@ -1,4 +1,4 @@
-# soapff library: SPC/E water (Berendsen et al. 1987, rigid) with the ions of OpenMM amber14/spce.xml: Joung-Cheatham monovalent ions for SPC/E (2008) and Li-Merz 12-6 divalent ions (2013).
+# envff library: SPC/E water (Berendsen et al. 1987, rigid) with the ions of OpenMM amber14/spce.xml: Joung-Cheatham monovalent ions for SPC/E (2008) and Li-Merz 12-6 divalent ions (2013).
 # Parameters converted from OpenMM 8.6.1 (amber14/spce.xml) by examples/water/make_library_txt.py.
 # The water is rigid: system.settings ends with fix shake on the O-H bonds and the H-O-H angle (in a minimisation LAMMPS
 # turns the constraints into stiff restraints).  The force constants below are used without it (System.commands(rigid=False)).

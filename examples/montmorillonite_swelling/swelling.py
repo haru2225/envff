@@ -1,6 +1,6 @@
 """The swelling curve of a clay in LAMMPS (Cygan et al. 2004): water molecules are added to the interlayer state by state,
 each state is relaxed and run in NPT, and the cell is written to swelling.dat (d001 = lz; read by analyze_swelling.py,
-function swelling).  This code was soapff_cui.core.swelling_schedule / swelling_lines; soapff now writes the force field
+function swelling).  This code was envff_cui.core.swelling_schedule / swelling_lines; envff now writes the force field
 only, so it lives here, with the example that uses it (make_run.py).
 
   swelling_schedule(...)   the water counts of the states
@@ -8,8 +8,8 @@ only, so it lives here, with the example that uses it (make_run.py).
                            and the lmp executable (as the run stored in run/)
   run(lmp, ...)            the same commands, given to the LAMMPS Python module; the loops are Python loops
 
-The structure needs the water types, bond and angle (soapff.build(..., reserve_water=True)) and a molecule file water.mol
-of one water (soapff_cui.core.water_molecule) in the folder `out`."""
+The structure needs the water types, bond and angle (envff.build(..., reserve_water=True)) and a molecule file water.mol
+of one water (envff_cui.core.water_molecule) in the folder `out`."""
 import os
 
 ION_NAMES = ("Na", "K", "Ca", "Cs", "Ba", "Cl")
@@ -60,7 +60,7 @@ def _blocks(type_ids, n_nonwater, n_water0, mol_max, temp, press, timestep_fs, t
              f"run {s_avg}",
              "unfix sw_out", "unfix sw_npt",
              f"write_dump all custom {f('swelling_states.lammpstrj')} id type x y z modify append yes"]
-    head = [f"# swelling curve (soapff; Cygan et al. 2004): water added to the interlayer ({len(up)} states), "
+    head = [f"# swelling curve (envff; Cygan et al. 2004): water added to the interlayer ({len(up)} states), "
             + (f"then removed ({len(down)} states); " if down else "")
             + f"each state NPT {eq_ps:g} ps + {avg_ps:g} ps (recorded); d001 = lz in swelling.dat",
             f"velocity all create {T} {seed} mom yes rot no dist gaussian",

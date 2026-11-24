@@ -1,4 +1,4 @@
-"""soapff (library oplsaa, the SOAP of each atom only) on the test structures, which are not references of the library,
+"""envff (library oplsaa, the SOAP of each atom only) on the test structures, which are not references of the library,
 against the types and charges Foyer gives them (the columns fftype / ffcharge of test/*.extxyz, written by make_refs.py).
 
     python test_typing.py test WORKDIR results/typing.json"""
@@ -11,12 +11,12 @@ import time
 import ase.io
 import numpy as np
 
-import soapff
+import envff
 
 T, W, OUT = sys.argv[1:4]
 quiet = lambda *a: None                                                          # noqa: E731
 t0 = time.time()
-lib = soapff.load_library("oplsaa")
+lib = envff.load_library("oplsaa")
 lib.table_path(log=quiet)
 res = dict(library=f"{lib.name} ({len(lib.references)} references)", table_seconds=round(time.time() - t0, 1), structures={})
 for f in sorted(glob.glob(os.path.join(T, "*.extxyz"))):
@@ -24,8 +24,8 @@ for f in sorted(glob.glob(os.path.join(T, "*.extxyz"))):
     ref = ase.io.read(f)
     t1 = time.time()
     try:
-        s = soapff.build("oplsaa", f, os.path.join(W, name), log=quiet)
-    except soapff.TypingError as e:                  # stopped (e.g. a bond stretched beyond the cutoff in a hot frame)
+        s = envff.build("oplsaa", f, os.path.join(W, name), log=quiet)
+    except envff.TypingError as e:                  # stopped (e.g. a bond stretched beyond the cutoff in a hot frame)
         res["structures"][name] = dict(atoms=len(ref), stopped=str(e)[:600])
         print(f"{name:16s} {len(ref):5d} atoms  stopped: {str(e)[:300]}", flush=True)
         continue

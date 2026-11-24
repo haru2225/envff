@@ -1,9 +1,9 @@
 """A type that clayff has no reference of (paper: the obss example).  In the dry Na montmorillonite reference, one Si next to
 an obos O (an O next to an octahedral Mg) is changed to Al.  That O then touches both a tetrahedral and an octahedral
-substitution, which ClayFF types obss; no clayff reference has an obss.  soapff finds the obts rows nearest, but the bonded
+substitution, which ClayFF types obss; no clayff reference has an obss.  envff finds the obts rows nearest, but the bonded
 elements of the O (Al2 Mg1) are those of no obts reference atom, so the build stops with a TypingError and names the atoms.
 
-    python obss_check.py WORK          (soapff)  ->  ../results/clayff_obss_check.json"""
+    python obss_check.py WORK          (envff)  ->  ../results/clayff_obss_check.json"""
 import json
 import os
 import sys
@@ -12,11 +12,11 @@ import numpy as np
 from ase import Atoms
 from ase.neighborlist import neighbor_list
 
-import soapff
-from soapff_cui import core
+import envff
+from envff_cui import core
 
 EX = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REF = os.path.join(os.path.dirname(soapff.__file__), "libraries", "clayff", "bulk", "montmorillonite_dry_Na.data")
+REF = os.path.join(os.path.dirname(envff.__file__), "libraries", "clayff", "bulk", "montmorillonite_dry_Na.data")
 OUT = os.path.join(EX, "results", "clayff_obss_check.json")
 
 
@@ -33,9 +33,9 @@ def main(work):
     res = dict(reference=os.path.basename(REF), changed=f"Si{si + 1} -> Al (next to O{o + 1}, obos)",
                rule_type_of_O=str(rule[o]))
     try:
-        soapff.build("clayff", new, work, log=lambda *a: None)
+        envff.build("clayff", new, work, log=lambda *a: None)
         res["stopped"] = False
-    except soapff.TypingError as e:
+    except envff.TypingError as e:
         res["stopped"] = True
         res["message"] = str(e)
     json.dump(res, open(OUT, "w"), indent=1)

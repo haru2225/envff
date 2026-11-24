@@ -1,12 +1,12 @@
-"""soapff: the force field of any structure for LAMMPS, from a library of reference structures (SOAP).
+"""envff: the force field of any structure for LAMMPS, from a library of reference structures (SOAP).
 
-soapff types every atom and writes the force field (system.data, system.settings); the rest (minimisation, MD, analysis) is
+envff types every atom and writes the force field (system.data, system.settings); the rest (minimisation, MD, analysis) is
 written in LAMMPS, here with its Python module (pip install "lammps[mpi]"):
 
-    import soapff
+    import envff
     from lammps import lammps
 
-    s = soapff.build("oplsaa", "cell_PE.extxyz", "pe_out")   # library, structure file (any format ASE reads, or LAMMPS data)
+    s = envff.build("oplsaa", "cell_PE.extxyz", "pe_out")   # library, structure file (any format ASE reads, or LAMMPS data)
     s.types[:3], s.charges[:3]                               # the type and charge of every atom (charges.csv)
     lmp = lammps()
     lmp.commands_list(s.commands())                          # the force field (system.settings, read_data system.data)
@@ -17,14 +17,14 @@ written in LAMMPS, here with its Python module (pip install "lammps[mpi]"):
     run 100000
     ''')
 
-    soapff.libraries()         # the libraries that can be given by name
-    soapff.new_library("mine", extends="clayff")         # ~/.soapff/libraries/mine.txt
-    soapff.add_reference("mine", "annite.data")           # a reference structure with its types and charges
+    envff.libraries()         # the libraries that can be given by name
+    envff.new_library("mine", extends="clayff")         # ~/.envff/libraries/mine.txt
+    envff.add_reference("mine", "annite.data")           # a reference structure with its types and charges
 
-The command line does the same: soapff list | info LIB | build LIB STRUCTURE -o OUT | new NAME --extends LIB |
-add-reference LIB FILE   (python -m soapff --help); a LAMMPS input then includes OUT/system.settings.
+The command line does the same: envff list | info LIB | build LIB STRUCTURE -o OUT | new NAME --extends LIB |
+add-reference LIB FILE   (python -m envff --help); a LAMMPS input then includes OUT/system.settings.
 
-Each library is a text file (see soapff.library): the reference structures and the parameters of the force field (ClayFF,
+Each library is a text file (see envff.library): the reference structures and the parameters of the force field (ClayFF,
 OPLS-AA, TIP3P / SPC/E water and ions, ...).  Every library is typed and written the same way."""
 from .api import System, add_reference, build, new_library, read_structure
 from .library import Library, LibraryError
@@ -32,7 +32,7 @@ from .library import available as _available
 from .library import load as load_library
 from .molecular import TypingError, write_reference
 
-__version__ = "1.0.1"
+__version__ = "2.0.0"
 
 
 def libraries():

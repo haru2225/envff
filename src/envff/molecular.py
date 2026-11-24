@@ -1,4 +1,4 @@
-"""The typing of soapff, for any force field written in the tables of a library (types, bonds, angles, dihedrals, impropers).
+"""The typing of envff, for any force field written in the tables of a library (types, bonds, angles, dihedrals, impropers).
 
 Every atom gets its type and charge from the most similar atom of the references (atoms with a known type, charge and bonds),
 in two steps:
@@ -38,7 +38,7 @@ def read_reference(path):
     fftype and ffcharge) or a LAMMPS data file with the type names in the comments of Masses."""
     name = os.path.basename(path)
     if path.endswith((".data", ".lmp", ".lammps")):
-        from soapff_cui.core import read_lammps_data
+        from envff_cui.core import read_lammps_data
         at, q, types = read_lammps_data(path)
         if types is None:
             raise ValueError(f"{path}: the Masses section must name every type (e.g. '1 12.011  # CT')")
@@ -144,7 +144,7 @@ def reference_bonds(at, path):
     col = at.arrays.get("bonds")
     if col is None:
         raise ValueError(f"{path}: a reference needs its bonds: the per-atom column bonds (the 1-based ids of the bonded "
-                         f"atoms, comma separated, '-' for none; soapff.write_reference(..., bonds=...) writes it)")
+                         f"atoms, comma separated, '-' for none; envff.write_reference(..., bonds=...) writes it)")
     pairs = [(i, int(x) - 1) for i, c in enumerate(col) for x in str(c).split(",") if x not in ("-", "")]
     bad = [(i, j) for i, j in pairs if not 0 <= j < len(at) or (j, i) not in set(pairs)]
     if bad:
@@ -577,7 +577,7 @@ def _match(key, rows, wild="X", ckey=None):
 
 
 def water_types(lib, table):
-    """the water of the library, for the water types reserved in system.data (soapff.build reserve_water): the O type of the
+    """the water of the library, for the water types reserved in system.data (envff.build reserve_water): the O type of the
     water molecules of the references (an O bonded to two H and nothing else), the H type of its H-O-H row of [angles], and
     the rows of the O-H bond and the H-O-H angle -> dict(o, h, bond, angle)"""
     el = {t: v["element"] for t, v in lib.types.items()}

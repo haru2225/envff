@@ -1,5 +1,5 @@
 """The run of run/: the force field of dry.extxyz with the bundled clayff library, the water types, bond and angle reserved
-in system.data / system.settings (soapff.build(..., reserve_water=True)), water.mol, then the minimisation of ../clay_md.py
+in system.data / system.settings (envff.build(..., reserve_water=True)), water.mol, then the minimisation of ../clay_md.py
 and the swelling curve of swelling.py with the water counts
 4 8 12 16 20 25 32 40 48 59 (NPT 30 + 20 ps each).  The commands are written to in.lammps (include system.settings; the
 input of the stored run, made on another computer with lmp -in in.lammps) and, with --run, given to the LAMMPS Python
@@ -13,8 +13,8 @@ import os
 import shutil
 import sys
 
-import soapff
-from soapff_cui import core
+import envff
+from envff_cui import core
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))                 # clay_md.py
@@ -34,7 +34,7 @@ OUT = os.path.abspath(a.out)
 if os.path.isdir(OUT):
     shutil.rmtree(OUT)
 # the force field; the water types ow, hw, its O-H bond and H-O-H angle reserved for the water added in LAMMPS
-s = soapff.build("clayff", os.path.join(HERE, "dry.extxyz"), OUT, reserve_water=True, log=lambda *x: None)
+s = envff.build("clayff", os.path.join(HERE, "dry.extxyz"), OUT, reserve_water=True, log=lambda *x: None)
 rep = s.report
 print("min similarity", round(rep["min_similarity_soap"], 4), "charge sum", round(rep["charge_sum"], 4))
 tid = s.type_ids

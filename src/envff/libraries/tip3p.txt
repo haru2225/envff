@@ -1,4 +1,4 @@
-# soapff library: TIP3P water (Jorgensen et al. 1983, rigid) with the ions of OpenMM amber14/tip3p.xml: Joung-Cheatham monovalent ions (2008) and Li-Merz 12-6 divalent ions (2013).
+# envff library: TIP3P water (Jorgensen et al. 1983, rigid) with the ions of OpenMM amber14/tip3p.xml: Joung-Cheatham monovalent ions (2008) and Li-Merz 12-6 divalent ions (2013).
 # Parameters converted from OpenMM 8.6.1 (amber14/tip3p.xml) by examples/water/make_library_txt.py.
 # The water is rigid: system.settings ends with fix shake on the O-H bonds and the H-O-H angle (in a minimisation LAMMPS
 # turns the constraints into stiff restraints).  The force constants below are used without it (System.commands(rigid=False)).

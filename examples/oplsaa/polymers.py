@@ -124,7 +124,7 @@ def foyer_types(mols, xyz, box=None):
 
 # ------------------------------------------------------------------ files
 def write_extxyz(path, sym, xyz, types, charges, box=None, comment="", bonds=None):
-    """extxyz with the per-atom columns fftype and ffcharge (what soapff reads in a reference, and the right answer of a
+    """extxyz with the per-atom columns fftype and ffcharge (what envff reads in a reference, and the right answer of a
     test) and, with bonds (0-based pairs), the column bonds (the 1-based ids of the bonded atoms) that a reference needs"""
     lat = (f'Lattice="{box[0]:.6f} 0 0 0 {box[1]:.6f} 0 0 0 {box[2]:.6f}" pbc="T T T"' if box is not None
            else 'pbc="F F F"')

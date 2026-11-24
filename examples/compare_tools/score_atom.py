@@ -1,8 +1,8 @@
-"""atom's types and charges against soapff's (the right ones of the validation table).  atom's type names are mapped to
+"""atom's types and charges against envff's (the right ones of the validation table).  atom's type names are mapped to
 Cygan's with the correspondence atom itself gives in forcefield_functions/clayff_param.m (O -> ob, Omg -> obos,
 Oalt -> obts, Odsub -> obss, Ohmg -> ohs, Oh -> oh, Si -> st, Al -> ao, Alt -> at, Mgo -> mgo, Mgh -> mgh, H -> ho,
 Ow -> ow, Hw -> hw), plus its newer names for the O of the basal plane and of the apex (Ob, Op -> ob; Obs, Ops -> obts).
-An atom's type differs when its mapped name is not soapff's; its charge differs when it is off by more than 1e-3 e.
+An atom's type differs when its mapped name is not envff's; its charge differs when it is off by more than 1e-3 e.
 usage: python score_atom.py IN OUT      (IN from dump_clay.py, OUT from run_atom.m; writes OUT/score.json)"""
 import collections, glob, json, os, re, sys
 import numpy as np

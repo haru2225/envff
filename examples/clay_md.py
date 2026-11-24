@@ -1,15 +1,15 @@
 """The MD protocol of the clay examples, as LAMMPS commands for the LAMMPS Python module.
 
-soapff writes the force field only (system.data, system.settings).  The runs of the clay examples are written here, in
+envff writes the force field only (system.data, system.settings).  The runs of the clay examples are written here, in
 LAMMPS: each function returns a list of commands, given to LAMMPS with lmp.commands_list(...), or written to an input
 file for a run elsewhere (input_file).  They are the commands of the earlier in.lammps of these examples, so the results
 kept in the folders are those of these runs.
 
-    import soapff
+    import envff
     from lammps import lammps
     import clay_md
 
-    s = soapff.build("clayff", "kaolinite_water.extxyz", "out")
+    s = envff.build("clayff", "kaolinite_water.extxyz", "out")
     lmp = lammps(cmdargs=["-log", "out/log.lammps", "-screen", "none"])
     lmp.commands_list(s.commands())                     # the force field
     lmp.commands_list(clay_md.minimize())               # two-stage minimisation
@@ -80,7 +80,7 @@ def md(s, temp=300.0, nvt_ps=50.0, npt_ps=0.0, press=1.0, baro="aniso", relax_ps
 
 
 def start(s, log="log.lammps", screen=False, cmdargs=()):
-    """a LAMMPS instance (Python module) with the force field of the soapff System `s`; log in its folder"""
+    """a LAMMPS instance (Python module) with the force field of the envff System `s`; log in its folder"""
     from lammps import lammps
     lmp = lammps(cmdargs=["-log", os.path.join(s.out_dir, log)] + ([] if screen else ["-screen", "none"]) + list(cmdargs))
     lmp.commands_list(s.commands())
@@ -112,7 +112,7 @@ def run(s, commands, name="in.min", log="log.min"):
 def input_file(s, commands, name="in.lammps"):
     """the same commands as a LAMMPS input in the folder of `s` (for a run on another computer: lmp -in in.lammps there);
     paths are made relative to the folder"""
-    L = ["# the force field (soapff)", "include system.settings"]
+    L = ["# the force field (envff)", "include system.settings"]
     L += [c.replace(s.out_dir + os.sep, "") for c in commands]
     path = os.path.join(s.out_dir, name)
     open(path, "w").write("\n".join(L) + "\n")

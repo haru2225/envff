@@ -1,14 +1,16 @@
-# soapff
+# envff
 
-soapff is a Python package that turns a structure file into a force field for LAMMPS. It assigns a force-field type and a charge to every atom. It does this by comparing each atom's local environment (SOAP descriptor) with reference structures whose types and charges are known. It then writes the LAMMPS data and settings files.
+envff is a Python package that turns a structure file into a force field for LAMMPS. It assigns a force-field type and a charge to every atom. It does this by comparing each atom's local environment, as a descriptor, with reference structures whose types and charges are known. It then writes the LAMMPS data and settings files. The method does not depend on the descriptor; this version uses SOAP.
 
-soapff stops there. The simulation itself (minimisation, NVT, NPT, output, analysis) is written in LAMMPS, for example with the LAMMPS Python module:
+envff was called soapff up to version 1.0.1 (tags `v1.0.0`, `v1.0.1`). Version 2.0.0 renames the package (`import envff`, the command `envff`, `$ENVFF_CACHE`, `$ENVFF_LIBRARY_PATH`, `~/.envff/libraries`); the typing code is that of 1.0.1. Files written before the rename (the `report.json`, `system.settings`, logs and inputs stored in the examples) carry the old name.
+
+envff stops there. The simulation itself (minimisation, NVT, NPT, output, analysis) is written in LAMMPS, for example with the LAMMPS Python module:
 
 ```python
-import soapff
+import envff
 from lammps import lammps
 
-s = soapff.build("oplsaa", "pe_melt.extxyz", "pe_out")  # library, structure file (elements, coordinates, cell)
+s = envff.build("oplsaa", "pe_melt.extxyz", "pe_out")  # library, structure file (elements, coordinates, cell)
 lmp = lammps()
 lmp.commands_list(s.commands())                          # the force field
 lmp.commands_string("""
@@ -23,31 +25,31 @@ lmp.get_thermo("density")
 - **Structure files:** any format ASE reads (cif, xyz, extxyz, pdb, POSCAR, ...), a LAMMPS data file, or an `ase.Atoms`.
 - **Libraries:** text files. Each one names the reference structures and gives the force-field parameters. Users can extend a bundled library or write their own.
 - **Bundled libraries:** ClayFF (clay minerals), OPLS-AA (polymers: 11 polymers and their copolymers, types and charges as Foyer gives them), TIP3P and SPC/E (water and ions).
-- **Checks:** an atom whose environment is not in the library (similarity below the threshold) stops the build with an error that names the atom. So does a molecule whose charge is not a whole number: when the charges belong to the types, as in OPLS-AA and the water models, a mistyped atom of another charge shows there even when its similarity is above the threshold (a junction of a block copolymer, a conformation the references do not cover). The error lists the atoms of that molecule with the smallest margins first. The similarity of every atom, and its margin over the nearest reference with another type or charge, go to `charges.csv`; the atoms with the smallest margins are listed in `report.json`. In the tests of `examples/oplsaa`, soapff either wrote a force field with every atom right or stopped. What these checks cannot see is a confusion of two types with the same charge, and, in a mineral layer of ClayFF (not checked for its charge), of two types with the same bonded elements and another charge (the octahedral Mg mgo and mgh). The net charge of the structure is written to `report.json` (`charge_sum`) and the log, not checked: a clay layer or particle may carry a charge.
+- **Checks:** an atom whose environment is not in the library (similarity below the threshold) stops the build with an error that names the atom. So does a molecule whose charge is not a whole number: when the charges belong to the types, as in OPLS-AA and the water models, a mistyped atom of another charge shows there even when its similarity is above the threshold (a junction of a block copolymer, a conformation the references do not cover). The error lists the atoms of that molecule with the smallest margins first. The similarity of every atom, and its margin over the nearest reference with another type or charge, go to `charges.csv`; the atoms with the smallest margins are listed in `report.json`. In the tests of `examples/oplsaa`, envff either wrote a force field with every atom right or stopped. What these checks cannot see is a confusion of two types with the same charge, and, in a mineral layer of ClayFF (not checked for its charge), of two types with the same bonded elements and another charge (the octahedral Mg mgo and mgh). The net charge of the structure is written to `report.json` (`charge_sum`) and the log, not checked: a clay layer or particle may carry a charge.
 
 ## Installation
 
 ```bash
-git clone https://github.com/haru2225/soapff.git
-pip install -e soapff          # Python >= 3.9; installs numpy, scipy, ase, dscribe
+git clone https://github.com/haru2225/envff.git
+pip install -e envff          # Python >= 3.9; installs numpy, scipy, ase, dscribe
 ```
 
-soapff itself does not run LAMMPS and does not import it. To run the simulations from Python, install the LAMMPS Python module, e.g. `pip install "lammps[mpi]"` (LAMMPS 22 Jul 2025 with KSPACE, MOLECULE, EXTRA-MOLECULE, RIGID and MPI; this wheel has no OpenMP threads, so a run in parallel is `mpirun -np 4 python script.py`, where the script reads a folder built beforehand with `soapff.System("out").commands()`), or use any LAMMPS build with its Python module (conda, your own build with GPU or MPI). The files soapff writes also work with the `lmp` executable: `include system.settings` in a LAMMPS input.
+envff itself does not run LAMMPS and does not import it. To run the simulations from Python, install the LAMMPS Python module, e.g. `pip install "lammps[mpi]"` (LAMMPS 22 Jul 2025 with KSPACE, MOLECULE, EXTRA-MOLECULE, RIGID and MPI; this wheel has no OpenMP threads, so a run in parallel is `mpirun -np 4 python script.py`, where the script reads a folder built beforehand with `envff.System("out").commands()`), or use any LAMMPS build with its Python module (conda, your own build with GPU or MPI). The files envff writes also work with the `lmp` executable: `include system.settings` in a LAMMPS input.
 
-The clay examples place water around a mineral with [packmol](https://m3g.github.io/packmol/) (`soapff_cui.water`).
+The clay examples place water around a mineral with [packmol](https://m3g.github.io/packmol/) (`envff_cui.water`).
 
 Optional extras:
-- `pip install -e "soapff[examples]"`: what the examples need to run their MD and plots (the LAMMPS Python module, matplotlib, RDKit).
-- `pip install -e "soapff[surfaces]"`: (001) slabs of the minerals (pymatgen).
+- `pip install -e "envff[examples]"`: what the examples need to run their MD and plots (the LAMMPS Python module, matplotlib, RDKit).
+- `pip install -e "envff[surfaces]"`: (001) slabs of the minerals (pymatgen).
 
 ## Usage
 
 ```python
-import soapff
+import envff
 
-soapff.libraries()                                     # the libraries that can be given by name
-s = soapff.build("clayff", "kaolinite.cif")            # writes kaolinite_soapff/ in the current folder
-s = soapff.build("oplsaa", "melt_PE.extxyz", "out")     # a polymer melt, into out/
+envff.libraries()                                     # the libraries that can be given by name
+s = envff.build("clayff", "kaolinite.cif")            # writes kaolinite_envff/ in the current folder
+s = envff.build("oplsaa", "melt_PE.extxyz", "out")     # a polymer melt, into out/
 s.files                  # system.data, system.settings, charges.csv, report.json in s.out_dir
 s.types, s.charges       # the type and charge of every atom
 s.commands()             # the force field as LAMMPS commands (system.settings, with the path of system.data)
@@ -57,21 +59,21 @@ s.report                 # report.json: similarities, margins, terms, warnings, 
 
 The force field contains everything that belongs to the model: units, styles, coefficients, `special_bonds`, mixing, long-range Coulomb, and SHAKE for rigid water (`fix rigid`, at the end of `system.settings`). `s.commands(rigid=False)` leaves SHAKE out, e.g. for a single-point force of the flexible molecule. Everything else is written in LAMMPS. `examples/quickstart.py` runs an NPT this way, `examples/polymer_smiles.py` makes a PMMA chain from its SMILES (RDKit), types it and runs an NVT, and every example in `examples/` runs its MD with the LAMMPS Python module.
 
-Options of `soapff.build`:
+Options of `envff.build`:
 
 - `cutoff`, `kspace` (e.g. `"ewald 1.0e-5"`), `boundary` (e.g. `"p p f"`: MSM or the slab correction is chosen for the non-periodic faces, and atoms are reflected at fixed faces).
 - `strict=False`: write the force field even when some atoms are not in the library.
 - `reserve_water=True`: the water types, bond and angle of the library are written even when the structure has no water, so that water can be added in LAMMPS (the swelling curve, `examples/montmorillonite_swelling`).
 - `padding`: a structure without a cell, such as an xyz file or a PDB file without CRYST1, is put in a box this much larger (Å).
 
-The command `soapff` does the same:
+The command `envff` does the same:
 
 ```bash
-soapff list
-soapff info oplsaa
-soapff build oplsaa cell_PE.extxyz -o out      # out/system.data, out/system.settings: include it in a LAMMPS input
-soapff new mine --extends oplsaa
-soapff add-reference mine PE4_PEO3.extxyz
+envff list
+envff info oplsaa
+envff build oplsaa cell_PE.extxyz -o out      # out/system.data, out/system.settings: include it in a LAMMPS input
+envff new mine --extends oplsaa
+envff add-reference mine PE4_PEO3.extxyz
 ```
 
 ## Libraries
@@ -85,7 +87,7 @@ soapff add-reference mine PE4_PEO3.extxyz
 | `tip3p` | Water, NaCl and 14 ions | TIP3P (rigid), Joung–Cheatham 2008 monovalent and Li–Merz 2013 divalent ions |
 | `spce` | The same, for SPC/E | SPC/E (rigid) and its ions |
 
-**Library files.** Each library is a text file (`src/soapff/libraries/*.txt`) with these sections:
+**Library files.** Each library is a text file (`src/envff/libraries/*.txt`) with these sections:
 
 - `[library]`: `name`, `reference` (the papers of the force field) and, for a library built on another, `extends`.
 - `[soap]`, `[lammps]`: the descriptor (and the similarity threshold) and the LAMMPS styles.
@@ -93,9 +95,9 @@ soapff add-reference mine PE4_PEO3.extxyz
 - `[types]`, `[bonds]`, `[angles]`, `[dihedrals]`, `[impropers]`: the parameters, in every library (the clayff libraries too: the ClayFF values of Cygan et al. 2004, and the particle's for `clayff_edge`). The charges are those of the reference atoms.
 - `[references]`: the reference structures. These are extxyz files with the per-atom columns `fftype`, `ffcharge` and `bonds` (the 1-based ids of the bonded atoms), or LAMMPS data files with the type names in the Masses section and a Bonds section (Si, Al, Mg, Fe and Ti are bonded to the O within 2.5 Å).
 
-The docstring of `soapff.library` gives the full format. Libraries are looked up by name in `$SOAPFF_LIBRARY_PATH`, then `~/.soapff/libraries`, then the bundled folder (`soapff list --paths`).
+The docstring of `envff.library` gives the full format. Libraries are looked up by name in `$ENVFF_LIBRARY_PATH`, then `~/.envff/libraries`, then the bundled folder (`envff list --paths`).
 
-**Your own library.** First, `soapff.new_library("mine", extends="oplsaa")` writes `~/.soapff/libraries/mine.txt`. Then `soapff.add_reference("mine", molecule, types=[...], charges=[...], bonds=[...])` adds a reference, and any parameter rows that are needed go into the text file. The table of reference environments is computed once and cached in `~/.cache/soapff`. It is computed again when the references or the descriptor settings change. See `examples/oplsaa/user_library.py` (the junction of a block copolymer, extending `oplsaa`).
+**Your own library.** First, `envff.new_library("mine", extends="oplsaa")` writes `~/.envff/libraries/mine.txt`. Then `envff.add_reference("mine", molecule, types=[...], charges=[...], bonds=[...])` adds a reference, and any parameter rows that are needed go into the text file. The table of reference environments is computed once and cached in `~/.cache/envff`. It is computed again when the references or the descriptor settings change. See `examples/oplsaa/user_library.py` (the junction of a block copolymer, extending `oplsaa`).
 
 **Typing.**
 Every library is typed and written the same way, in two steps:
@@ -105,7 +107,7 @@ Every library is typed and written the same way, in two steps:
 
 The build stops when an atom is below the similarity threshold, when an atom's bonds are not those of its type in the references, when a molecule's charge is not a whole number, or when an element is not in the library.
 
-**Force field.** Any force field with bonds, angles, dihedrals and impropers, given by type or by class. The bonds of step 1 of a type that no row of `[bonds]` names (the metals and bridging O of ClayFF) only give the SOAP its neighbourhood: they are not bonds of the force field, and the molecule they hold (a mineral layer, whose ClayFF charges do not add up to a whole number) is not checked for its charge. An angle on such a bond (the M–O–H of ClayFF, the edge M–O–M of `clayff_edge`) is written when a row of `[angles]` gives it. The charge comes with the type from the nearest row, so it is right only when the charge of a type is decided within 4 bonds (as in OPLS-AA, the water models and ClayFF); a force field that gives each residue its own charges (protein force fields) is outside what soapff types.
+**Force field.** Any force field with bonds, angles, dihedrals and impropers, given by type or by class. The bonds of step 1 of a type that no row of `[bonds]` names (the metals and bridging O of ClayFF) only give the SOAP its neighbourhood: they are not bonds of the force field, and the molecule they hold (a mineral layer, whose ClayFF charges do not add up to a whole number) is not checked for its charge. An angle on such a bond (the M–O–H of ClayFF, the edge M–O–M of `clayff_edge`) is written when a row of `[angles]` gives it. The charge comes with the type from the nearest row, so it is right only when the charge of a type is decided within 4 bonds (as in OPLS-AA, the water models and ClayFF); a force field that gives each residue its own charges (protein force fields) is outside what envff types.
 
 ## Test cases
 
@@ -118,17 +120,17 @@ The scripts and their results are in `examples/`.
 | Water | `examples/md_check.py` | NPT with the LAMMPS Python module. TIP3P: 299.5 K, 0.965(3) g/cm³. SPC/E: 299.3 K, 0.985(5) g/cm³ (10 Å cutoff, no tail correction). |
 | Swelling curve | `examples/montmorillonite_swelling/` | d001 of Na montmorillonite against its water content, NPT with the `clayff` force field, compared with Cygan et al. (2004). |
 
-Besides soapff, the clay examples need packmol (water) and pymatgen (surfaces). The polymer examples need Foyer, OpenMM, ParmEd, RDKit, Open Babel and packmol to remake the library, the test structures and the OpenMM side. The water libraries are remade from OpenMM's files by `examples/water/make_library_txt.py`.
+Besides envff, the clay examples need packmol (water) and pymatgen (surfaces). The polymer examples need Foyer, OpenMM, ParmEd, RDKit, Open Babel and packmol to remake the library, the test structures and the OpenMM side. The water libraries are remade from OpenMM's files by `examples/water/make_library_txt.py`.
 
 **How the MD of the tests was run.** The examples run LAMMPS through its Python module (`pip install "lammps[mpi]"`, LAMMPS 22 Jul 2025). Some results kept in `examples/` were run before that change, with the same LAMMPS commands written to an input file and the `lmp` executable (the clay MD on another computer over SSH; see each folder's README). Those runs used Ewald where the Homebrew LAMMPS crashed when PPPM was set up a second time.
 
 ## Layout
 
 ```
-src/soapff/              the package: api.py (build, System), library.py (library files), molecular.py (the typing),
+src/envff/              the package: api.py (build, System), library.py (library files), molecular.py (the typing),
                          lammps.py (system.data and system.settings)
-src/soapff/libraries/    the bundled libraries (*.txt) and their reference structures
-src/soapff_cui/          ClayFF helpers of the examples (the ClayFF types of the bond-graph rule, water and ions with
+src/envff/libraries/    the bundled libraries (*.txt) and their reference structures
+src/envff_cui/          ClayFF helpers of the examples (the ClayFF types of the bond-graph rule, water and ions with
                          packmol, surfaces)
 examples/                quick start, your own library, short MD checks, and all the test cases (examples/README.md); the MD
                          of the clay examples (clay_md.py)

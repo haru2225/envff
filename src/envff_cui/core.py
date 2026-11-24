@@ -1,5 +1,5 @@
 """ClayFF helpers of the examples: reading structures (LAMMPS data, extxyz, cif, POSCAR), the ClayFF types of the bond-graph
-rule (rule_types, clayff_answer: the right answer of the clay tests), the boundary helpers of soapff.lammps, and a LAMMPS
+rule (rule_types, clayff_answer: the right answer of the clay tests), the boundary helpers of envff.lammps, and a LAMMPS
 writer of ClayFF (Cygan et al. 2004) with its flexible SPC water (write_system: the slabs of surfaces.py)."""
 import collections
 import itertools
@@ -189,8 +189,8 @@ def roles(at):
 
 
 def rule_types(at, role):
-    """the ClayFF types (and Table 1 charges) that the bond-graph rule of ClayFF gives (soapff_cui._clayff.ff.ff_types; water
-    flexible SPC, ions formal): the right answer of the clay tests of the examples (clayff_answer), not used by soapff"""
+    """the ClayFF types (and Table 1 charges) that the bond-graph rule of ClayFF gives (envff_cui._clayff.ff.ff_types; water
+    flexible SPC, ions formal): the right answer of the clay tests of the examples (clayff_answer), not used by envff"""
     at = at.copy()
     at.set_array("role", np.array(["water" if r == "water" else "ion" if r == "ion" else "bulk" for r in role], dtype="U12"))
     types = ff_types(at)
@@ -206,7 +206,7 @@ def rule_types(at, role):
 
 
 def clayff_answer(at):
-    """the right answer of the clay tests (not used by soapff): the ClayFF types and Table 1 charges of the bond-graph rule
+    """the right answer of the clay tests (not used by envff): the ClayFF types and Table 1 charges of the bond-graph rule
     (rule_types), the roles (water, ions, mineral) from the geometry -> (types, charges)"""
     role, _ = roles(at)
     q, t = rule_types(at, role)
@@ -340,7 +340,7 @@ def topology_from_types(at, types):
 
 
 def topology_from_bonds(at, types, nb):
-    """bonds and angles from the bonds of step 1 (soapff.molecular.bonds_by_distance): the O-H bonds (of a water O: OHw),
+    """bonds and angles from the bonds of step 1 (envff.molecular.bonds_by_distance): the O-H bonds (of a water O: OHw),
     the H-O-H angle of each water, an M-O-H angle for each O-H bond and each framework cation bonded to that O, and (edge
     model) an edge metal - O - octahedral metal angle for each O bonded to both"""
     t = np.array(types)
@@ -378,7 +378,7 @@ def _row_coefficients(ff, types, bonds, angles, reserve_water):
     """the coefficients of every bond and angle type of write_system from the rows of the library ([bonds] t1 t2 K r0,
     [angles] t1 t2 t3 K theta0; X = any type, the most specific row wins): {key: (K, r0 or theta0)}.  The terms of one type
     must have one row (else ValueError)"""
-    from soapff.molecular import _match
+    from envff.molecular import _match
     brows = [(tuple(r[:2]), tuple(float(x) for x in r[2:])) for r in ff["bonds"]]
     arows = [(tuple(r[:3]), tuple(float(x) for x in r[3:])) for r in ff["angles"]]
     t = list(types)
@@ -407,8 +407,8 @@ def write_system(at, q, types, out_dir, cutoff=10.0, kspace="pppm 1.0e-5", bound
     ff: a force field (the mass, element and LJ of every type, the rows of [bonds] and [angles], [lammps] of a library
     file): every coefficient is taken from it, the bonded ones from the row of the types of each bond and
     angle; or (read_forcefield, the tables of former versions) a force field whose LJ, hydroxyl O-H bond, M-O-H and edge
-    M-O-M angles replace ClayFF's for its types; None: ClayFF (soapff_cui/clayff.py).
-    nb: the bonds of step 1 (soapff.molecular.bonds_by_distance): the bonds and angles come from them (topology_from_bonds); without
+    M-O-M angles replace ClayFF's for its types; None: ClayFF (envff_cui/clayff.py).
+    nb: the bonds of step 1 (envff.molecular.bonds_by_distance): the bonds and angles come from them (topology_from_bonds); without
     nb, from the types and the distances (topology_from_types)."""
     bnd, periodic = parse_boundary(boundary)
     bonds, angles, unbonded = topology_from_bonds(at, types, nb) if nb is not None else topology_from_types(at, types)
@@ -429,7 +429,7 @@ def write_system(at, q, types, out_dir, cutoff=10.0, kspace="pppm 1.0e-5", bound
             mol[i] = nxt; nxt += 1
     p, xl = lammps_frame(at, wrap=True)
     lx, ly, lz, xy, xz, yz = p.get_lammps_prism()
-    L = ["soapff-cui: ClayFF types/LJ/bonded terms, charges from SOAP", "", f"{len(at)} atoms", f"{len(tnames)} atom types",
+    L = ["envff-cui: ClayFF types/LJ/bonded terms, charges from SOAP", "", f"{len(at)} atoms", f"{len(tnames)} atom types",
          f"{len(bonds)} bonds", f"{len(bkeys)} bond types", f"{len(angles)} angles", f"{len(akeys)} angle types"]
     if reserve_water:
         L += ["2 extra bond per atom", "1 extra angle per atom", "2 extra special per atom"]
@@ -458,7 +458,7 @@ def write_system(at, q, types, out_dir, cutoff=10.0, kspace="pppm 1.0e-5", bound
     open(os.path.join(out_dir, "system.data"), "w").write("\n".join(L) + "\n")
     if rows:
         lm = ff.get("lammps", {})
-        S = [f"# soapff-cui settings: {ff['name']} ({ff['source']}), the parameters of the library file; types and charges in "
+        S = [f"# envff-cui settings: {ff['name']} ({ff['source']}), the parameters of the library file; types and charges in "
              f"system.data from SOAP (the reference atoms)", "units real", "atom_style full", f"boundary {' '.join(bnd)}",
              f"bond_style {lm.get('bond_style', 'harmonic')}", f"angle_style {lm.get('angle_style', 'harmonic')}",
              f"pair_style lj/cut/coul/{coul} {cutoff}", f"pair_modify {lm.get('pair_modify', 'mix arithmetic tail no')}",
@@ -479,9 +479,9 @@ def write_system(at, q, types, out_dir, cutoff=10.0, kspace="pppm 1.0e-5", bound
         return dict(type_ids=tid, water_bond=bid.get("OHw"), water_angle=aid.get(("HOHw",)), nbonds=len(bonds),
                     nangles=len(angles), unbonded=unbonded, nmol=int(nxt - 1), kspace=kspace_lines, kspace_note=kspace_note,
                     tilted=any(abs(v) > 1e-8 for v in (xy, xz, yz)))
-    S = [(f"# soapff-cui settings: {ff['name']} ({ff['source']}) for its types; the other types and the {WATER_LABELS[water]} "
+    S = [(f"# envff-cui settings: {ff['name']} ({ff['source']}) for its types; the other types and the {WATER_LABELS[water]} "
           f"water: ClayFF (Cygan et al. 2004, Tables 1 and 2); types in system.data from SOAP" if ff else
-          f"# soapff-cui settings: ClayFF (Cygan et al. 2004, Tables 1 and 2) with {WATER_LABELS[water]} water; types in system.data "
+          f"# envff-cui settings: ClayFF (Cygan et al. 2004, Tables 1 and 2) with {WATER_LABELS[water]} water; types in system.data "
           f"from SOAP, charges: {charges}"),
          "units real", "atom_style full", f"boundary {' '.join(bnd)}",
          "bond_style harmonic", "angle_style harmonic", f"pair_style lj/cut/coul/{coul} {cutoff}", "pair_modify mix arithmetic tail no",
@@ -523,7 +523,7 @@ def water_molecule(type_ids, bond_type, angle_type, water="spc"):
     xs = [(0.0, 0.0, 0.0), (SPC_OH * np.sin(h), SPC_OH * np.cos(h), 0.0), (-SPC_OH * np.sin(h), SPC_OH * np.cos(h), 0.0)]
     t = [type_ids["ow"], type_ids["hw"], type_ids["hw"]]
     qq = [WATER_MODELS[water][0], WATER_MODELS[water][1], WATER_MODELS[water][1]]
-    L = [f"# {WATER_LABELS[water]} water, written by soapff-cui", "", "3 atoms", "2 bonds", "1 angles", "", "Coords", ""]
+    L = [f"# {WATER_LABELS[water]} water, written by envff-cui", "", "3 atoms", "2 bonds", "1 angles", "", "Coords", ""]
     L += [f"{k + 1} {x:.6f} {y:.6f} {z:.6f}" for k, (x, y, z) in enumerate(xs)]
     L += ["", "Types", ""] + [f"{k + 1} {v}" for k, v in enumerate(t)]
     L += ["", "Charges", ""] + [f"{k + 1} {v:.4f}" for k, v in enumerate(qq)]

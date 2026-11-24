@@ -21,7 +21,7 @@ def swelling(out_dir, dest):
     if not len(a):
         raise ValueError("swelling.dat is empty")
     rows = list(csv.DictReader(open(os.path.join(out_dir, "charges.csv"))))
-    from soapff_cui._clayff.chem import MASS
+    from envff_cui._clayff.chem import MASS
     ty = [r.get("type", r.get("clayff_type")) for r in rows]          # clayff_type: charges.csv of soapff 1.0 (run/)
     clay_mass = sum(MASS[r["element"]] for r, t in zip(rows, ty) if t not in ("ow", "hw"))
     w0 = ty.count("ow")

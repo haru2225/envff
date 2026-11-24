@@ -2,7 +2,7 @@
 cell alone, compared with the right answer of build.py.  EG is not among the references; its atoms get the types of the
 same atoms at the HO-CH2- end of the PVA references.
 
-    python test_typing.py      (soapff)  ->  results/typing_start.json"""
+    python test_typing.py      (envff)  ->  results/typing_start.json"""
 import json
 import os
 import tempfile
@@ -10,11 +10,11 @@ import tempfile
 import numpy as np
 from ase.io import read
 
-import soapff
+import envff
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = "clayff_oplsaa"
-OPLS = set(soapff.library.load("oplsaa").types)
+OPLS = set(envff.library.load("oplsaa").types)
 
 
 def main():
@@ -22,7 +22,7 @@ def main():
     for eg in (1.7, 1.5):
         at = read(os.path.join(HERE, "structures", f"SWy-1_EG{eg}_start.extxyz"))
         with tempfile.TemporaryDirectory() as d:
-            s = soapff.build(LIB, at, os.path.join(d, "ff"), log=lambda *a: None)
+            s = envff.build(LIB, at, os.path.join(d, "ff"), log=lambda *a: None)
             t, q = np.array(s.types), s.charges
             sim = np.array([float(r["similarity_soap"]) for r in s.table()])
         truth = at.arrays["fftype"]

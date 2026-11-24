@@ -22,20 +22,20 @@ The polymers are listed in `polymers.POLYMERS`:
 | File | What it does |
 |---|---|
 | `polymers.py` | Code shared by the scripts below. It covers the SMILES of the chains, the 3D structures (Open Babel), and Foyer's types and charges. It also builds the OpenMM System of Foyer's force field and does the minimisation, the MD in vacuum and the amorphous cells (packmol). |
-| `make_library_txt.py` | Writes the parameters of `src/soapff/libraries/oplsaa.txt` from Foyer's `oplsaa.xml`. The Ryckaert–Bellemans torsions become `dihedral_style fourier`, and the bonded terms are given by class. |
-| `make_refs.py` | Makes the 88 references (`src/soapff/libraries/oplsaa/`) and the test structures (`test/`), all typed by Foyer. It also writes the two structures of `user_library.py` (`extra/`). |
+| `make_library_txt.py` | Writes the parameters of `src/envff/libraries/oplsaa.txt` from Foyer's `oplsaa.xml`. The Ryckaert–Bellemans torsions become `dihedral_style fourier`, and the bonded terms are given by class. |
+| `make_refs.py` | Makes the 88 references (`src/envff/libraries/oplsaa/`) and the test structures (`test/`), all typed by Foyer. It also writes the two structures of `user_library.py` (`extra/`). |
 | `make_cells.py` | Makes the 5 amorphous cells of `test/`. Each cell is made in four steps: the chains are built, made compact by MD at 600 K in a sphere, packed by packmol at 0.25 g/cm³, and minimised. |
-| `test_typing.py` | Runs soapff on every test structure, given only the elements and coordinates, and compares the result with Foyer. Writes `results/typing.json`. |
+| `test_typing.py` | Runs envff on every test structure, given only the elements and coordinates, and compares the result with Foyer. Writes `results/typing.json`. |
 | `depth.py` | Types the test structures with `oplsaa` (SOAP of the atoms within 4 bonds) and with a library that keeps the atoms within 3 bonds only, and counts the types exchanged. Writes `results/depth.json`. |
 | `test_frames.py` | Types every frame of the LAMMPS melt MD (`md_lammps.py`) from its elements, coordinates and box, and compares with Foyer's types and bonds of the start. Writes `results/frames.json`. |
 | `user_library.py` | Builds a user library that extends `oplsaa` with one reference, a short PE-b-PEO (`extra/PE4_PEO3.extxyz`), and types a longer PE-b-PEO (`extra/block_PE_PEO.extxyz`) with it. Writes `results/user_library.json`. |
-| `smiles_check.py` | The check behind `../polymer_smiles.py`: the PMMA 10-mer that RDKit makes from its SMILES, typed by Foyer (`extra/PMMA_10mer_rdkit.extxyz`, written by `smiles_check.py foyer`), against soapff given its elements and positions only. Writes `results/smiles_check.json`: all 152 atoms get Foyer's type and charge. |
-| `forces_openmm.py`, `forces_lammps.py` | Compute the force on every atom twice: from Foyer's OPLS-AA in OpenMM, and from soapff's force field in LAMMPS (the LAMMPS Python module, `run 0`). Write `results/forces.json`. |
-| `md_prepare.py`, `md_lammps.py`, `md_openmm.py`, `md_density.py` | Run NPT MD of the PE, PP and PIB melts at 413 K and 1 bar, from the same start, both with soapff's force field in LAMMPS and with Foyer's force field in OpenMM. `md_lammps.py` shows how an NPT is written with the LAMMPS Python module after `soapff.build`. Write `md/` and `results/md_density.json`. |
+| `smiles_check.py` | The check behind `../polymer_smiles.py`: the PMMA 10-mer that RDKit makes from its SMILES, typed by Foyer (`extra/PMMA_10mer_rdkit.extxyz`, written by `smiles_check.py foyer`), against envff given its elements and positions only. Writes `results/smiles_check.json`: all 152 atoms get Foyer's type and charge. |
+| `forces_openmm.py`, `forces_lammps.py` | Compute the force on every atom twice: from Foyer's OPLS-AA in OpenMM, and from envff's force field in LAMMPS (the LAMMPS Python module, `run 0`). Write `results/forces.json`. |
+| `md_prepare.py`, `md_lammps.py`, `md_openmm.py`, `md_density.py` | Run NPT MD of the PE, PP and PIB melts at 413 K and 1 bar, from the same start, both with envff's force field in LAMMPS and with Foyer's force field in OpenMM. `md_lammps.py` shows how an NPT is written with the LAMMPS Python module after `envff.build`. Write `md/` and `results/md_density.json`. |
 
 ## Requirements
 
-- **Tests:** soapff (this repository) and the LAMMPS Python module (`pip install "lammps[mpi]"`).
+- **Tests:** envff (this repository) and the LAMMPS Python module (`pip install "lammps[mpi]"`).
 - **Library, references, test structures and OpenMM side:** Foyer 1.3.0, OpenMM, ParmEd, RDKit, Open Babel (`obabel`) and packmol. The versions used were OpenMM 8.6.1, ParmEd 4.3.1, RDKit 2026.09.2, Open Babel 3.2.1 and LAMMPS 22 Jul 2025 (the Python module from PyPI, `lammps` 2025.7.22).
 - **Open Babel's `--gen3d` is not deterministic.** Running `make_refs.py` again gives other structures, which are just as valid, so the numbers below change a little. The structures that were used are in the repository.
 
@@ -44,11 +44,11 @@ The polymers are listed in `polymers.POLYMERS`:
 ```bash
 cd examples/oplsaa
 # the library (Foyer environment)
-python make_library_txt.py ../../src/soapff/libraries/oplsaa.txt
-python make_refs.py ../../src/soapff/libraries test
+python make_library_txt.py ../../src/envff/libraries/oplsaa.txt
+python make_refs.py ../../src/envff/libraries test
 python make_cells.py test
 python smiles_check.py foyer                   # the RDKit PMMA of ../polymer_smiles.py, typed by Foyer
-# typing (soapff)
+# typing (envff)
 python test_typing.py test WORK results/typing.json
 python user_library.py extra/block_PE_PEO.extxyz extra/PE4_PEO3.extxyz WORK results/user_library.json
 python smiles_check.py WORK
@@ -108,11 +108,11 @@ None of these structures is a reference.
 
 In total, the 40 structures hold 18,230 atoms, and every one gets Foyer's type and charge. The bonds made from the bond lengths are Foyer's bonds in all 40 structures.
 
-Foyer's `oplsaa.xml` has no parameters for the PB and PI backbone dihedrals CM–CT–CT–CM and HC–CM–CT–CT. Like Foyer, soapff leaves them out and reports them in `report.json`.
+Foyer's `oplsaa.xml` has no parameters for the PB and PI backbone dihedrals CM–CT–CT–CM and HC–CM–CT–CT. Like Foyer, envff leaves them out and reports them in `report.json`.
 
 ### The checks
 
-soapff stops (`TypingError`) in four cases:
+envff stops (`TypingError`) in four cases:
 - an atom is below the similarity threshold;
 - an element is not in the library;
 - an atom's bonds are not those of its type (the elements and numbers that type has in the references);
@@ -138,4 +138,4 @@ The bonds come from the bond lengths (C–C 1.99 Å, C–H 1.51 Å). In every fr
 
 ### Depth (`results/depth.json`)
 
-The SOAP of step 2 is computed on the atoms within 4 bonds. With 3 bonds (the other settings of `oplsaa`), 87 H of the PEO, PMA and PMMA structures and of the MMA–MA copolymer are mistyped: the H of the ester O–CH3 (opls_469) and the H on a C bonded to an ether O (opls_185) are exchanged. Both have +0.03 e, so the charges stay right and soapff does not stop. What tells them apart is the carbonyl O, four bonds from the H. With 4 bonds every atom of the 40 structures is right (`depth.py`; the 87 H are in 11 of the 40 structures, and none stops).
+The SOAP of step 2 is computed on the atoms within 4 bonds. With 3 bonds (the other settings of `oplsaa`), 87 H of the PEO, PMA and PMMA structures and of the MMA–MA copolymer are mistyped: the H of the ester O–CH3 (opls_469) and the H on a C bonded to an ether O (opls_185) are exchanged. Both have +0.03 e, so the charges stay right and envff does not stop. What tells them apart is the carbonyl O, four bonds from the H. With 4 bonds every atom of the 40 structures is right (`depth.py`; the 87 H are in 11 of the 40 structures, and none stops).
