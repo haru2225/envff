@@ -1,0 +1,307 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,23 25 29 31 95 101
+2,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,24 26 30 32 232 238
+3,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,23 29 33 59 129 167
+4,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,24 30 34 62 128 168
+5,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,17 19 21 23
+6,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,18 20 22 24
+7,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,17 25 87 123
+8,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,18 26 56 224
+9,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,27
+10,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,28
+11,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,29
+12,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,30
+13,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,31
+14,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,32
+15,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,33
+16,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,34
+17,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,5 7
+18,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,6 8
+19,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,5 41
+20,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,6 110
+21,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,5 211
+22,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,6 76
+23,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,1 3 5
+24,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,2 4 6
+25,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,1 7 71
+26,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,2 8 208
+27,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,9 35 207
+28,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,10 72 104
+29,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,1 3 11
+30,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,2 4 12
+31,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,1 13 275
+32,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,2 14 276
+33,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,3 15 35
+34,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,4 16 104
+35,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,27 33 57 59 63 65
+36,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,58 60 64 66 266 272
+37,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,57 63 67 93 163 201
+38,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,58 64 68 96 162 202
+39,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,51 53 55 57
+40,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,52 54 56 58
+41,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,19 51 59 157
+42,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,52 60 90 258
+43,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,61
+44,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,62
+45,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,63
+46,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,64
+47,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,65
+48,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,66
+49,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,67
+50,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,68
+51,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,39 41
+52,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,40 42
+53,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,39 75
+54,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,40 144
+55,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,39 245
+56,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,8 40
+57,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,35 37 39
+58,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,36 38 40
+59,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,3 35 41
+60,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,36 42 242
+61,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,43 69 241
+62,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,4 44 138
+63,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,35 37 45
+64,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,36 38 46
+65,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,35 47 207
+66,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,36 48 208
+67,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,37 49 69
+68,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,38 50 138
+69,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,61 67 91 93 97 99
+70,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,92 94 98 100 300 306
+71,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,25 91 97 101 133 197
+72,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,28 92 98 102 134 196
+73,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,85 87 89 91
+74,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,86 88 90 92
+75,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,53 85 93 191
+76,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,22 86 94 292
+77,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,95
+78,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,96
+79,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,97
+80,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,98
+81,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,99
+82,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,100
+83,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,101
+84,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,102
+85,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,73 75
+86,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,74 76
+87,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,7 73
+88,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,74 178
+89,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,73 279
+90,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,42 74
+91,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,69 71 73
+92,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,70 72 74
+93,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,37 69 75
+94,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,70 76 276
+95,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,1 77 275
+96,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,38 78 172
+97,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,69 71 79
+98,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,70 72 80
+99,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,69 81 241
+100,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,70 82 242
+101,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,1 71 83
+102,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,72 84 172
+103,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,125 127 131 133 197 203
+104,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,28 34 126 128 132 134
+105,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,125 131 135 161 231 269
+106,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,126 132 136 164 230 270
+107,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,119 121 123 125
+108,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,120 122 124 126
+109,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,119 127 189 225
+110,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,20 120 128 158
+111,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,129
+112,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,130
+113,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,131
+114,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,132
+115,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,133
+116,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,134
+117,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,135
+118,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,136
+119,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,107 109
+120,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,108 110
+121,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,107 143
+122,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,108 212
+123,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,7 107
+124,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,108 178
+125,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,103 105 107
+126,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,104 106 108
+127,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,103 109 173
+128,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,4 104 110
+129,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,3 111 137
+130,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,112 174 206
+131,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,103 105 113
+132,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,104 106 114
+133,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,71 103 115
+134,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,72 104 116
+135,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,105 117 137
+136,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,106 118 206
+137,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,129 135 159 161 165 167
+138,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,62 68 160 162 166 168
+139,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,159 165 169 195 265 303
+140,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,160 166 170 198 264 304
+141,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,153 155 157 159
+142,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,154 156 158 160
+143,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,121 153 161 259
+144,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,54 154 162 192
+145,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,163
+146,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,164
+147,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,165
+148,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,166
+149,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,167
+150,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,168
+151,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,169
+152,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,170
+153,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,141 143
+154,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,142 144
+155,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,141 177
+156,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,142 246
+157,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,41 141
+158,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,110 142
+159,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,137 139 141
+160,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,138 140 142
+161,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,105 137 143
+162,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,38 138 144
+163,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,37 145 171
+164,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,106 146 240
+165,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,137 139 147
+166,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,138 140 148
+167,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,3 137 149
+168,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,4 138 150
+169,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,139 151 171
+170,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,140 152 240
+171,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,163 169 193 195 199 201
+172,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,96 102 194 196 200 202
+173,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,127 193 199 203 235 299
+174,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,130 194 200 204 236 298
+175,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,187 189 191 193
+176,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,188 190 192 194
+177,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,155 187 195 293
+178,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,88 124 188 196
+179,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,197
+180,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,198
+181,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,199
+182,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,200
+183,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,201
+184,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,202
+185,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,203
+186,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,204
+187,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,175 177
+188,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,176 178
+189,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,109 175
+190,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,176 280
+191,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,75 175
+192,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,144 176
+193,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,171 173 175
+194,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,172 174 176
+195,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,139 171 177
+196,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,72 172 178
+197,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,71 103 179
+198,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,140 180 274
+199,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,171 173 181
+200,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,172 174 182
+201,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,37 171 183
+202,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,38 172 184
+203,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,103 173 185
+204,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,174 186 274
+205,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,227 229 233 235 299 305
+206,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,130 136 228 230 234 236
+207,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,27 65 227 233 237 263
+208,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,26 66 228 234 238 266
+209,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,221 223 225 227
+210,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,222 224 226 228
+211,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,21 221 229 291
+212,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,122 222 230 260
+213,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,231
+214,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,232
+215,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,233
+216,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,234
+217,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,235
+218,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,236
+219,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,237
+220,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,238
+221,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,209 211
+222,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,210 212
+223,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,209 245
+224,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,8 210
+225,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,109 209
+226,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,210 280
+227,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,205 207 209
+228,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,206 208 210
+229,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,205 211 275
+230,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,106 206 212
+231,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,105 213 239
+232,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,2 214 276
+233,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,205 207 215
+234,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,206 208 216
+235,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,173 205 217
+236,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,174 206 218
+237,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,207 219 239
+238,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,2 208 220
+239,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,231 237 261 263 267 269
+240,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,164 170 262 264 268 270
+241,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,61 99 261 267 271 297
+242,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,60 100 262 268 272 300
+243,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,255 257 259 261
+244,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,256 258 260 262
+245,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,55 223 255 263
+246,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,156 256 264 294
+247,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,265
+248,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,266
+249,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,267
+250,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,268
+251,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,269
+252,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,270
+253,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,271
+254,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,272
+255,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,243 245
+256,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,244 246
+257,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,243 279
+258,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,42 244
+259,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,143 243
+260,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,212 244
+261,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,239 241 243
+262,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,240 242 244
+263,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,207 239 245
+264,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,140 240 246
+265,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,139 247 273
+266,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,36 208 248
+267,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,239 241 249
+268,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,240 242 250
+269,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,105 239 251
+270,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,106 240 252
+271,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,241 253 273
+272,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,36 242 254
+273,Al,ao,+1.575000,1,soap,0.99939,kaolinite_bulk.data:1,0.12165,265 271 295 297 301 303
+274,Al,ao,+1.575000,2,soap,0.99939,kaolinite_bulk.data:1,0.12165,198 204 296 298 302 304
+275,Al,ao,+1.575000,1,soap,0.99938,kaolinite_bulk.data:1,0.12175,31 95 229 295 301 305
+276,Al,ao,+1.575000,2,soap,0.99938,kaolinite_bulk.data:1,0.12175,32 94 232 296 302 306
+277,Si,st,+2.100000,1,soap,0.99933,kaolinite_bulk.data:5,,289 291 293 295
+278,Si,st,+2.100000,2,soap,0.99933,kaolinite_bulk.data:5,,290 292 294 296
+279,Si,st,+2.100000,1,soap,0.99930,kaolinite_bulk.data:5,,89 257 289 297
+280,Si,st,+2.100000,2,soap,0.99930,kaolinite_bulk.data:5,,190 226 290 298
+281,H,ho,+0.425000,1,soap,0.99962,kaolinite_bulk.data:27,0.42839,299
+282,H,ho,+0.425000,2,soap,0.99962,kaolinite_bulk.data:27,0.42839,300
+283,H,ho,+0.425000,1,soap,0.99973,kaolinite_bulk.data:31,0.38881,301
+284,H,ho,+0.425000,2,soap,0.99973,kaolinite_bulk.data:31,0.38881,302
+285,H,ho,+0.425000,1,soap,0.99942,kaolinite_bulk.data:33,0.36591,303
+286,H,ho,+0.425000,2,soap,0.99942,kaolinite_bulk.data:33,0.36591,304
+287,H,ho,+0.425000,1,soap,0.99958,kaolinite_bulk.data:31,0.38440,305
+288,H,ho,+0.425000,2,soap,0.99958,kaolinite_bulk.data:31,0.38440,306
+289,O,ob,-1.050000,1,soap,0.99908,kaolinite_bulk.data:13,0.04097,277 279
+290,O,ob,-1.050000,2,soap,0.99908,kaolinite_bulk.data:13,0.04097,278 280
+291,O,ob,-1.050000,1,soap,0.99923,kaolinite_bulk.data:13,0.04162,211 277
+292,O,ob,-1.050000,2,soap,0.99923,kaolinite_bulk.data:13,0.04162,76 278
+293,O,ob,-1.050000,1,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,177 277
+294,O,ob,-1.050000,2,soap,0.99946,pyrophyllite_2_bulk.data:33,0.04495,246 278
+295,O,ob,-1.050000,1,soap,0.99919,kaolinite_bulk.data:9,0.01439,273 275 277
+296,O,ob,-1.050000,2,soap,0.99919,kaolinite_bulk.data:9,0.01439,274 276 278
+297,O,ob,-1.050000,1,soap,0.99928,kaolinite_bulk.data:9,0.01417,241 273 279
+298,O,ob,-1.050000,2,soap,0.99928,kaolinite_bulk.data:9,0.01417,174 274 280
+299,O,oh,-0.950000,1,soap,0.99949,kaolinite_bulk.data:19,0.02159,173 205 281
+300,O,oh,-0.950000,2,soap,0.99949,kaolinite_bulk.data:19,0.02159,70 242 282
+301,O,oh,-0.950000,1,soap,0.99944,kaolinite_bulk.data:23,0.10594,273 275 283
+302,O,oh,-0.950000,2,soap,0.99944,kaolinite_bulk.data:23,0.10594,274 276 284
+303,O,oh,-0.950000,1,soap,0.99897,kaolinite_bulk.data:25,0.10799,139 273 285
+304,O,oh,-0.950000,2,soap,0.99897,kaolinite_bulk.data:25,0.10799,140 274 286
+305,O,oh,-0.950000,1,soap,0.99939,kaolinite_bulk.data:23,0.10751,205 275 287
+306,O,oh,-0.950000,2,soap,0.99939,kaolinite_bulk.data:23,0.10751,70 276 288

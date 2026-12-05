@@ -4,7 +4,7 @@
   "wrong_type": 0,
   "wrong_charge": 0,
   "net_charge": 0.0,
-  "min_similarity_soap": 0.9994,
+  "min_similarity_soap": 0.9991,
   "wrong_atoms": []
  }
 }

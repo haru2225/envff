@@ -68,7 +68,7 @@ L = ["# envff library: OPLS-AA (Jorgensen, Maxwell, Tirado-Rives 1996) as distri
      "# carry the bonds of Foyer), and the type and charge from the SOAP of the covalent neighbourhood of every atom (atoms",
      "# within 4 bonds).  OPLS-AA gives every type one charge, and the type of an atom follows from its neighbours (the SMARTS of",
      "# Foyer look at most 3 bonds away), so the nearest reference atom has the type and the charge.  References: oligomers of",
-     "# 11 polymers typed by Foyer (examples/oplsaa/make_refs.py).  Bonds, angles and dihedrals are given by class (the 6th",
+     "# 19 polymers typed by Foyer (examples/oplsaa/make_refs.py).  Bonds, angles and dihedrals are given by class (the 6th",
      "# column of [types]).",
      "# 1-4 interactions: special_bonds lj/coul 0 0 0.5; LJ mixing: geometric (sigma and epsilon).",
      "",

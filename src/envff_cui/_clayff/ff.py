@@ -32,7 +32,7 @@ ION_SETS = {
     # the set used with SPC/E by Lammers et al. (2017)
     "smith-dang": {"Na": (0.1300, 2.350), "Cl": (0.1000, 4.400), "K": (0.1000, 3.334), "Cs": (0.1000, 3.831)},
 }
-ELEMENT = {"st": "Si", "at": "Al", "ao": "Al", "mgo": "Mg", "mgh": "Mg", "cao": "Ca", "Na": "Na", "K": "K", "Ca": "Ca",
+ELEMENT = {"st": "Si", "at": "Al", "ao": "Al", "mgo": "Mg", "mgh": "Mg", "cao": "Ca", "feo": "Fe", "Na": "Na", "K": "K", "Ca": "Ca",
            "Cs": "Cs", "Ba": "Ba", "Cl": "Cl",
            "ho": "H", "hw": "H", "ob": "O", "obos": "O", "obts": "O", "obss": "O", "oh": "O", "ohs": "O", "ow": "O", "oaq": "O",
            "oed": "O", "oab": "O", "omb": "O", "oaa": "O", "oma": "O", "alb": "Al", "ala": "Al", "mgb": "Mg", "mga": "Mg"}
@@ -61,17 +61,19 @@ def ff_types(atoms, g=None):
             out[i] = "st"
         elif e == "Al":
             out[i] = "at" if cn_o[i] <= 4 else "ao"
+        elif e == "Fe" and cn_o[i] >= 5:                   # octahedral Fe(III) (nontronite, goethite, hematite)
+            out[i] = "feo"
         elif e in EXCHANGEABLE or e == "Cl":
             out[i] = e
-    for i, e in enumerate(el):                              # Mg replacing Al in a dioctahedral sheet = mgo, Mg-only sheet = mgh
+    for i, e in enumerate(el):                              # Mg replacing Al or Fe in a dioctahedral sheet = mgo, Mg-only sheet = mgh
         if e == "Mg":
-            sub = any(el[k] == "Al" and out[k] == "ao" for j, _, _ in g.nb[i] for k, _, _ in g.nb[j])
+            sub = any(out[k] in ("ao", "feo") for j, _, _ in g.nb[i] for k, _, _ in g.nb[j])
             out[i] = "mgo" if sub else "mgh"
     for i, e in enumerate(el):                              # pass 2: O (ClayFF substitution-aware types), then H
         if e == "O":
             nbt = [out[j] for j, _, _ in g.nb[i]]
             nh = [el[j] for j, _, _ in g.nb[i]].count("H")
-            fw = [t for t in nbt if t in ("st", "at", "ao", "mgo", "mgh")]
+            fw = [t for t in nbt if t in ("st", "at", "ao", "mgo", "mgh", "feo")]
             mg, alt = "mgo" in fw, "at" in fw
             if nh >= 2:
                 out[i] = "oaq" if fw else "ow"

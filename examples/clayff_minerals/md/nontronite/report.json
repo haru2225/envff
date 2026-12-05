@@ -1,0 +1,169 @@
+{
+ "structure": "Atoms",
+ "library": "src/envff/libraries/clayff.txt",
+ "library_name": "clayff",
+ "table": "~/.cache/envff/clayff-9662bc8f2dfc214d.npz",
+ "software": {
+  "envff": "2.0.0",
+  "dscribe": "2.1.2"
+ },
+ "atoms": 480,
+ "charge_sum": 1.0658141036401503e-14,
+ "molecules": 2,
+ "molecule_kinds": {
+  "240 atoms, charge -0.0000": 2
+ },
+ "min_similarity_soap": 0.9999993443489075,
+ "min_margin_soap": 0.05056875944137573,
+ "smallest_margins": [
+  {
+   "id": 66,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.05057,
+   "similarity_soap": 1.0,
+   "nearest_reference": "nontronite_bulk.data:26"
+  },
+  {
+   "id": 386,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.05057,
+   "similarity_soap": 1.0,
+   "nearest_reference": "nontronite_bulk.data:26"
+  },
+  {
+   "id": 426,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.05057,
+   "similarity_soap": 1.0,
+   "nearest_reference": "nontronite_bulk.data:26"
+  },
+  {
+   "id": 466,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.05057,
+   "similarity_soap": 1.0,
+   "nearest_reference": "nontronite_bulk.data:26"
+  },
+  {
+   "id": 146,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.05057,
+   "similarity_soap": 1.0,
+   "nearest_reference": "nontronite_bulk.data:26"
+  }
+ ],
+ "sources": {
+  "soap": 480
+ },
+ "bond_lengths": {
+  "Al-O": 2.66,
+  "Fe-O": 2.66,
+  "H-O": 1.25,
+  "Mg-O": 2.7,
+  "O-Si": 2.41
+ },
+ "water_apart": {
+  "molecules": 0,
+  "bonds_taken_out": {}
+ },
+ "terms": {
+  "bonds": 48,
+  "angles": 96,
+  "dihedrals": 0,
+  "impropers": 0
+ },
+ "dihedrals_without_parameters": {},
+ "box": [
+  15.830999999999998,
+  18.28,
+  19.2006,
+  0.0,
+  -3.7321999999999997,
+  0.0
+ ],
+ "boundary": "p p p",
+ "vacuum_gap": {},
+ "kspace": [
+  "kspace_style pppm 1.0e-5"
+ ],
+ "reserved_water": null,
+ "per_type": {
+  "feo": {
+   "atoms": 48,
+   "charges": [
+    1.575
+   ],
+   "min_similarity_soap": 0.9999997019767761
+  },
+  "ho": {
+   "atoms": 48,
+   "charges": [
+    0.425
+   ],
+   "min_similarity_soap": 0.9999995231628418
+  },
+  "ob": {
+   "atoms": 240,
+   "charges": [
+    -1.05
+   ],
+   "min_similarity_soap": 0.9999993443489075
+  },
+  "oh": {
+   "atoms": 48,
+   "charges": [
+    -0.95
+   ],
+   "min_similarity_soap": 0.9999995231628418
+  },
+  "st": {
+   "atoms": 96,
+   "charges": [
+    2.1
+   ],
+   "min_similarity_soap": 0.999999463558197
+  }
+ },
+ "warnings": [],
+ "type_ids": {
+  "feo": 1,
+  "ho": 2,
+  "ob": 3,
+  "oh": 4,
+  "st": 5
+ },
+ "type_elements": [
+  "Fe",
+  "H",
+  "O",
+  "O",
+  "Si"
+ ],
+ "rigid": {
+  "bonds": [],
+  "angles": []
+ },
+ "timestep_fs": 0.5,
+ "bonds_not_in_force_field": {
+  "ob-st": 384,
+  "feo-ob": 192,
+  "feo-oh": 96
+ },
+ "frameworks": [
+  {
+   "molecule": 1,
+   "atoms": 240,
+   "charge": -0.0
+  },
+  {
+   "molecule": 2,
+   "atoms": 240,
+   "charge": -0.0
+  }
+ ]
+}

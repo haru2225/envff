@@ -1,0 +1,325 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,20 24 31 35 93 106
+2,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,19 22 23 32 33 36
+3,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,23 33 55 72 238 248
+4,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,20 21 34 35 240 247
+5,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,22 36 95 104 127 141
+6,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,21 24 35 67 142 164
+7,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,21 28 29 61
+8,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,22 26 30 135
+9,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,23 26 27 66
+10,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,24 25 29 136
+11,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,19
+12,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,20
+13,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,36
+14,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,35
+15,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,34
+16,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,33
+17,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,32
+18,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,31
+19,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,2 11 75 221
+20,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,1 4 12 294
+21,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,4 6 7 37
+22,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,2 5 8 111
+23,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,2 3 9 41
+24,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,1 6 10 112
+25,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,10 79
+26,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,8 9
+27,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,9 224
+28,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,7 226
+29,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,7 10
+30,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,8 81
+31,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,1 18 78 112
+32,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,2 17 41 111
+33,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,2 3 16 221
+34,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,4 15 37 222
+35,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,1 4 6 14
+36,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,2 5 13 75
+37,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,21 34 56 60 67 71
+38,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,55 58 59 68 69 72
+39,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,59 69 91 108 274 284
+40,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,56 57 70 71 276 283
+41,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,23 32 58 72 163 177
+42,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,57 60 71 103 178 200
+43,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,57 64 65 97
+44,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,58 62 66 171
+45,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,59 62 63 102
+46,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,60 61 65 172
+47,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,55
+48,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,56
+49,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,72
+50,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,71
+51,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,70
+52,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,69
+53,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,68
+54,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,67
+55,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,3 38 47 257
+56,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,37 40 48 222
+57,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,40 42 43 73
+58,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,38 41 44 147
+59,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,38 39 45 77
+60,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,37 42 46 148
+61,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,7 46
+62,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,44 45
+63,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,45 260
+64,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,43 262
+65,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,43 46
+66,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,9 44
+67,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,6 37 54 148
+68,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,38 53 77 147
+69,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,38 39 52 257
+70,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,40 51 73 258
+71,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,37 40 42 50
+72,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,3 38 41 49
+73,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,57 70 92 96 103 107
+74,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,91 94 95 104 105 108
+75,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,19 36 95 105 310 320
+76,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,92 93 106 107 312 319
+77,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,59 68 94 108 199 213
+78,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,31 93 96 107 128 214
+79,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,25 93 100 101
+80,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,94 98 102 207
+81,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,30 95 98 99
+82,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,96 97 101 208
+83,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,91
+84,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,92
+85,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,108
+86,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,107
+87,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,106
+88,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,105
+89,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,104
+90,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,103
+91,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,39 74 83 293
+92,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,73 76 84 258
+93,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,1 76 78 79
+94,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,74 77 80 183
+95,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,5 74 75 81
+96,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,73 78 82 184
+97,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,43 82
+98,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,80 81
+99,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,81 296
+100,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,79 298
+101,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,79 82
+102,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,45 80
+103,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,42 73 90 184
+104,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,5 74 89 183
+105,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,74 75 88 293
+106,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,1 76 87 294
+107,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,73 76 78 86
+108,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,39 74 77 85
+109,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,128 132 139 143 201 214
+110,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,127 130 131 140 141 144
+111,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,22 32 131 141 163 180
+112,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,24 31 128 129 142 143
+113,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,130 144 203 212 235 249
+114,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,129 132 143 175 250 272
+115,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,129 136 137 169
+116,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,130 134 138 243
+117,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,131 134 135 174
+118,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,132 133 137 244
+119,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,127
+120,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,128
+121,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,144
+122,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,143
+123,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,142
+124,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,141
+125,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,140
+126,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,139
+127,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,5 110 119 183
+128,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,78 109 112 120
+129,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,112 114 115 145
+130,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,110 113 116 219
+131,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,110 111 117 149
+132,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,109 114 118 220
+133,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,118 187
+134,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,116 117
+135,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,8 117
+136,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,10 115
+137,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,115 118
+138,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,116 189
+139,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,109 126 186 220
+140,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,110 125 149 219
+141,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,5 110 111 124
+142,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,6 112 123 145
+143,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,109 112 114 122
+144,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,110 113 121 183
+145,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,129 142 164 168 175 179
+146,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,163 166 167 176 177 180
+147,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,58 68 167 177 199 216
+148,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,60 67 164 165 178 179
+149,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,131 140 166 180 271 285
+150,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,165 168 179 211 286 308
+151,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,165 172 173 205
+152,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,166 170 174 279
+153,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,167 170 171 210
+154,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,168 169 173 280
+155,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,163
+156,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,164
+157,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,180
+158,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,179
+159,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,178
+160,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,177
+161,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,176
+162,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,175
+163,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,41 111 146 155
+164,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,6 145 148 156
+165,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,148 150 151 181
+166,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,146 149 152 255
+167,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,146 147 153 185
+168,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,145 150 154 256
+169,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,115 154
+170,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,152 153
+171,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,44 153
+172,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,46 151
+173,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,151 154
+174,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,117 152
+175,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,114 145 162 256
+176,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,146 161 185 255
+177,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,41 146 147 160
+178,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,42 148 159 181
+179,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,145 148 150 158
+180,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,111 146 149 157
+181,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,165 178 200 204 211 215
+182,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,199 202 203 212 213 216
+183,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,94 104 127 144 203 213
+184,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,96 103 200 201 214 215
+185,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,167 176 202 216 307 321
+186,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,139 201 204 215 236 322
+187,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,133 201 208 209
+188,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,202 206 210 315
+189,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,138 203 206 207
+190,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,204 205 209 316
+191,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,199
+192,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,200
+193,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,216
+194,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,215
+195,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,214
+196,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,213
+197,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,212
+198,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,211
+199,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,77 147 182 191
+200,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,42 181 184 192
+201,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,109 184 186 187
+202,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,182 185 188 291
+203,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,113 182 183 189
+204,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,181 186 190 292
+205,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,151 190
+206,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,188 189
+207,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,80 189
+208,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,82 187
+209,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,187 190
+210,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,153 188
+211,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,150 181 198 292
+212,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,113 182 197 291
+213,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,77 182 183 196
+214,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,78 109 184 195
+215,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,181 184 186 194
+216,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,147 182 185 193
+217,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,236 240 247 251 309 322
+218,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,235 238 239 248 249 252
+219,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,130 140 239 249 271 288
+220,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,132 139 236 237 250 251
+221,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,19 33 238 252 311 320
+222,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,34 56 237 240 251 283
+223,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,237 244 245 277
+224,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,27 238 242 246
+225,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,239 242 243 282
+226,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,28 240 241 245
+227,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,235
+228,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,236
+229,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,252
+230,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,251
+231,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,250
+232,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,249
+233,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,248
+234,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,247
+235,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,113 218 227 291
+236,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,186 217 220 228
+237,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,220 222 223 253
+238,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,3 218 221 224
+239,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,218 219 225 257
+240,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,4 217 222 226
+241,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,226 295
+242,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,224 225
+243,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,116 225
+244,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,118 223
+245,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,223 226
+246,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,224 297
+247,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,4 217 234 294
+248,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,3 218 233 257
+249,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,113 218 219 232
+250,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,114 220 231 253
+251,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,217 220 222 230
+252,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,218 221 229 291
+253,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,237 250 272 276 283 287
+254,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,271 274 275 284 285 288
+255,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,166 176 275 285 307 324
+256,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,168 175 272 273 286 287
+257,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,55 69 239 248 274 288
+258,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,70 92 273 276 287 319
+259,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,273 280 281 313
+260,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,63 274 278 282
+261,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,275 278 279 318
+262,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,64 276 277 281
+263,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,271
+264,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,272
+265,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,288
+266,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,287
+267,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,286
+268,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,285
+269,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,284
+270,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,283
+271,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,149 219 254 263
+272,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,114 253 256 264
+273,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,256 258 259 289
+274,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,39 254 257 260
+275,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,254 255 261 293
+276,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,40 253 258 262
+277,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,223 262
+278,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,260 261
+279,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,152 261
+280,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,154 259
+281,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,259 262
+282,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,225 260
+283,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,40 222 253 270
+284,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,39 254 269 293
+285,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,149 254 255 268
+286,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,150 256 267 289
+287,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,253 256 258 266
+288,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,219 254 257 265
+289,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,273 286 308 312 319 323
+290,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,307 310 311 320 321 324
+291,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,202 212 235 252 311 321
+292,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,204 211 308 309 322 323
+293,Mg,mgh,+1.050000,2,soap,0.99977,lizerdite_bulk.data:5,0.15094,91 105 275 284 310 324
+294,Mg,mgh,+1.050000,1,soap,0.99977,lizerdite_bulk.data:5,0.15094,20 106 247 309 312 323
+295,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,241 309 316 317
+296,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,99 310 314 318
+297,Si,st,+2.100000,2,soap,0.99940,lizerdite_bulk.data:1,,246 311 314 315
+298,Si,st,+2.100000,1,soap,0.99940,lizerdite_bulk.data:1,,100 312 313 317
+299,H,ho,+0.425000,2,soap,0.99741,lizerdite_bulk.data:9,0.47600,307
+300,H,ho,+0.425000,1,soap,0.99741,lizerdite_bulk.data:9,0.47600,308
+301,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,324
+302,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,323
+303,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,322
+304,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,321
+305,H,ho,+0.425000,2,soap,0.99910,lizerdite_bulk.data:6,0.45006,320
+306,H,ho,+0.425000,1,soap,0.99910,lizerdite_bulk.data:6,0.45006,319
+307,O,oh,-0.950000,2,soap,0.99856,lizerdite_bulk.data:18,0.06755,185 255 290 299
+308,O,oh,-0.950000,1,soap,0.99856,lizerdite_bulk.data:18,0.06755,150 289 292 300
+309,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,217 292 294 295
+310,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,75 290 293 296
+311,O,ob,-1.050000,2,soap,0.99951,lizerdite_bulk.data:10,0.02961,221 290 291 297
+312,O,ob,-1.050000,1,soap,0.99951,lizerdite_bulk.data:10,0.02961,76 289 294 298
+313,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,259 298
+314,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,296 297
+315,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,188 297
+316,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,190 295
+317,O,ob,-1.050000,1,soap,0.99960,lizerdite_bulk.data:12,0.04485,295 298
+318,O,ob,-1.050000,2,soap,0.99960,lizerdite_bulk.data:12,0.04485,261 296
+319,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,76 258 289 306
+320,O,oh,-0.950000,2,soap,0.99944,lizerdite_bulk.data:15,0.11609,75 221 290 305
+321,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,185 290 291 304
+322,O,oh,-0.950000,1,soap,0.99945,lizerdite_bulk.data:15,0.11609,186 217 292 303
+323,O,oh,-0.950000,1,soap,0.99944,lizerdite_bulk.data:15,0.11609,289 292 294 302
+324,O,oh,-0.950000,2,soap,0.99945,lizerdite_bulk.data:15,0.11609,255 290 293 301

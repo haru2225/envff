@@ -5,7 +5,7 @@
  "wrong_type": 0,
  "wrong_charge": 0,
  "types": 11,
- "min_similarity_soap": 0.9895,
+ "min_similarity_soap": 0.9943,
  "net_charge": 0.0,
  "terms": {
   "bonds": 151,

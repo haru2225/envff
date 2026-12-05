@@ -1,0 +1,271 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,7 8 9 66 75 250
+2,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,6 9 15 17 188 190
+3,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,5 6 10 38 59 127
+4,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,5 8 29 30 96 97
+5,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,3 4 22 51
+6,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,2 3 31 184
+7,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,1 22 184 243
+8,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,1 4 63 92
+9,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,1 2 14 73
+10,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,3 14 92 121
+11,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,17 18 19 76 85 260
+12,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,16 19 25 27 198 200
+13,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,15 16 20 39 48 137
+14,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,9 10 15 18 106 107
+15,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,2 13 14 31
+16,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,12 13 41 194
+17,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,2 11 194 253
+18,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,11 14 73 102
+19,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,11 12 24 83
+20,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,13 24 102 131
+21,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,27 28 29 65 86 270
+22,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,5 7 26 29 208 210
+23,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,25 26 30 49 58 147
+24,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,19 20 25 28 116 117
+25,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,12 23 24 41
+26,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,22 23 51 204
+27,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,12 21 204 263
+28,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,21 24 83 112
+29,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,4 21 22 63
+30,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,4 23 112 141
+31,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,6 15 37 38 39 190
+32,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,36 39 45 47 218 220
+33,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,35 36 40 68 89 157
+34,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,35 38 59 60 126 127
+35,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,33 34 52 81
+36,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,32 33 61 214
+37,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,31 52 183 214
+38,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,3 31 34 122
+39,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,13 31 32 44
+40,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,33 44 122 151
+41,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,16 25 47 48 49 200
+42,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,46 49 55 57 228 230
+43,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,45 46 50 69 78 167
+44,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,39 40 45 48 136 137
+45,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,32 43 44 61
+46,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,42 43 71 224
+47,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,32 41 193 224
+48,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,13 41 44 132
+49,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,23 41 42 54
+50,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,43 54 132 161
+51,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,5 26 57 58 59 210
+52,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,35 37 56 59 238 240
+53,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,55 56 60 79 88 177
+54,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,49 50 55 58 146 147
+55,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,42 53 54 71
+56,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,52 53 81 234
+57,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,42 51 203 234
+58,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,23 51 54 142
+59,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,3 34 51 52
+60,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,34 53 142 171
+61,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,36 45 67 68 69 220
+62,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,66 69 75 77 248 250
+63,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,8 29 65 66 70 97
+64,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,65 68 89 90 156 157
+65,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,21 63 64 82
+66,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,1 62 63 244
+67,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,61 82 213 244
+68,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,33 61 64 152
+69,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,43 61 62 74
+70,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,63 74 91 152
+71,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,46 55 77 78 79 230
+72,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,76 79 85 87 258 260
+73,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,9 18 75 76 80 107
+74,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,69 70 75 78 166 167
+75,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,1 62 73 74
+76,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,11 72 73 254
+77,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,62 71 223 254
+78,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,43 71 74 162
+79,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,53 71 72 84
+80,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,73 84 101 162
+81,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,35 56 87 88 89 240
+82,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,65 67 86 89 268 270
+83,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,19 28 85 86 90 117
+84,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,79 80 85 88 176 177
+85,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,11 72 83 84
+86,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,21 82 83 264
+87,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,72 81 233 264
+88,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,53 81 84 172
+89,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,33 64 81 82
+90,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,64 83 111 172
+91,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,70 97 98 99 156 165
+92,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,8 10 96 99 105 107
+93,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,95 96 100 128 149 217
+94,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,95 98 119 120 186 187
+95,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,93 94 112 141
+96,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,4 92 93 121
+97,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,4 63 91 112
+98,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,91 94 153 182
+99,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,91 92 104 163
+100,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,93 104 182 211
+101,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,80 107 108 109 166 175
+102,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,18 20 106 109 115 117
+103,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,105 106 110 129 138 227
+104,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,99 100 105 108 196 197
+105,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,92 103 104 121
+106,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,14 102 103 131
+107,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,14 73 92 101
+108,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,101 104 163 192
+109,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,101 102 114 173
+110,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,103 114 192 221
+111,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,90 117 118 119 155 176
+112,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,28 30 95 97 116 119
+113,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,115 116 120 139 148 237
+114,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,109 110 115 118 206 207
+115,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,102 113 114 131
+116,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,24 112 113 141
+117,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,24 83 102 111
+118,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,111 114 173 202
+119,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,94 111 112 153
+120,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,94 113 202 231
+121,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,10 96 105 127 128 129
+122,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,38 40 126 129 135 137
+123,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,125 126 130 158 179 247
+124,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,125 128 149 150 216 217
+125,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,123 124 142 171
+126,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,34 122 123 151
+127,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,3 34 121 142
+128,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,93 121 124 212
+129,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,103 121 122 134
+130,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,123 134 212 241
+131,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,20 106 115 137 138 139
+132,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,48 50 136 139 145 147
+133,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,135 136 140 159 168 257
+134,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,129 130 135 138 226 227
+135,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,122 133 134 151
+136,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,44 132 133 161
+137,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,13 44 122 131
+138,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,103 131 134 222
+139,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,113 131 132 144
+140,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,133 144 222 251
+141,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,30 95 116 147 148 149
+142,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,58 60 125 127 146 149
+143,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,145 146 150 169 178 267
+144,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,139 140 145 148 236 237
+145,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,132 143 144 161
+146,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,54 142 143 171
+147,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,23 54 132 141
+148,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,113 141 144 232
+149,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,93 124 141 142
+150,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,124 143 232 261
+151,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,40 126 135 157 158 159
+152,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,68 70 156 159 165 167
+153,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,98 119 155 156 160 187
+154,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,155 158 179 180 246 247
+155,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,111 153 154 172
+156,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,64 91 152 153
+157,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,33 64 151 172
+158,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,123 151 154 242
+159,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,133 151 152 164
+160,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,153 164 181 242
+161,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,50 136 145 167 168 169
+162,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,78 80 166 169 175 177
+163,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,99 108 165 166 170 197
+164,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,159 160 165 168 256 257
+165,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,91 152 163 164
+166,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,74 101 162 163
+167,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,43 74 152 161
+168,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,133 161 164 252
+169,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,143 161 162 174
+170,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,163 174 191 252
+171,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,60 125 146 177 178 179
+172,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,88 90 155 157 176 179
+173,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,109 118 175 176 180 207
+174,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,169 170 175 178 266 267
+175,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,101 162 173 174
+176,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,84 111 172 173
+177,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,53 84 162 171
+178,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,143 171 174 262
+179,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,123 154 171 172
+180,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,154 173 201 262
+181,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,160 187 188 189 246 255
+182,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,98 100 186 189 195 197
+183,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,37 185 186 190 218 239
+184,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,6 7 185 188 209 210
+185,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,183 184 202 231
+186,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,94 182 183 211
+187,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,94 153 181 202
+188,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,2 181 184 243
+189,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,181 182 194 253
+190,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,2 31 183 194
+191,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,170 197 198 199 256 265
+192,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,108 110 196 199 205 207
+193,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,47 195 196 200 219 228
+194,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,16 17 189 190 195 198
+195,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,182 193 194 211
+196,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,104 192 193 221
+197,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,104 163 182 191
+198,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,12 191 194 253
+199,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,191 192 204 263
+200,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,12 41 193 204
+201,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,180 207 208 209 245 266
+202,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,118 120 185 187 206 209
+203,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,57 205 206 210 229 238
+204,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,26 27 199 200 205 208
+205,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,192 203 204 221
+206,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,114 202 203 231
+207,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,114 173 192 201
+208,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,22 201 204 263
+209,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,184 201 202 243
+210,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,22 51 184 203
+211,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,100 186 195 217 218 219
+212,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,128 130 216 219 225 227
+213,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,67 215 216 220 248 269
+214,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,36 37 215 218 239 240
+215,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,213 214 232 261
+216,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,124 212 213 241
+217,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,93 124 211 232
+218,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,32 183 211 214
+219,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,193 211 212 224
+220,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,32 61 213 224
+221,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,110 196 205 227 228 229
+222,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,138 140 226 229 235 237
+223,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,77 225 226 230 249 258
+224,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,46 47 219 220 225 228
+225,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,212 223 224 241
+226,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,134 222 223 251
+227,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,103 134 212 221
+228,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,42 193 221 224
+229,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,203 221 222 234
+230,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,42 71 223 234
+231,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,120 185 206 237 238 239
+232,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,148 150 215 217 236 239
+233,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,87 235 236 240 259 268
+234,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,56 57 229 230 235 238
+235,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,222 233 234 251
+236,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,144 232 233 261
+237,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,113 144 222 231
+238,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,52 203 231 234
+239,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,183 214 231 232
+240,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,52 81 214 233
+241,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,130 216 225 247 248 249
+242,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,158 160 246 249 255 257
+243,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,7 188 209 245 246 250
+244,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,66 67 245 248 269 270
+245,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,201 243 244 262
+246,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,154 181 242 243
+247,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,123 154 241 262
+248,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,62 213 241 244
+249,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,223 241 242 254
+250,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,1 62 243 254
+251,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,140 226 235 257 258 259
+252,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,168 170 256 259 265 267
+253,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,17 189 198 255 256 260
+254,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,76 77 249 250 255 258
+255,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,181 242 253 254
+256,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,164 191 252 253
+257,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,133 164 242 251
+258,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,72 223 251 254
+259,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,233 251 252 264
+260,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,11 72 253 264
+261,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,150 215 236 267 268 269
+262,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,178 180 245 247 266 269
+263,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:2,,27 199 208 265 266 270
+264,Fe,feo,+1.575000,1,soap,1.00000,hematite_bulk.data:1,,86 87 259 260 265 268
+265,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,191 252 263 264
+266,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,174 201 262 263
+267,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:5,0.06660,143 174 252 261
+268,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,82 233 261 264
+269,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,213 244 261 262
+270,O,ob,-1.050000,1,soap,1.00000,hematite_bulk.data:9,0.06660,21 82 244 263

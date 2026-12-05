@@ -1,0 +1,481 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,5
+2,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,6
+3,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,7
+4,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,8
+5,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,1 29 30
+6,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,2 29 30
+7,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,3 31 192
+8,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,4 31 192
+9,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,31 33 109
+10,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,29 34 190
+11,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,35 190 192
+12,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,29 36 190
+13,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,31 37 109
+14,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,31 32 38
+15,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,30 32 39
+16,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,31 32 40
+17,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,34 199
+18,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,34 113
+19,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,34 39
+20,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,36 117
+21,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,35 36
+22,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,117 356
+23,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,38 355
+24,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,37 38
+25,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,35 38
+26,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,33 40
+27,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,39 40
+28,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,33 200
+29,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,5 6 10 12 89 93
+30,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,5 6 15 330 331 332
+31,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,7 8 9 13 14 16
+32,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,14 15 16 327 328 331
+33,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,9 26 28 98
+34,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,10 17 18 19
+35,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,11 21 25 183
+36,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,12 20 21 182
+37,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,13 24 100 102
+38,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,14 23 24 25
+39,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,15 19 27 337
+40,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,16 26 27 348
+41,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,45
+42,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,46
+43,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,47
+44,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,48
+45,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,41 69 70
+46,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,42 69 70
+47,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,43 71 232
+48,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,44 71 232
+49,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,71 73 149
+50,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,69 74 230
+51,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,75 230 232
+52,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,69 76 230
+53,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,71 77 149
+54,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,71 72 78
+55,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,70 72 79
+56,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,71 72 80
+57,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,74 239
+58,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,74 153
+59,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,74 79
+60,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,76 157
+61,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,75 76
+62,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,157 396
+63,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,78 395
+64,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,77 78
+65,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,75 78
+66,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,73 80
+67,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,79 80
+68,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,73 240
+69,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,45 46 50 52 129 133
+70,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,45 46 55 370 371 372
+71,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,47 48 49 53 54 56
+72,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,54 55 56 367 368 371
+73,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,49 66 68 138
+74,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,50 57 58 59
+75,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,51 61 65 223
+76,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,52 60 61 222
+77,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,53 64 140 142
+78,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,54 63 64 65
+79,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,55 59 67 377
+80,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,56 66 67 388
+81,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,85
+82,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,86
+83,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,87
+84,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,88
+85,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,81 109 110
+86,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,82 109 110
+87,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,83 111 272
+88,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,84 111 272
+89,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,29 111 113
+90,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,109 114 270
+91,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,115 270 272
+92,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,109 116 270
+93,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,29 111 117
+94,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,111 112 118
+95,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,110 112 119
+96,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,111 112 120
+97,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,114 279
+98,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,33 114
+99,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,114 119
+100,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,37 116
+101,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,115 116
+102,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,37 436
+103,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,118 435
+104,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,117 118
+105,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,115 118
+106,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,113 120
+107,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,119 120
+108,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,113 280
+109,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,9 13 85 86 90 92
+110,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,85 86 95 410 411 412
+111,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,87 88 89 93 94 96
+112,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,94 95 96 407 408 411
+113,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,18 89 106 108
+114,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,90 97 98 99
+115,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,91 101 105 263
+116,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,92 100 101 262
+117,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,20 22 93 104
+118,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,94 103 104 105
+119,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,95 99 107 417
+120,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,96 106 107 428
+121,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,125
+122,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,126
+123,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,127
+124,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,128
+125,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,121 149 150
+126,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,122 149 150
+127,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,123 151 312
+128,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,124 151 312
+129,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,69 151 153
+130,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,149 154 310
+131,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,155 310 312
+132,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,149 156 310
+133,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,69 151 157
+134,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,151 152 158
+135,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,150 152 159
+136,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,151 152 160
+137,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,154 319
+138,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,73 154
+139,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,154 159
+140,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,77 156
+141,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,155 156
+142,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,77 476
+143,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,158 475
+144,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,157 158
+145,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,155 158
+146,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,153 160
+147,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,159 160
+148,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,153 320
+149,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,49 53 125 126 130 132
+150,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,125 126 135 450 451 452
+151,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,127 128 129 133 134 136
+152,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,134 135 136 447 448 451
+153,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,58 129 146 148
+154,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,130 137 138 139
+155,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,131 141 145 303
+156,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,132 140 141 302
+157,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,60 62 133 144
+158,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,134 143 144 145
+159,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,135 139 147 457
+160,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,136 146 147 468
+161,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,165
+162,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,166
+163,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,167
+164,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,168
+165,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,161 189 190
+166,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,162 189 190
+167,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,163 191 352
+168,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,164 191 352
+169,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,191 193 269
+170,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,189 194 350
+171,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,195 350 352
+172,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,189 196 350
+173,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,191 197 269
+174,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,191 192 198
+175,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,190 192 199
+176,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,191 192 200
+177,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,194 359
+178,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,194 273
+179,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,194 199
+180,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,196 277
+181,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,195 196
+182,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,36 277
+183,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,35 198
+184,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,197 198
+185,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,195 198
+186,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,193 200
+187,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,199 200
+188,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,193 360
+189,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,165 166 170 172 249 253
+190,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,10 11 12 165 166 175
+191,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,167 168 169 173 174 176
+192,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,7 8 11 174 175 176
+193,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,169 186 188 258
+194,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,170 177 178 179
+195,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,171 181 185 343
+196,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,172 180 181 342
+197,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,173 184 260 262
+198,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,174 183 184 185
+199,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,17 175 179 187
+200,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,28 176 186 187
+201,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,205
+202,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,206
+203,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,207
+204,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,208
+205,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,201 229 230
+206,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,202 229 230
+207,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,203 231 392
+208,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,204 231 392
+209,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,231 233 309
+210,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,229 234 390
+211,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,235 390 392
+212,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,229 236 390
+213,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,231 237 309
+214,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,231 232 238
+215,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,230 232 239
+216,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,231 232 240
+217,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,234 399
+218,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,234 313
+219,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,234 239
+220,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,236 317
+221,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,235 236
+222,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,76 317
+223,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,75 238
+224,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,237 238
+225,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,235 238
+226,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,233 240
+227,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,239 240
+228,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,233 400
+229,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,205 206 210 212 289 293
+230,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,50 51 52 205 206 215
+231,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,207 208 209 213 214 216
+232,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,47 48 51 214 215 216
+233,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,209 226 228 298
+234,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,210 217 218 219
+235,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,211 221 225 383
+236,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,212 220 221 382
+237,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,213 224 300 302
+238,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,214 223 224 225
+239,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,57 215 219 227
+240,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,68 216 226 227
+241,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,245
+242,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,246
+243,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,247
+244,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,248
+245,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,241 269 270
+246,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,242 269 270
+247,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,243 271 432
+248,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,244 271 432
+249,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,189 271 273
+250,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,269 274 430
+251,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,275 430 432
+252,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,269 276 430
+253,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,189 271 277
+254,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,271 272 278
+255,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,270 272 279
+256,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,271 272 280
+257,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,274 439
+258,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,193 274
+259,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,274 279
+260,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,197 276
+261,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,275 276
+262,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,116 197
+263,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,115 278
+264,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,277 278
+265,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,275 278
+266,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,273 280
+267,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,279 280
+268,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,273 440
+269,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,169 173 245 246 250 252
+270,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,90 91 92 245 246 255
+271,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,247 248 249 253 254 256
+272,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,87 88 91 254 255 256
+273,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,178 249 266 268
+274,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,250 257 258 259
+275,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,251 261 265 423
+276,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,252 260 261 422
+277,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,180 182 253 264
+278,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,254 263 264 265
+279,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,97 255 259 267
+280,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,108 256 266 267
+281,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,285
+282,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,286
+283,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,287
+284,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,288
+285,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,281 309 310
+286,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,282 309 310
+287,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,283 311 472
+288,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,284 311 472
+289,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,229 311 313
+290,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,309 314 470
+291,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,315 470 472
+292,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,309 316 470
+293,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,229 311 317
+294,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,311 312 318
+295,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,310 312 319
+296,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,311 312 320
+297,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,314 479
+298,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,233 314
+299,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,314 319
+300,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,237 316
+301,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,315 316
+302,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,156 237
+303,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,155 318
+304,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,317 318
+305,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,315 318
+306,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,313 320
+307,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,319 320
+308,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,313 480
+309,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,209 213 285 286 290 292
+310,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,130 131 132 285 286 295
+311,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,287 288 289 293 294 296
+312,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,127 128 131 294 295 296
+313,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,218 289 306 308
+314,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,290 297 298 299
+315,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,291 301 305 463
+316,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,292 300 301 462
+317,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,220 222 293 304
+318,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,294 303 304 305
+319,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,137 295 299 307
+320,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,148 296 306 307
+321,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,325
+322,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,326
+323,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,327
+324,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,328
+325,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,321 349 350
+326,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,322 349 350
+327,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,32 323 351
+328,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,32 324 351
+329,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,351 353 429
+330,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,30 349 354
+331,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,30 32 355
+332,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,30 349 356
+333,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,351 357 429
+334,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,351 352 358
+335,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,350 352 359
+336,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,351 352 360
+337,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,39 354
+338,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,354 433
+339,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,354 359
+340,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,356 437
+341,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,355 356
+342,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,196 437
+343,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,195 358
+344,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,357 358
+345,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,355 358
+346,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,353 360
+347,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,359 360
+348,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,40 353
+349,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,325 326 330 332 409 413
+350,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,170 171 172 325 326 335
+351,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,327 328 329 333 334 336
+352,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,167 168 171 334 335 336
+353,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,329 346 348 418
+354,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,330 337 338 339
+355,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,23 331 341 345
+356,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,22 332 340 341
+357,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,333 344 420 422
+358,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,334 343 344 345
+359,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,177 335 339 347
+360,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,188 336 346 347
+361,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,365
+362,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,366
+363,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,367
+364,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,368
+365,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,361 389 390
+366,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,362 389 390
+367,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,72 363 391
+368,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,72 364 391
+369,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,391 393 469
+370,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,70 389 394
+371,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,70 72 395
+372,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,70 389 396
+373,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,391 397 469
+374,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,391 392 398
+375,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,390 392 399
+376,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,391 392 400
+377,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,79 394
+378,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,394 473
+379,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,394 399
+380,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,396 477
+381,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,395 396
+382,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,236 477
+383,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,235 398
+384,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,397 398
+385,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,395 398
+386,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,393 400
+387,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,399 400
+388,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,80 393
+389,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,365 366 370 372 449 453
+390,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,210 211 212 365 366 375
+391,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,367 368 369 373 374 376
+392,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,207 208 211 374 375 376
+393,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,369 386 388 458
+394,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,370 377 378 379
+395,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,63 371 381 385
+396,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,62 372 380 381
+397,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,373 384 460 462
+398,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,374 383 384 385
+399,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,217 375 379 387
+400,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,228 376 386 387
+401,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,405
+402,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,406
+403,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,407
+404,H,ho,+0.425000,1,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,408
+405,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,401 429 430
+406,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,402 429 430
+407,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,112 403 431
+408,O,oh,-0.950000,1,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,112 404 431
+409,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,349 431 433
+410,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,110 429 434
+411,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,110 112 435
+412,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,110 429 436
+413,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,349 431 437
+414,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,431 432 438
+415,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,430 432 439
+416,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,431 432 440
+417,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,119 434
+418,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,353 434
+419,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,434 439
+420,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,357 436
+421,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,435 436
+422,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,276 357
+423,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,275 438
+424,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,437 438
+425,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,435 438
+426,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,433 440
+427,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,439 440
+428,O,ob,-1.050000,1,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,120 433
+429,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:29,,329 333 405 406 410 412
+430,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,250 251 252 405 406 415
+431,Al,ao,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,407 408 409 413 414 416
+432,Fe,feo,+1.575000,1,soap,1.00000,smectite_Fe2_bulk.data:32,,247 248 251 414 415 416
+433,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:33,,338 409 426 428
+434,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:34,,410 417 418 419
+435,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:35,,103 411 421 425
+436,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:36,,102 412 420 421
+437,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:37,,340 342 413 424
+438,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:38,,414 423 424 425
+439,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:39,,257 415 419 427
+440,Si,st,+2.100000,1,soap,1.00000,smectite_Fe2_bulk.data:40,,268 416 426 427
+441,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:1,0.40383,445
+442,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:2,0.40268,446
+443,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:3,0.39901,447
+444,H,ho,+0.425000,2,soap,1.00000,smectite_Fe2_bulk.data:4,0.40248,448
+445,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:5,0.02336,441 469 470
+446,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:6,0.02330,442 469 470
+447,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:7,0.02285,152 443 471
+448,O,oh,-0.950000,2,soap,1.00000,smectite_Fe2_bulk.data:8,0.02314,152 444 471
+449,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:9,0.01755,389 471 473
+450,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:10,0.01750,150 469 474
+451,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:11,0.01761,150 152 475
+452,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:12,0.01759,150 469 476
+453,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:13,0.01762,389 471 477
+454,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:14,0.01766,471 472 478
+455,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:15,0.01759,470 472 479
+456,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:16,0.01765,471 472 480
+457,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:17,0.04132,159 474
+458,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:18,0.04553,393 474
+459,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:19,0.04751,474 479
+460,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:20,0.04565,397 476
+461,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:21,0.04126,475 476
+462,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:22,0.04735,316 397
+463,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:23,0.04554,315 478
+464,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:24,0.04087,477 478
+465,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:25,0.04771,475 478
+466,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:26,0.04238,473 480
+467,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:27,0.04555,479 480
+468,O,ob,-1.050000,2,soap,1.00000,smectite_Fe2_bulk.data:28,0.04546,160 473
+469,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:29,,369 373 445 446 450 452
+470,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:30,0.11057,290 291 292 445 446 455
+471,Al,ao,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:31,0.11031,447 448 449 453 454 456
+472,Fe,feo,+1.575000,2,soap,1.00000,smectite_Fe2_bulk.data:32,,287 288 291 454 455 456
+473,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:33,,378 449 466 468
+474,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:34,,450 457 458 459
+475,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:35,,143 451 461 465
+476,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:36,,142 452 460 461
+477,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:37,,380 382 453 464
+478,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:38,,454 463 464 465
+479,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:39,,297 455 459 467
+480,Si,st,+2.100000,2,soap,1.00000,smectite_Fe2_bulk.data:40,,308 456 466 467

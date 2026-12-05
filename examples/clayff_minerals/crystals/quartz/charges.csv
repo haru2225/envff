@@ -1,0 +1,163 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,5 7 13 18
+2,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,4 6 116 117
+3,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,7 8 41 42
+4,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,2 10
+5,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,1 21
+6,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,2 21
+7,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,1 3
+8,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,3 56
+9,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,10 56
+10,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,4 9 14 16
+11,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,13 15 125 126
+12,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,16 17 50 51
+13,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,1 11
+14,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,10 30
+15,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,11 30
+16,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,10 12
+17,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,12 65
+18,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,1 65
+19,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,23 25 31 36
+20,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,22 24 134 135
+21,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,5 6 25 26
+22,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,20 28
+23,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,19 39
+24,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,20 39
+25,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,19 21
+26,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,21 74
+27,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,28 74
+28,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,22 27 32 34
+29,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,31 33 143 144
+30,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,14 15 34 35
+31,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,19 29
+32,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,28 48
+33,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,29 48
+34,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,28 30
+35,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,30 83
+36,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,19 83
+37,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,41 43 49 54
+38,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,40 42 152 153
+39,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,23 24 43 44
+40,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,38 46
+41,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,3 37
+42,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,3 38
+43,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,37 39
+44,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,39 92
+45,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,46 92
+46,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,40 45 50 52
+47,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,49 51 161 162
+48,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,32 33 52 53
+49,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,37 47
+50,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,12 46
+51,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,12 47
+52,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,46 48
+53,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,48 101
+54,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,37 101
+55,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,59 61 67 72
+56,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,8 9 58 60
+57,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,61 62 95 96
+58,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,56 64
+59,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,55 75
+60,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,56 75
+61,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,55 57
+62,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,57 110
+63,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,64 110
+64,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,58 63 68 70
+65,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,17 18 67 69
+66,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,70 71 104 105
+67,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,55 65
+68,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,64 84
+69,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,65 84
+70,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,64 66
+71,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,66 119
+72,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,55 119
+73,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,77 79 85 90
+74,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,26 27 76 78
+75,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,59 60 79 80
+76,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,74 82
+77,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,73 93
+78,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,74 93
+79,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,73 75
+80,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,75 128
+81,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,82 128
+82,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,76 81 86 88
+83,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,35 36 85 87
+84,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,68 69 88 89
+85,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,73 83
+86,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,82 102
+87,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,83 102
+88,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,82 84
+89,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,84 137
+90,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,73 137
+91,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,95 97 103 108
+92,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,44 45 94 96
+93,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,77 78 97 98
+94,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,92 100
+95,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,57 91
+96,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,57 92
+97,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,91 93
+98,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,93 146
+99,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,100 146
+100,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,94 99 104 106
+101,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,53 54 103 105
+102,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,86 87 106 107
+103,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,91 101
+104,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,66 100
+105,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,66 101
+106,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,100 102
+107,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,102 155
+108,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,91 155
+109,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,113 115 121 126
+110,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,62 63 112 114
+111,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,115 116 149 150
+112,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,110 118
+113,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,109 129
+114,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,110 129
+115,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,109 111
+116,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,2 111
+117,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,2 118
+118,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,112 117 122 124
+119,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,71 72 121 123
+120,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,124 125 158 159
+121,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,109 119
+122,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,118 138
+123,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,119 138
+124,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,118 120
+125,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,11 120
+126,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,11 109
+127,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,131 133 139 144
+128,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,80 81 130 132
+129,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,113 114 133 134
+130,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,128 136
+131,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,127 147
+132,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,128 147
+133,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,127 129
+134,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,20 129
+135,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,20 136
+136,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,130 135 140 142
+137,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,89 90 139 141
+138,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,122 123 142 143
+139,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,127 137
+140,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,136 156
+141,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,137 156
+142,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,136 138
+143,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,29 138
+144,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,29 127
+145,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,149 151 157 162
+146,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,98 99 148 150
+147,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,131 132 151 152
+148,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,146 154
+149,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,111 145
+150,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,111 146
+151,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,145 147
+152,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,38 147
+153,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,38 154
+154,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,148 153 158 160
+155,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,107 108 157 159
+156,Si,st,+2.100000,1,soap,0.97860,montmorillonite_dry_Na.data:144,,140 141 160 161
+157,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,145 155
+158,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,120 154
+159,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,120 155
+160,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,154 156
+161,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,47 156
+162,O,ob,-1.050000,1,soap,0.99585,smectite_Fe2_bulk.data:28,0.04575,47 145

@@ -1,0 +1,16 @@
+# envff settings: library clayff (R. T. Cygan, J.-J. Liang, A. G. Kalinichev, J. Phys. Chem. B 108, 1255 (2004)); types and charges in system.data from the references of the library
+units real
+atom_style full
+boundary p p p
+pair_style lj/cut/coul/long 10.0
+pair_modify mix arithmetic tail no
+bond_style harmonic
+angle_style harmonic
+special_bonds lj/coul 0.0 0.0 0.0
+read_data system.data
+pair_coeff 1 1 0 0  # ho
+pair_coeff 2 2 9.0298e-07 5.264320525  # mgh
+pair_coeff 3 3 0.1554 3.165541325  # oh
+bond_coeff 1 554.1349 1  # oh-ho
+angle_coeff 1 30 109.47  # X-oh-ho
+kspace_style pppm 1.0e-5

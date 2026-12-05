@@ -1,0 +1,397 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,K,K,+1.000000,1,ion,1.00000,muscovite_1M_bulk.data:25,,
+2,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,11 12 14 22 57 65
+3,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,12 13 14 99 153 242
+4,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,11 14 144 145 153 154
+5,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,11 18 61 147
+6,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,12 15 17 18
+7,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,13 20 107 280
+8,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,14 16 19 20
+9,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,153
+10,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,22
+11,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,2 4 5 47
+12,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,2 3 6 268
+13,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,3 7 90 268
+14,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,2 3 4 8
+15,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,6 269
+16,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,8 139
+17,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,6 93
+18,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,5 6
+19,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,8 51
+20,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,7 8
+21,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,90 267 268 273
+22,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,2 10 268 311
+23,K,K,+1.000000,3,ion,1.00000,muscovite_1M_bulk.data:25,,
+24,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,33 34 36 44 79 87
+25,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,34 35 36 121 175 264
+26,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,33 36 166 167 175 176
+27,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,33 40 83 169
+28,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,34 37 39 40
+29,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,35 42 129 302
+30,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,36 38 41 42
+31,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,175
+32,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,44
+33,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,24 26 27 69
+34,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,24 25 28 290
+35,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,25 29 112 290
+36,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,24 25 26 30
+37,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,28 291
+38,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,30 161
+39,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,28 115
+40,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,27 28
+41,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,30 73
+42,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,29 30
+43,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,112 289 290 295
+44,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,24 32 290 333
+45,K,K,+1.000000,5,ion,1.00000,muscovite_1M_bulk.data:25,,
+46,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,55 56 58 66 101 109
+47,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,11 56 57 58 154 197
+48,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,55 58 188 189 197 198
+49,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,55 62 105 191
+50,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,56 59 61 62
+51,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,19 57 64 324
+52,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,58 60 63 64
+53,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,197
+54,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,66
+55,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,46 48 49 91
+56,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,46 47 50 312
+57,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,2 47 51 312
+58,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,46 47 48 52
+59,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,50 313
+60,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,52 183
+61,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,5 50
+62,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,49 50
+63,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,52 95
+64,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,51 52
+65,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,2 311 312 317
+66,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,46 54 312 355
+67,K,K,+1.000000,6,ion,1.00000,muscovite_1M_bulk.data:25,,
+68,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,77 78 80 88 123 131
+69,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,33 78 79 80 176 219
+70,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,77 80 210 211 219 220
+71,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,77 84 127 213
+72,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,78 81 83 84
+73,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,41 79 86 346
+74,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,80 82 85 86
+75,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,219
+76,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,88
+77,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,68 70 71 113
+78,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,68 69 72 334
+79,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,24 69 73 334
+80,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,68 69 70 74
+81,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,72 335
+82,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,74 205
+83,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,27 72
+84,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,71 72
+85,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,74 117
+86,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,73 74
+87,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,24 333 334 339
+88,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,68 76 334 377
+89,K,K,+1.000000,7,ion,1.00000,muscovite_1M_bulk.data:25,,
+90,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,13 21 99 100 102 110
+91,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,55 100 101 102 198 241
+92,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,99 102 232 233 241 242
+93,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,17 99 106 235
+94,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,100 103 105 106
+95,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,63 101 108 368
+96,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,102 104 107 108
+97,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,241
+98,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,110
+99,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,3 90 92 93
+100,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,90 91 94 356
+101,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,46 91 95 356
+102,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,90 91 92 96
+103,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,94 357
+104,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,96 227
+105,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,49 94
+106,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,93 94
+107,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,7 96
+108,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,95 96
+109,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,46 355 356 361
+110,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,90 98 267 356
+111,K,K,+1.000000,8,ion,1.00000,muscovite_1M_bulk.data:25,,
+112,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,35 43 121 122 124 132
+113,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,77 122 123 124 220 263
+114,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,121 124 254 255 263 264
+115,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,39 121 128 257
+116,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,122 125 127 128
+117,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,85 123 130 390
+118,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,124 126 129 130
+119,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,263
+120,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,132
+121,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,25 112 114 115
+122,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,112 113 116 378
+123,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,68 113 117 378
+124,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,112 113 114 118
+125,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,116 379
+126,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,118 249
+127,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,71 116
+128,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,115 116
+129,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,29 118
+130,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,117 118
+131,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,68 377 378 383
+132,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,112 120 289 378
+133,K,K,+1.000000,9,ion,1.00000,muscovite_1M_bulk.data:25,,
+134,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,143 144 146 154 189 197
+135,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,144 145 146 231 285 374
+136,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,143 146 276 277 285 286
+137,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,143 150 193 279
+138,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,144 147 149 150
+139,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,16 145 152 239
+140,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,146 148 151 152
+141,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,285
+142,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,154
+143,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,134 136 137 179
+144,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,4 134 135 138
+145,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,4 135 139 222
+146,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,134 135 136 140
+147,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,5 138
+148,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,140 271
+149,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,138 225
+150,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,137 138
+151,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,140 183
+152,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,139 140
+153,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,3 4 9 222
+154,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,4 47 134 142
+155,K,K,+1.000000,10,ion,1.00000,muscovite_1M_bulk.data:25,,
+156,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,165 166 168 176 211 219
+157,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,166 167 168 253 307 396
+158,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,165 168 298 299 307 308
+159,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,165 172 215 301
+160,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,166 169 171 172
+161,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,38 167 174 261
+162,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,168 170 173 174
+163,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,307
+164,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,176
+165,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,156 158 159 201
+166,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,26 156 157 160
+167,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,26 157 161 244
+168,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,156 157 158 162
+169,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,27 160
+170,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,162 293
+171,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,160 247
+172,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,159 160
+173,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,162 205
+174,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,161 162
+175,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,25 26 31 244
+176,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,26 69 156 164
+177,K,K,+1.000000,11,ion,1.00000,muscovite_1M_bulk.data:25,,
+178,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,187 188 190 198 233 241
+179,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,143 188 189 190 286 329
+180,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,187 190 320 321 329 330
+181,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,187 194 237 323
+182,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,188 191 193 194
+183,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,60 151 189 196
+184,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,190 192 195 196
+185,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,329
+186,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,198
+187,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,178 180 181 223
+188,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,48 178 179 182
+189,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,48 134 179 183
+190,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,178 179 180 184
+191,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,49 182
+192,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,184 315
+193,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,137 182
+194,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,181 182
+195,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,184 227
+196,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,183 184
+197,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,47 48 53 134
+198,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,48 91 178 186
+199,K,K,+1.000000,12,ion,1.00000,muscovite_1M_bulk.data:25,,
+200,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,209 210 212 220 255 263
+201,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,165 210 211 212 308 351
+202,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,209 212 342 343 351 352
+203,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,209 216 259 345
+204,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,210 213 215 216
+205,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,82 173 211 218
+206,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,212 214 217 218
+207,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,351
+208,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,220
+209,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,200 202 203 245
+210,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,70 200 201 204
+211,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,70 156 201 205
+212,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,200 201 202 206
+213,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,71 204
+214,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,206 337
+215,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,159 204
+216,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,203 204
+217,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,206 249
+218,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,205 206
+219,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,69 70 75 156
+220,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,70 113 200 208
+221,K,K,+1.000000,13,ion,1.00000,muscovite_1M_bulk.data:25,,
+222,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,145 153 231 232 234 242
+223,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,187 232 233 234 330 373
+224,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,231 234 364 365 373 374
+225,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,149 231 238 367
+226,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,232 235 237 238
+227,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,104 195 233 240
+228,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,234 236 239 240
+229,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,373
+230,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,242
+231,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,135 222 224 225
+232,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,92 222 223 226
+233,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,92 178 223 227
+234,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,222 223 224 228
+235,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,93 226
+236,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,228 359
+237,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,181 226
+238,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,225 226
+239,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,139 228
+240,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,227 228
+241,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,91 92 97 178
+242,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,3 92 222 230
+243,K,K,+1.000000,14,ion,1.00000,muscovite_1M_bulk.data:25,,
+244,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,167 175 253 254 256 264
+245,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,209 254 255 256 352 395
+246,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,253 256 386 387 395 396
+247,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,171 253 260 389
+248,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,254 257 259 260
+249,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,126 217 255 262
+250,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,256 258 261 262
+251,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,395
+252,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,264
+253,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,157 244 246 247
+254,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,114 244 245 248
+255,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,114 200 245 249
+256,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,244 245 246 250
+257,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,115 248
+258,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,250 381
+259,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,203 248
+260,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,247 248
+261,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,161 250
+262,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,249 250
+263,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,113 114 119 200
+264,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,25 114 244 252
+265,K,K,+1.000000,15,ion,1.00000,muscovite_1M_bulk.data:25,,
+266,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,275 276 278 286 321 329
+267,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,21 110 276 277 278 363
+268,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,12 13 21 22 275 278
+269,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,15 275 282 325
+270,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,276 279 281 282
+271,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,148 277 284 371
+272,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,278 280 283 284
+273,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,21
+274,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,286
+275,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,266 268 269 311
+276,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,136 266 267 270
+277,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,136 267 271 354
+278,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,266 267 268 272
+279,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,137 270
+280,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,7 272
+281,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,270 357
+282,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,269 270
+283,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,272 315
+284,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,271 272
+285,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,135 136 141 354
+286,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,136 179 266 274
+287,K,K,+1.000000,16,ion,1.00000,muscovite_1M_bulk.data:25,,
+288,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,297 298 300 308 343 351
+289,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,43 132 298 299 300 385
+290,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,34 35 43 44 297 300
+291,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,37 297 304 347
+292,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,298 301 303 304
+293,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,170 299 306 393
+294,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,300 302 305 306
+295,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,43
+296,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,308
+297,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,288 290 291 333
+298,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,158 288 289 292
+299,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,158 289 293 376
+300,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,288 289 290 294
+301,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,159 292
+302,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,29 294
+303,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,292 379
+304,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,291 292
+305,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,294 337
+306,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,293 294
+307,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,157 158 163 376
+308,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,158 201 288 296
+309,K,K,+1.000000,17,ion,1.00000,muscovite_1M_bulk.data:25,,
+310,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,319 320 322 330 365 373
+311,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,22 65 275 320 321 322
+312,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,56 57 65 66 319 322
+313,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,59 319 326 369
+314,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,320 323 325 326
+315,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,192 283 321 328
+316,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,322 324 327 328
+317,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,65
+318,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,330
+319,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,310 312 313 355
+320,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,180 310 311 314
+321,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,180 266 311 315
+322,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,310 311 312 316
+323,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,181 314
+324,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,51 316
+325,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,269 314
+326,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,313 314
+327,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,316 359
+328,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,315 316
+329,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,179 180 185 266
+330,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,180 223 310 318
+331,K,K,+1.000000,18,ion,1.00000,muscovite_1M_bulk.data:25,,
+332,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,341 342 344 352 387 395
+333,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,44 87 297 342 343 344
+334,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,78 79 87 88 341 344
+335,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,81 341 348 391
+336,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,342 345 347 348
+337,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,214 305 343 350
+338,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,344 346 349 350
+339,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,87
+340,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,352
+341,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,332 334 335 377
+342,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,202 332 333 336
+343,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,202 288 333 337
+344,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,332 333 334 338
+345,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,203 336
+346,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,73 338
+347,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,291 336
+348,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,335 336
+349,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,338 381
+350,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,337 338
+351,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,201 202 207 288
+352,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,202 245 332 340
+353,K,K,+1.000000,19,ion,1.00000,muscovite_1M_bulk.data:25,,
+354,Mg,mgh,+1.050000,2,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,277 285 363 364 366 374
+355,Mg,mgh,+1.050000,2,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,66 109 319 364 365 366
+356,Mg,mgh,+1.050000,2,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,100 101 109 110 363 366
+357,Al,at,+1.575000,2,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,103 281 363 370
+358,Si,st,+2.100000,2,soap,0.96936,phlogopite_1M_bulk.data:3,,364 367 369 370
+359,Si,st,+2.100000,2,soap,0.99946,lizerdite_bulk.data:1,,236 327 365 372
+360,Si,st,+2.100000,2,soap,0.99949,lizerdite_bulk.data:1,,366 368 371 372
+361,H,ho,+0.425000,2,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,109
+362,H,ho,+0.425000,2,soap,0.99670,lizerdite_bulk.data:9,0.47344,374
+363,O,obts,-1.168800,2,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,267 354 356 357
+364,O,ob,-1.050000,2,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,224 354 355 358
+365,O,ob,-1.050000,2,soap,0.99822,talc_bulk.data:12,0.02683,224 310 355 359
+366,O,ob,-1.050000,2,soap,0.99826,talc_bulk.data:12,0.02682,354 355 356 360
+367,O,obts,-1.168800,2,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,225 358
+368,O,ob,-1.050000,2,soap,0.99968,lizerdite_bulk.data:12,0.04479,95 360
+369,O,obts,-1.168800,2,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,313 358
+370,O,obts,-1.168800,2,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,357 358
+371,O,ob,-1.050000,2,soap,0.99967,lizerdite_bulk.data:12,0.04476,271 360
+372,O,ob,-1.050000,2,soap,0.99961,lizerdite_bulk.data:12,0.04487,359 360
+373,O,oh,-0.950000,2,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,223 224 229 310
+374,O,oh,-0.950000,2,soap,0.99654,talc_bulk.data:10,0.06073,135 224 354 362
+375,K,K,+1.000000,20,ion,1.00000,muscovite_1M_bulk.data:25,,
+376,Mg,mgh,+1.050000,4,soap,0.99953,phlogopite_1M_bulk.data:20,0.10947,299 307 385 386 388 396
+377,Mg,mgh,+1.050000,4,soap,0.99932,phlogopite_1M_bulk.data:19,0.11050,88 131 341 386 387 388
+378,Mg,mgh,+1.050000,4,soap,0.99938,phlogopite_1M_bulk.data:17,0.11220,122 123 131 132 385 388
+379,Al,at,+1.575000,4,soap,0.99228,phlogopite_1M_bulk.data:13,0.09568,125 303 385 392
+380,Si,st,+2.100000,4,soap,0.96936,phlogopite_1M_bulk.data:3,,386 389 391 392
+381,Si,st,+2.100000,4,soap,0.99946,lizerdite_bulk.data:1,,258 349 387 394
+382,Si,st,+2.100000,4,soap,0.99949,lizerdite_bulk.data:1,,388 390 393 394
+383,H,ho,+0.425000,4,soap,0.98015,phlogopite_1M_bulk.data:82,0.43056,131
+384,H,ho,+0.425000,4,soap,0.99670,lizerdite_bulk.data:9,0.47344,396
+385,O,obts,-1.168800,4,soap,0.99736,phlogopite_1M_bulk.data:46,0.02477,289 376 378 379
+386,O,ob,-1.050000,4,soap,0.99452,phlogopite_1M_bulk.data:47,0.03356,246 376 377 380
+387,O,ob,-1.050000,4,soap,0.99822,talc_bulk.data:12,0.02683,246 332 377 381
+388,O,ob,-1.050000,4,soap,0.99826,talc_bulk.data:12,0.02682,376 377 378 382
+389,O,obts,-1.168800,4,soap,0.99541,phlogopite_1M_bulk.data:36,0.03605,247 380
+390,O,ob,-1.050000,4,soap,0.99968,lizerdite_bulk.data:12,0.04479,117 382
+391,O,obts,-1.168800,4,soap,0.99527,phlogopite_1M_bulk.data:36,0.03599,335 380
+392,O,obts,-1.168800,4,soap,0.99531,phlogopite_1M_bulk.data:36,0.03600,379 380
+393,O,ob,-1.050000,4,soap,0.99967,lizerdite_bulk.data:12,0.04476,293 382
+394,O,ob,-1.050000,4,soap,0.99961,lizerdite_bulk.data:12,0.04487,381 382
+395,O,oh,-0.950000,4,soap,0.99440,phlogopite_1M_bulk.data:54,0.06047,245 246 251 332
+396,O,oh,-0.950000,4,soap,0.99654,talc_bulk.data:10,0.06073,157 246 376 384

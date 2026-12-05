@@ -1,0 +1,29 @@
+{
+ "comment": "bond charge increments (e) fitted to the AM1-BCC charges of am1bcc.json (role fit): the charge of an atom is the sum of the increments of its bonds, + for the first label of the key, - for the second; the key: the types of the two atoms (amber.bci_charges)",
+ "increments": {
+  "0": {
+   "c c3": 0.017927,
+   "c ca": 0.044203,
+   "c ns": 0.105828,
+   "c o": 0.51554,
+   "c os": 0.143426,
+   "c1 c3": -0.082045,
+   "c1 n1": 0.317863,
+   "c2 c3": -0.057924,
+   "c2 ha": -0.118805,
+   "c3 ca": 0.044036,
+   "c3 cl": 0.151377,
+   "c3 f": 0.19439,
+   "c3 h1": -0.052045,
+   "c3 h2": -0.082739,
+   "c3 hc": -0.045476,
+   "c3 ns": 0.179723,
+   "c3 oh": 0.201224,
+   "c3 os": 0.246359,
+   "ca ha": -0.132255,
+   "ca os": 0.130421,
+   "hn ns": 0.299771,
+   "ho oh": 0.409834
+  }
+ }
+}

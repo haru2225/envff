@@ -1,0 +1,13 @@
+parmchk2 (-s gaff) for the references of the library gaff (examples/gaff2/make_gaff.py): the rows not in gaff.dat
+MASS
+
+BOND
+
+ANGLE
+
+DIHE
+
+IMPROPER
+
+NONBON
+

@@ -1,0 +1,203 @@
+{
+ "structure": "Atoms",
+ "library": "src/envff/libraries/clayff.txt",
+ "library_name": "clayff",
+ "table": "~/.cache/envff/clayff-9662bc8f2dfc214d.npz",
+ "software": {
+  "envff": "2.0.0",
+  "dscribe": "2.1.2"
+ },
+ "atoms": 504,
+ "charge_sum": -0.004799999999988813,
+ "molecules": 26,
+ "molecule_kinds": {
+  "1 atoms, charge +1.0000": 24,
+  "240 atoms, charge -12.0024": 2
+ },
+ "min_similarity_soap": 0.9922914505004883,
+ "min_margin_soap": 0.012417256832122803,
+ "smallest_margins": [
+  {
+   "id": 164,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.01242,
+   "similarity_soap": 0.99949,
+   "nearest_reference": "montmorillonite_dry_Na.data:28"
+  },
+  {
+   "id": 314,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.01242,
+   "similarity_soap": 0.99949,
+   "nearest_reference": "montmorillonite_dry_Na.data:28"
+  },
+  {
+   "id": 320,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.01242,
+   "similarity_soap": 0.99949,
+   "nearest_reference": "montmorillonite_dry_Na.data:28"
+  },
+  {
+   "id": 248,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.01242,
+   "similarity_soap": 0.99949,
+   "nearest_reference": "montmorillonite_dry_Na.data:28"
+  },
+  {
+   "id": 62,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.01242,
+   "similarity_soap": 0.99949,
+   "nearest_reference": "montmorillonite_dry_Na.data:28"
+  }
+ ],
+ "sources": {
+  "ion": 24,
+  "soap": 480
+ },
+ "bond_lengths": {
+  "Al-O": 2.66,
+  "Fe-O": 2.66,
+  "H-O": 1.25,
+  "Mg-O": 2.7,
+  "O-Si": 2.41
+ },
+ "water_apart": {
+  "molecules": 0,
+  "bonds_taken_out": {}
+ },
+ "terms": {
+  "bonds": 48,
+  "angles": 96,
+  "dihedrals": 0,
+  "impropers": 0
+ },
+ "dihedrals_without_parameters": {},
+ "box": [
+  17.92962,
+  15.505647,
+  19.316857,
+  0.0,
+  0.0,
+  1.429811
+ ],
+ "boundary": "p p p",
+ "vacuum_gap": {},
+ "kspace": [
+  "kspace_style pppm 1.0e-5"
+ ],
+ "reserved_water": null,
+ "per_type": {
+  "Na": {
+   "atoms": 24,
+   "charges": [
+    1.0
+   ],
+   "min_similarity_soap": 1.0
+  },
+  "ao": {
+   "atoms": 48,
+   "charges": [
+    1.575
+   ],
+   "min_similarity_soap": 0.9992085695266724
+  },
+  "at": {
+   "atoms": 24,
+   "charges": [
+    1.575
+   ],
+   "min_similarity_soap": 0.9992004632949829
+  },
+  "ho": {
+   "atoms": 48,
+   "charges": [
+    0.425
+   ],
+   "min_similarity_soap": 0.9989417791366577
+  },
+  "ob": {
+   "atoms": 144,
+   "charges": [
+    -1.05
+   ],
+   "min_similarity_soap": 0.9990337491035461
+  },
+  "obts": {
+   "atoms": 96,
+   "charges": [
+    -1.1688
+   ],
+   "min_similarity_soap": 0.9977543354034424
+  },
+  "oh": {
+   "atoms": 48,
+   "charges": [
+    -0.95
+   ],
+   "min_similarity_soap": 0.9992737770080566
+  },
+  "st": {
+   "atoms": 72,
+   "charges": [
+    2.1
+   ],
+   "min_similarity_soap": 0.9922914505004883
+  }
+ },
+ "warnings": [
+  "net charge -0.0048 e (LAMMPS adds a uniform neutralising background for the long-range Coulomb)"
+ ],
+ "type_ids": {
+  "ao": 1,
+  "at": 2,
+  "ho": 3,
+  "Na": 4,
+  "ob": 5,
+  "obts": 6,
+  "oh": 7,
+  "st": 8
+ },
+ "type_elements": [
+  "Al",
+  "Al",
+  "H",
+  "Na",
+  "O",
+  "O",
+  "O",
+  "Si"
+ ],
+ "rigid": {
+  "bonds": [],
+  "angles": []
+ },
+ "timestep_fs": 0.5,
+ "bonds_not_in_force_field": {
+  "ob-st": 216,
+  "ao-ob": 144,
+  "ao-oh": 96,
+  "at-obts": 96,
+  "obts-st": 72,
+  "ao-obts": 48
+ },
+ "frameworks": [
+  {
+   "molecule": 5,
+   "atoms": 240,
+   "charge": -12.0024
+  },
+  {
+   "molecule": 6,
+   "atoms": 240,
+   "charge": -12.0024
+  }
+ ]
+}

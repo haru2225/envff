@@ -1,0 +1,241 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,5 14 50 194 230 239
+2,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,4
+3,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,5
+4,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,2 6 66 81
+5,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 3 16 76
+6,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,4 10 55 184 229 235
+7,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,9
+8,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,10
+9,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,7 11 71 86
+10,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,6 8 21 81
+11,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,9 15 60 189 234 240
+12,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,14
+13,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,15
+14,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 12 61 76
+15,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,11 13 26 86
+16,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,5 20 29 185 194 209
+17,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,19
+18,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,20
+19,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,17 21 81 96
+20,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,16 18 31 91
+21,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,10 19 25 184 190 199
+22,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,24
+23,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,25
+24,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,22 26 86 101
+25,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,21 23 36 96
+26,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,15 24 30 189 195 204
+27,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,29
+28,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,30
+29,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,16 27 76 91
+30,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,26 28 41 101
+31,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,20 35 44 200 209 224
+32,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,34
+33,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,35
+34,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,32 36 96 111
+35,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,31 33 46 106
+36,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,25 34 40 199 205 214
+37,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,39
+38,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,40
+39,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,37 41 101 116
+40,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,36 38 51 111
+41,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,30 39 45 204 210 219
+42,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,44
+43,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,45
+44,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,31 42 91 106
+45,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,41 43 56 116
+46,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,35 50 59 215 224 239
+47,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,49
+48,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,50
+49,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,47 51 66 111
+50,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 46 48 61
+51,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,40 49 55 214 220 229
+52,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,54
+53,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,55
+54,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,52 56 71 116
+55,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,6 51 53 66
+56,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,45 54 60 219 225 234
+57,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,59
+58,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,60
+59,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,46 57 61 106
+60,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,11 56 58 71
+61,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,14 50 59 65 74 110
+62,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,64
+63,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,65
+64,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,62 66 126 141
+65,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,61 63 76 136
+66,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,4 49 55 64 70 115
+67,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,69
+68,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,70
+69,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,67 71 131 146
+70,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,66 68 81 141
+71,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,9 54 60 69 75 120
+72,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,74
+73,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,75
+74,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,61 72 121 136
+75,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,71 73 86 146
+76,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,5 14 29 65 80 89
+77,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,79
+78,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,80
+79,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,77 81 141 156
+80,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,76 78 91 151
+81,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,4 10 19 70 79 85
+82,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,84
+83,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,85
+84,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,82 86 146 161
+85,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,81 83 96 156
+86,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,9 15 24 75 84 90
+87,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,89
+88,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,90
+89,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,76 87 136 151
+90,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,86 88 101 161
+91,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,20 29 44 80 95 104
+92,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,94
+93,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,95
+94,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,92 96 156 171
+95,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,91 93 106 166
+96,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,19 25 34 85 94 100
+97,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,99
+98,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,100
+99,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,97 101 161 176
+100,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,96 98 111 171
+101,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,24 30 39 90 99 105
+102,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,104
+103,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,105
+104,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,91 102 151 166
+105,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,101 103 116 176
+106,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,35 44 59 95 110 119
+107,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,109
+108,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,110
+109,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,107 111 126 171
+110,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,61 106 108 121
+111,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,34 40 49 100 109 115
+112,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,114
+113,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,115
+114,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,112 116 131 176
+115,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,66 111 113 126
+116,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,39 45 54 105 114 120
+117,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,119
+118,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,120
+119,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,106 117 121 166
+120,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,71 116 118 131
+121,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,74 110 119 125 134 170
+122,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,124
+123,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,125
+124,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,122 126 186 201
+125,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,121 123 136 196
+126,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,64 109 115 124 130 175
+127,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,129
+128,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,130
+129,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,127 131 191 206
+130,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,126 128 141 201
+131,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,69 114 120 129 135 180
+132,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,134
+133,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,135
+134,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,121 132 181 196
+135,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,131 133 146 206
+136,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,65 74 89 125 140 149
+137,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,139
+138,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,140
+139,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,137 141 201 216
+140,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,136 138 151 211
+141,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,64 70 79 130 139 145
+142,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,144
+143,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,145
+144,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,142 146 206 221
+145,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,141 143 156 216
+146,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,69 75 84 135 144 150
+147,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,149
+148,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,150
+149,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,136 147 196 211
+150,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,146 148 161 221
+151,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,80 89 104 140 155 164
+152,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,154
+153,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,155
+154,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,152 156 216 231
+155,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,151 153 166 226
+156,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,79 85 94 145 154 160
+157,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,159
+158,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,160
+159,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,157 161 221 236
+160,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,156 158 171 231
+161,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,84 90 99 150 159 165
+162,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,164
+163,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,165
+164,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,151 162 211 226
+165,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,161 163 176 236
+166,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,95 104 119 155 170 179
+167,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,169
+168,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,170
+169,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,167 171 186 231
+170,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,121 166 168 181
+171,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,94 100 109 160 169 175
+172,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,174
+173,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,175
+174,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,172 176 191 236
+175,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,126 171 173 186
+176,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,99 105 114 165 174 180
+177,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,179
+178,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,180
+179,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,166 177 181 226
+180,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,131 176 178 191
+181,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,134 170 179 185 194 230
+182,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,184
+183,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,185
+184,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,6 21 182 186
+185,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,16 181 183 196
+186,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,124 169 175 184 190 235
+187,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,189
+188,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,190
+189,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,11 26 187 191
+190,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,21 186 188 201
+191,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,129 174 180 189 195 240
+192,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,194
+193,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,195
+194,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 16 181 192
+195,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,26 191 193 206
+196,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,125 134 149 185 200 209
+197,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,199
+198,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,200
+199,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,21 36 197 201
+200,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,31 196 198 211
+201,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,124 130 139 190 199 205
+202,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,204
+203,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,205
+204,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,26 41 202 206
+205,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,36 201 203 216
+206,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,129 135 144 195 204 210
+207,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,209
+208,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,210
+209,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,16 31 196 207
+210,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,41 206 208 221
+211,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,140 149 164 200 215 224
+212,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,214
+213,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,215
+214,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,36 51 212 216
+215,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,46 211 213 226
+216,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,139 145 154 205 214 220
+217,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,219
+218,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,220
+219,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,41 56 217 221
+220,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,51 216 218 231
+221,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,144 150 159 210 219 225
+222,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,224
+223,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,225
+224,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,31 46 211 222
+225,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,56 221 223 236
+226,Mg,mgh,+1.050000,1,soap,0.99986,brucite_bulk.data:1,0.23103,155 164 179 215 230 239
+227,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,229
+228,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,230
+229,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,6 51 227 231
+230,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 181 226 228
+231,Mg,mgh,+1.050000,2,soap,0.99986,brucite_bulk.data:1,0.23103,154 160 169 220 229 235
+232,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,234
+233,H,ho,+0.425000,2,soap,0.99922,brucite_bulk.data:4,0.44315,235
+234,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,11 56 232 236
+235,O,oh,-0.950000,2,soap,0.99943,brucite_bulk.data:2,0.13127,6 186 231 233
+236,Mg,mgh,+1.050000,3,soap,0.99986,brucite_bulk.data:1,0.23103,159 165 174 225 234 240
+237,H,ho,+0.425000,1,soap,0.99922,brucite_bulk.data:4,0.44315,239
+238,H,ho,+0.425000,3,soap,0.99922,brucite_bulk.data:4,0.44315,240
+239,O,oh,-0.950000,1,soap,0.99943,brucite_bulk.data:2,0.13127,1 46 226 237
+240,O,oh,-0.950000,3,soap,0.99943,brucite_bulk.data:2,0.13127,11 191 236 238

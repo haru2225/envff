@@ -1,0 +1,135 @@
+{
+ "structure": "Atoms",
+ "library": "src/envff/libraries/clayff.txt",
+ "library_name": "clayff",
+ "table": "~/.cache/envff/clayff-9662bc8f2dfc214d.npz",
+ "software": {
+  "envff": "2.0.0",
+  "dscribe": "2.1.2"
+ },
+ "atoms": 216,
+ "charge_sum": 0.0,
+ "molecules": 1,
+ "molecule_kinds": {
+  "216 atoms, charge +0.0000": 1
+ },
+ "min_similarity_soap": 0.9794861078262329,
+ "min_margin_soap": 0.04698556661605835,
+ "smallest_margins": [
+  {
+   "id": 108,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.04699,
+   "similarity_soap": 0.996,
+   "nearest_reference": "smectite_Fe2_bulk.data:28"
+  },
+  {
+   "id": 125,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.04699,
+   "similarity_soap": 0.996,
+   "nearest_reference": "smectite_Fe2_bulk.data:28"
+  },
+  {
+   "id": 126,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.04699,
+   "similarity_soap": 0.996,
+   "nearest_reference": "smectite_Fe2_bulk.data:28"
+  },
+  {
+   "id": 127,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.04699,
+   "similarity_soap": 0.996,
+   "nearest_reference": "smectite_Fe2_bulk.data:28"
+  },
+  {
+   "id": 128,
+   "element": "O",
+   "type": "ob",
+   "margin": 0.04699,
+   "similarity_soap": 0.996,
+   "nearest_reference": "smectite_Fe2_bulk.data:28"
+  }
+ ],
+ "sources": {
+  "soap": 216
+ },
+ "bond_lengths": {
+  "Al-O": 2.66,
+  "Fe-O": 2.66,
+  "H-O": 1.25,
+  "Mg-O": 2.7,
+  "O-Si": 2.41
+ },
+ "water_apart": {
+  "molecules": 0,
+  "bonds_taken_out": {}
+ },
+ "terms": {
+  "bonds": 0,
+  "angles": 0,
+  "dihedrals": 0,
+  "impropers": 0
+ },
+ "dihedrals_without_parameters": {},
+ "box": [
+  14.92676646,
+  14.92676646,
+  13.80177888,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "boundary": "p p p",
+ "vacuum_gap": {},
+ "kspace": [
+  "kspace_style pppm 1.0e-5"
+ ],
+ "reserved_water": null,
+ "per_type": {
+  "ob": {
+   "atoms": 144,
+   "charges": [
+    -1.05
+   ],
+   "min_similarity_soap": 0.9960035681724548
+  },
+  "st": {
+   "atoms": 72,
+   "charges": [
+    2.1
+   ],
+   "min_similarity_soap": 0.9794861078262329
+  }
+ },
+ "warnings": [],
+ "type_ids": {
+  "ob": 1,
+  "st": 2
+ },
+ "type_elements": [
+  "O",
+  "Si"
+ ],
+ "rigid": {
+  "bonds": [],
+  "angles": []
+ },
+ "timestep_fs": 0.5,
+ "bonds_not_in_force_field": {
+  "ob-st": 288
+ },
+ "frameworks": [
+  {
+   "molecule": 1,
+   "atoms": 216,
+   "charge": 0.0
+  }
+ ]
+}

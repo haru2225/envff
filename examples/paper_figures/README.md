@@ -2,6 +2,9 @@
 
 Run from the root of the repository with envff importable (`PYTHONPATH=src`).
 
+The numbers of the paper come from envff at tag `v2.0.0` (`git checkout v2.0.0`). Version 2.1.0 adds references to `clayff` (7
+minerals) and to `oplsaa` (8 polymers), so on later versions some panels and counts differ.
+
 - `pca.py`: Fig. 3, the SOAP vectors of the O rows of the `clayff` table (Na montmorillonite) and of the `oplsaa` table (the
   O of the 88 references) on their first two principal components, coloured by type (the type is not used to find the
   axes). Writes `figs/pca.png` and `figdata/pca/numbers.json`.

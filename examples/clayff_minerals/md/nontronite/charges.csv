@@ -1,0 +1,481 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,5
+2,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,326
+3,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,7
+4,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,168
+5,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,1 29 111
+6,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,30 32 162
+7,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,3 29 111
+8,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,324 350 352
+9,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,29 33 352
+10,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,30 31 34
+11,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,31 35 350
+12,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,29 32 36
+13,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,29 32 37
+14,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,31 38 350
+15,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,30 31 39
+16,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,29 40 352
+17,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,33 35
+18,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,36 114
+19,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,37 39
+20,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,40 118
+21,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,35 354
+22,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,33 36
+23,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,33 356
+24,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,34 35
+25,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,39 198
+26,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,37 40
+27,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,37 200
+28,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,38 39
+29,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,5 7 9 12 13 16
+30,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,6 10 15 168 171 174
+31,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,10 11 14 15 85 87
+32,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,6 12 13 168 169 176
+33,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,9 17 22 23
+34,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,10 24 98 181
+35,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,11 17 21 24
+36,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,12 18 22 183
+37,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,13 19 26 27
+38,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,14 28 100 345
+39,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,15 19 25 28
+40,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,16 20 26 347
+41,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,45
+42,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,366
+43,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,47
+44,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,208
+45,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,41 69 151
+46,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,70 72 202
+47,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,43 69 151
+48,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,364 390 392
+49,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,69 73 392
+50,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,70 71 74
+51,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,71 75 390
+52,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,69 72 76
+53,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,69 72 77
+54,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,71 78 390
+55,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,70 71 79
+56,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,69 80 392
+57,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,73 75
+58,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,76 154
+59,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,77 79
+60,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,80 158
+61,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,75 394
+62,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,73 76
+63,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,73 396
+64,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,74 75
+65,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,79 238
+66,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,77 80
+67,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,77 240
+68,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,78 79
+69,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,45 47 49 52 53 56
+70,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,46 50 55 208 211 214
+71,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,50 51 54 55 125 127
+72,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,46 52 53 208 209 216
+73,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,49 57 62 63
+74,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,50 64 138 221
+75,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,51 57 61 64
+76,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,52 58 62 223
+77,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,53 59 66 67
+78,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,54 68 140 385
+79,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,55 59 65 68
+80,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,56 60 66 387
+81,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,85
+82,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,406
+83,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,87
+84,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,248
+85,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,31 81 109
+86,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,110 112 242
+87,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,31 83 109
+88,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,404 430 432
+89,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,109 113 432
+90,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,110 111 114
+91,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,111 115 430
+92,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,109 112 116
+93,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,109 112 117
+94,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,111 118 430
+95,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,110 111 119
+96,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,109 120 432
+97,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,113 115
+98,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,34 116
+99,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,117 119
+100,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,38 120
+101,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,115 434
+102,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,113 116
+103,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,113 436
+104,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,114 115
+105,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,119 278
+106,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,117 120
+107,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,117 280
+108,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,118 119
+109,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,85 87 89 92 93 96
+110,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,86 90 95 248 251 254
+111,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,5 7 90 91 94 95
+112,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,86 92 93 248 249 256
+113,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,89 97 102 103
+114,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,18 90 104 261
+115,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,91 97 101 104
+116,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,92 98 102 263
+117,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,93 99 106 107
+118,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,20 94 108 425
+119,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,95 99 105 108
+120,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,96 100 106 427
+121,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,125
+122,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,446
+123,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,127
+124,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,288
+125,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,71 121 149
+126,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,150 152 282
+127,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,71 123 149
+128,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,444 470 472
+129,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,149 153 472
+130,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,150 151 154
+131,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,151 155 470
+132,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,149 152 156
+133,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,149 152 157
+134,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,151 158 470
+135,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,150 151 159
+136,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,149 160 472
+137,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,153 155
+138,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,74 156
+139,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,157 159
+140,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,78 160
+141,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,155 474
+142,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,153 156
+143,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,153 476
+144,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,154 155
+145,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,159 318
+146,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,157 160
+147,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,157 320
+148,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,158 159
+149,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,125 127 129 132 133 136
+150,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,126 130 135 288 291 294
+151,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,45 47 130 131 134 135
+152,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,126 132 133 288 289 296
+153,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,129 137 142 143
+154,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,58 130 144 301
+155,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,131 137 141 144
+156,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,132 138 142 303
+157,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,133 139 146 147
+158,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,60 134 148 465
+159,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,135 139 145 148
+160,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,136 140 146 467
+161,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,165
+162,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,6
+163,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,167
+164,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,328
+165,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,161 189 271
+166,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,190 192 322
+167,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,163 189 271
+168,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,4 30 32
+169,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,32 189 193
+170,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,190 191 194
+171,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,30 191 195
+172,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,189 192 196
+173,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,189 192 197
+174,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,30 191 198
+175,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,190 191 199
+176,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,32 189 200
+177,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,193 195
+178,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,196 274
+179,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,197 199
+180,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,200 278
+181,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,34 195
+182,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,193 196
+183,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,36 193
+184,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,194 195
+185,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,199 358
+186,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,197 200
+187,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,197 360
+188,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,198 199
+189,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,165 167 169 172 173 176
+190,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,166 170 175 328 331 334
+191,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,170 171 174 175 245 247
+192,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,166 172 173 328 329 336
+193,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,169 177 182 183
+194,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,170 184 258 341
+195,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,171 177 181 184
+196,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,172 178 182 343
+197,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,173 179 186 187
+198,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,25 174 188 260
+199,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,175 179 185 188
+200,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,27 176 180 186
+201,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,205
+202,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,46
+203,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,207
+204,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,368
+205,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,201 229 311
+206,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,230 232 362
+207,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,203 229 311
+208,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,44 70 72
+209,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,72 229 233
+210,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,230 231 234
+211,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,70 231 235
+212,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,229 232 236
+213,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,229 232 237
+214,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,70 231 238
+215,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,230 231 239
+216,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,72 229 240
+217,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,233 235
+218,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,236 314
+219,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,237 239
+220,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,240 318
+221,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,74 235
+222,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,233 236
+223,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,76 233
+224,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,234 235
+225,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,239 398
+226,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,237 240
+227,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,237 400
+228,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,238 239
+229,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,205 207 209 212 213 216
+230,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,206 210 215 368 371 374
+231,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,210 211 214 215 285 287
+232,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,206 212 213 368 369 376
+233,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,209 217 222 223
+234,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,210 224 298 381
+235,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,211 217 221 224
+236,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,212 218 222 383
+237,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,213 219 226 227
+238,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,65 214 228 300
+239,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,215 219 225 228
+240,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,67 216 220 226
+241,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,245
+242,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,86
+243,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,247
+244,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,408
+245,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,191 241 269
+246,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,270 272 402
+247,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,191 243 269
+248,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,84 110 112
+249,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,112 269 273
+250,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,270 271 274
+251,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,110 271 275
+252,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,269 272 276
+253,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,269 272 277
+254,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,110 271 278
+255,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,270 271 279
+256,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,112 269 280
+257,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,273 275
+258,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,194 276
+259,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,277 279
+260,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,198 280
+261,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,114 275
+262,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,273 276
+263,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,116 273
+264,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,274 275
+265,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,279 438
+266,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,277 280
+267,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,277 440
+268,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,278 279
+269,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,245 247 249 252 253 256
+270,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,246 250 255 408 411 414
+271,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,165 167 250 251 254 255
+272,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,246 252 253 408 409 416
+273,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,249 257 262 263
+274,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,178 250 264 421
+275,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,251 257 261 264
+276,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,252 258 262 423
+277,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,253 259 266 267
+278,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,105 180 254 268
+279,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,255 259 265 268
+280,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,107 256 260 266
+281,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,285
+282,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,126
+283,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,287
+284,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,448
+285,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,231 281 309
+286,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,310 312 442
+287,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,231 283 309
+288,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,124 150 152
+289,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,152 309 313
+290,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,310 311 314
+291,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,150 311 315
+292,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,309 312 316
+293,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,309 312 317
+294,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,150 311 318
+295,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,310 311 319
+296,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,152 309 320
+297,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,313 315
+298,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,234 316
+299,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,317 319
+300,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,238 320
+301,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,154 315
+302,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,313 316
+303,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,156 313
+304,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,314 315
+305,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,319 478
+306,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,317 320
+307,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,317 480
+308,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,318 319
+309,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,285 287 289 292 293 296
+310,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,286 290 295 448 451 454
+311,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,205 207 290 291 294 295
+312,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,286 292 293 448 449 456
+313,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,289 297 302 303
+314,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,218 290 304 461
+315,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,291 297 301 304
+316,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,292 298 302 463
+317,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,293 299 306 307
+318,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,145 220 294 308
+319,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,295 299 305 308
+320,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,147 296 300 306
+321,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,325
+322,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,166
+323,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,327
+324,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,8
+325,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,321 349 431
+326,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,2 350 352
+327,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,323 349 431
+328,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,164 190 192
+329,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,192 349 353
+330,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,350 351 354
+331,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,190 351 355
+332,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,349 352 356
+333,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,349 352 357
+334,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,190 351 358
+335,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,350 351 359
+336,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,192 349 360
+337,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,353 355
+338,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,356 434
+339,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,357 359
+340,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,360 438
+341,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,194 355
+342,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,353 356
+343,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,196 353
+344,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,354 355
+345,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,38 359
+346,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,357 360
+347,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,40 357
+348,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,358 359
+349,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,325 327 329 332 333 336
+350,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,8 11 14 326 330 335
+351,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,330 331 334 335 405 407
+352,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,8 9 16 326 332 333
+353,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,329 337 342 343
+354,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,21 330 344 418
+355,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,331 337 341 344
+356,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,23 332 338 342
+357,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,333 339 346 347
+358,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,185 334 348 420
+359,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,335 339 345 348
+360,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,187 336 340 346
+361,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,365
+362,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,206
+363,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,367
+364,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,48
+365,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,361 389 471
+366,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,42 390 392
+367,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,363 389 471
+368,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,204 230 232
+369,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,232 389 393
+370,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,390 391 394
+371,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,230 391 395
+372,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,389 392 396
+373,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,389 392 397
+374,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,230 391 398
+375,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,390 391 399
+376,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,232 389 400
+377,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,393 395
+378,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,396 474
+379,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,397 399
+380,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,400 478
+381,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,234 395
+382,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,393 396
+383,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,236 393
+384,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,394 395
+385,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,78 399
+386,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,397 400
+387,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,80 397
+388,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,398 399
+389,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,365 367 369 372 373 376
+390,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,48 51 54 366 370 375
+391,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,370 371 374 375 445 447
+392,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,48 49 56 366 372 373
+393,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,369 377 382 383
+394,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,61 370 384 458
+395,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,371 377 381 384
+396,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,63 372 378 382
+397,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,373 379 386 387
+398,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,225 374 388 460
+399,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,375 379 385 388
+400,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,227 376 380 386
+401,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:1,0.49651,405
+402,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:2,0.49570,246
+403,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:3,0.49650,407
+404,H,ho,+0.425000,1,soap,1.00000,nontronite_bulk.data:4,0.49572,88
+405,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:5,0.06674,351 401 429
+406,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:6,0.06685,82 430 432
+407,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:7,0.06687,351 403 429
+408,O,oh,-0.950000,1,soap,1.00000,nontronite_bulk.data:8,0.06669,244 270 272
+409,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05920,272 429 433
+410,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05925,430 431 434
+411,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:11,0.05921,270 431 435
+412,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:12,0.05927,429 432 436
+413,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05930,429 432 437
+414,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05917,270 431 438
+415,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:15,0.05931,430 431 439
+416,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:14,0.05919,272 429 440
+417,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:17,0.05221,433 435
+418,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:20,0.05217,354 436
+419,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:19,0.05219,437 439
+420,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:18,0.05213,358 440
+421,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05062,274 435
+422,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:22,0.05058,433 436
+423,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:21,0.05064,276 433
+424,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:24,0.05059,434 435
+425,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:25,0.05059,118 439
+426,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05057,437 440
+427,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:27,0.05061,120 437
+428,O,ob,-1.050000,1,soap,1.00000,nontronite_bulk.data:26,0.05058,438 439
+429,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,405 407 409 412 413 416
+430,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,88 91 94 406 410 415
+431,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:29,,325 327 410 411 414 415
+432,Fe,feo,+1.575000,1,soap,1.00000,nontronite_bulk.data:30,,88 89 96 406 412 413
+433,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:33,,409 417 422 423
+434,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:34,,101 338 410 424
+435,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:35,,411 417 421 424
+436,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:36,,103 412 418 422
+437,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:37,,413 419 426 427
+438,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:38,,265 340 414 428
+439,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:39,,415 419 425 428
+440,Si,st,+2.100000,1,soap,1.00000,nontronite_bulk.data:40,,267 416 420 426
+441,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:1,0.49651,445
+442,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:2,0.49570,286
+443,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:3,0.49650,447
+444,H,ho,+0.425000,2,soap,1.00000,nontronite_bulk.data:4,0.49572,128
+445,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:5,0.06674,391 441 469
+446,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:6,0.06685,122 470 472
+447,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:7,0.06687,391 443 469
+448,O,oh,-0.950000,2,soap,1.00000,nontronite_bulk.data:8,0.06669,284 310 312
+449,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05920,312 469 473
+450,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05925,470 471 474
+451,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:11,0.05921,310 471 475
+452,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:12,0.05927,469 472 476
+453,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05930,469 472 477
+454,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05917,310 471 478
+455,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:15,0.05931,470 471 479
+456,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:14,0.05919,312 469 480
+457,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:17,0.05221,473 475
+458,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:20,0.05217,394 476
+459,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:19,0.05219,477 479
+460,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:18,0.05213,398 480
+461,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05062,314 475
+462,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:22,0.05058,473 476
+463,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:21,0.05064,316 473
+464,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:24,0.05059,474 475
+465,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:25,0.05059,158 479
+466,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05057,477 480
+467,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:27,0.05061,160 477
+468,O,ob,-1.050000,2,soap,1.00000,nontronite_bulk.data:26,0.05058,478 479
+469,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,445 447 449 452 453 456
+470,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,128 131 134 446 450 455
+471,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:29,,365 367 450 451 454 455
+472,Fe,feo,+1.575000,2,soap,1.00000,nontronite_bulk.data:30,,128 129 136 446 452 453
+473,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:33,,449 457 462 463
+474,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:34,,141 378 450 464
+475,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:35,,451 457 461 464
+476,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:36,,143 452 458 462
+477,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:37,,453 459 466 467
+478,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:38,,305 380 454 468
+479,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:39,,455 459 465 468
+480,Si,st,+2.100000,2,soap,1.00000,nontronite_bulk.data:40,,307 456 460 466

@@ -1,0 +1,824 @@
+{
+ "models": {
+  "a_cristobalite_20m2_cell": {
+   "atoms": 216,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9995,
+   "min_margin": 0.0049,
+   "charge_sum": 0.0,
+   "types": {
+    "OC23": {
+     "atoms": 144,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 72,
+     "charges": 1
+    }
+   }
+  },
+  "a_cristobalite_unit_cell": {
+   "atoms": 216,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9996,
+   "min_margin": 0.0052,
+   "charge_sum": 0.0,
+   "types": {
+    "OC23": {
+     "atoms": 144,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 72,
+     "charges": 1
+    }
+   }
+  },
+  "a_quartz_unit_cell": {
+   "atoms": 162,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 1.0,
+   "min_margin": 0.0048,
+   "charge_sum": 0.0,
+   "types": {
+    "OC23": {
+     "atoms": 108,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 54,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q2_9_4OH_0pct_ion": {
+   "atoms": 1848,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9982,
+   "min_margin": 0.0025,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 224,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 896,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 224,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 504,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q2_9_4OH_9pct_ion": {
+   "atoms": 1848,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9984,
+   "min_margin": 0.0025,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 204,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 20,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 896,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 224,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 504,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q2_Q3_6_9OH_0pct_ion": {
+   "atoms": 2256,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9974,
+   "min_margin": 0.0033,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 160,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1264,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 160,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q2_Q3_6_9OH_9pct_ion": {
+   "atoms": 2256,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.998,
+   "min_margin": 0.0028,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 146,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 14,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1264,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 160,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_4_7OH_0pct_ion": {
+   "atoms": 2184,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.999,
+   "min_margin": 0.0038,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 112,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1288,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 112,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q3_4_7OH_14pct_ion": {
+   "atoms": 2184,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9986,
+   "min_margin": 0.0024,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 96,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 16,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1288,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 112,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_4_7OH_27pct_ion": {
+   "atoms": 2184,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9948,
+   "min_margin": 0.0026,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 82,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 30,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1288,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 112,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_4_7OH_5pct_ion": {
+   "atoms": 2184,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9986,
+   "min_margin": 0.0024,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 106,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 6,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1288,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 112,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_4_7OH_9pct_ion": {
+   "atoms": 2184,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9973,
+   "min_margin": 0.0026,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 102,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 10,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1288,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 112,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_Q4_2_4OH_0pct_ion": {
+   "atoms": 2100,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9961,
+   "min_margin": 0.0023,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 56,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1316,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 56,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q3_Q4_2_4OH_30pct_ion": {
+   "atoms": 2100,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9987,
+   "min_margin": 0.0025,
+   "charge_sum": -0.0,
+   "types": {
+    "HOY": {
+     "atoms": 40,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 16,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1316,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 56,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 672,
+     "charges": 2
+    }
+   }
+  },
+  "silica_Q3_amorph_4_7OH_0pct_ion": {
+   "atoms": 2928,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.997,
+   "min_margin": 0.0023,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 168,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1700,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 168,
+     "charges": 1
+    },
+    "SC4": {
+     "atoms": 892,
+     "charges": 1
+    }
+   }
+  },
+  "silica_Q3_amorph_4_7OH_9pct_ion": {
+   "atoms": 2928,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9988,
+   "min_margin": 0.0028,
+   "charge_sum": 0.0,
+   "types": {
+    "HOY": {
+     "atoms": 152,
+     "charges": 1
+    },
+    "NA+": {
+     "atoms": 16,
+     "charges": 1
+    },
+    "OC23": {
+     "atoms": 1700,
+     "charges": 1
+    },
+    "OC24": {
+     "atoms": 168,
+     "charges": 2
+    },
+    "SC4": {
+     "atoms": 892,
+     "charges": 2
+    }
+   }
+  }
+ },
+ "lammps": {
+  "model": {
+   "typing": {
+    "atoms": 2256,
+    "wrong": 0,
+    "kinds": {},
+    "min_similarity": 0.998,
+    "min_margin": 0.0028,
+    "charge_sum": 0.0,
+    "types": {
+     "HOY": {
+      "atoms": 146,
+      "charges": 1
+     },
+     "NA+": {
+      "atoms": 14,
+      "charges": 1
+     },
+     "OC23": {
+      "atoms": 1264,
+      "charges": 1
+     },
+     "OC24": {
+      "atoms": 160,
+      "charges": 2
+     },
+     "SC4": {
+      "atoms": 672,
+      "charges": 2
+     }
+    }
+   },
+   "model": "silica_Q2_Q3_6_9OH_9pct_ion",
+   "atoms": 2256,
+   "energies": {
+    "ebond": 4995.493124,
+    "eangle": 2801.019185,
+    "edihed": 0.0,
+    "eimp": 0.0,
+    "evdwl": -1298.002513,
+    "ecoul": -115049.335449,
+    "elong": -67086.493181,
+    "pe": -175637.318834
+   }
+  },
+  "model_water": {
+   "typing": {
+    "atoms": 6776,
+    "wrong": 0,
+    "kinds": {},
+    "min_similarity": 0.9961,
+    "min_margin": 0.0026,
+    "charge_sum": -0.0,
+    "types": {
+     "CLA": {
+      "atoms": 4,
+      "charges": 1
+     },
+     "HOY": {
+      "atoms": 102,
+      "charges": 1
+     },
+     "HT": {
+      "atoms": 3056,
+      "charges": 1
+     },
+     "NA+": {
+      "atoms": 14,
+      "charges": 1
+     },
+     "OC23": {
+      "atoms": 1288,
+      "charges": 1
+     },
+     "OC24": {
+      "atoms": 112,
+      "charges": 2
+     },
+     "OT": {
+      "atoms": 1528,
+      "charges": 1
+     },
+     "SC4": {
+      "atoms": 672,
+      "charges": 2
+     }
+    }
+   },
+   "model": "silica_Q3_4_7OH_9pct_ion",
+   "atoms": 6776,
+   "energies": {
+    "ebond": 6680.10468,
+    "eangle": 1944.025675,
+    "edihed": 0.0,
+    "eimp": 0.0,
+    "evdwl": 18710.426763,
+    "ecoul": -32101.284841,
+    "elong": -148787.44599,
+    "pe": -153554.173713
+   }
+  }
+ },
+ "single_point": {
+  "model": {
+   "model": "silica_Q2_Q3_6_9OH_9pct_ion",
+   "atoms": 2256,
+   "energies": {
+    "bonds": {
+     "lammps": 4995.4931,
+     "openmm": 4995.4931,
+     "difference": -0.0
+    },
+    "angles": {
+     "lammps": 2801.0192,
+     "openmm": 2801.0192,
+     "difference": 0.0
+    },
+    "dihedrals": {
+     "lammps": 0.0,
+     "openmm": 0.0,
+     "difference": 0.0
+    },
+    "impropers": {
+     "lammps": 0.0,
+     "openmm": 0.0,
+     "difference": 0.0
+    },
+    "lj": {
+     "lammps": -1298.0025,
+     "openmm": -1298.0017,
+     "difference": -0.0008
+    },
+    "coulomb": {
+     "lammps": -182135.8286,
+     "openmm": -182135.6596,
+     "difference": -0.169
+    },
+    "total": {
+     "lammps": -175637.3188,
+     "openmm": -175637.149,
+     "difference": -0.1698
+    }
+   },
+   "forces": {
+    "rms_lammps": 38.5701,
+    "rms_difference": 0.00043,
+    "max_difference": 0.0041
+   }
+  },
+  "model_water": {
+   "model": "silica_Q3_4_7OH_9pct_ion",
+   "atoms": 6776,
+   "energies": {
+    "bonds": {
+     "lammps": 6680.1047,
+     "openmm": 6680.1047,
+     "difference": -0.0
+    },
+    "angles": {
+     "lammps": 1944.0257,
+     "openmm": 1944.0257,
+     "difference": 0.0
+    },
+    "dihedrals": {
+     "lammps": 0.0,
+     "openmm": 0.0,
+     "difference": 0.0
+    },
+    "impropers": {
+     "lammps": 0.0,
+     "openmm": 0.0,
+     "difference": 0.0
+    },
+    "lj": {
+     "lammps": 18710.4268,
+     "openmm": 18710.4367,
+     "difference": -0.0099
+    },
+    "coulomb": {
+     "lammps": -180888.7308,
+     "openmm": -180888.502,
+     "difference": -0.2288
+    },
+    "total": {
+     "lammps": -153554.1737,
+     "openmm": -153553.935,
+     "difference": -0.2388
+    }
+   },
+   "forces": {
+    "rms_lammps": 90.984,
+    "rms_difference": 0.00067,
+    "max_difference": 0.0074
+   }
+  }
+ },
+ "md": {
+  "silica_Q3_4_7OH_9pct_ion": {
+   "model_atoms": 2184,
+   "water": 1528,
+   "na_cl": 4,
+   "packmol_converged": true,
+   "nearest_atom": 2.2,
+   "start": {
+    "atoms": 6776,
+    "wrong": 0,
+    "kinds": {},
+    "min_similarity": 0.9961,
+    "min_margin": 0.0026,
+    "charge_sum": -0.0,
+    "types": {
+     "CLA": {
+      "atoms": 4,
+      "charges": 1
+     },
+     "HOY": {
+      "atoms": 102,
+      "charges": 1
+     },
+     "HT": {
+      "atoms": 3056,
+      "charges": 1
+     },
+     "NA+": {
+      "atoms": 14,
+      "charges": 1
+     },
+     "OC23": {
+      "atoms": 1288,
+      "charges": 1
+     },
+     "OC24": {
+      "atoms": 112,
+      "charges": 2
+     },
+     "OT": {
+      "atoms": 1528,
+      "charges": 1
+     },
+     "SC4": {
+      "atoms": 672,
+      "charges": 2
+     }
+    }
+   },
+   "frames": [
+    {
+     "frame": 1,
+     "ps": 4.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.999,
+     "min_margin": 0.0023
+    },
+    {
+     "frame": 2,
+     "ps": 6.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9988,
+     "min_margin": 0.0026
+    },
+    {
+     "frame": 3,
+     "ps": 8.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9987,
+     "min_margin": 0.003
+    },
+    {
+     "frame": 4,
+     "ps": 10.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.999,
+     "min_margin": 0.0027
+    },
+    {
+     "frame": 5,
+     "ps": 12.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9987,
+     "min_margin": 0.0026
+    }
+   ],
+   "atoms_typed": 33880,
+   "wrong": 0,
+   "frames_stopped": 0,
+   "mean_temperature": 301.5,
+   "minimisation": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "silica_Q3_amorph_4_7OH_9pct_ion": {
+   "model_atoms": 2928,
+   "water": 1568,
+   "na_cl": 4,
+   "packmol_converged": true,
+   "nearest_atom": 2.2,
+   "start": {
+    "atoms": 7640,
+    "wrong": 0,
+    "kinds": {},
+    "min_similarity": 0.9961,
+    "min_margin": 0.0028,
+    "charge_sum": -0.0,
+    "types": {
+     "CLA": {
+      "atoms": 4,
+      "charges": 1
+     },
+     "HOY": {
+      "atoms": 152,
+      "charges": 1
+     },
+     "HT": {
+      "atoms": 3136,
+      "charges": 1
+     },
+     "NA+": {
+      "atoms": 20,
+      "charges": 1
+     },
+     "OC23": {
+      "atoms": 1700,
+      "charges": 1
+     },
+     "OC24": {
+      "atoms": 168,
+      "charges": 2
+     },
+     "OT": {
+      "atoms": 1568,
+      "charges": 1
+     },
+     "SC4": {
+      "atoms": 892,
+      "charges": 2
+     }
+    }
+   },
+   "frames": [
+    {
+     "frame": 1,
+     "ps": 4.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9969,
+     "min_margin": 0.0018
+    },
+    {
+     "frame": 2,
+     "ps": 6.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9968,
+     "min_margin": 0.002
+    },
+    {
+     "frame": 3,
+     "ps": 8.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9925,
+     "min_margin": 0.002
+    },
+    {
+     "frame": 4,
+     "ps": 10.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9954,
+     "min_margin": 0.0021
+    },
+    {
+     "frame": 5,
+     "ps": 12.0,
+     "wrong": 0,
+     "kinds": {},
+     "min_similarity": 0.9951,
+     "min_margin": 0.0017
+    }
+   ],
+   "atoms_typed": 38200,
+   "wrong": 0,
+   "frames_stopped": 0,
+   "mean_temperature": 299.7,
+   "minimisation": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  }
+ }
+}

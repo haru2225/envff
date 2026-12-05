@@ -1,0 +1,545 @@
+{
+ "increments": {
+  "0": 22
+ },
+ "molecules": {
+  "PE_5mer": {
+   "role": "fit",
+   "atoms": 32,
+   "rms": 0.0143,
+   "max": 0.0443,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0223
+  },
+  "PE_7mer": {
+   "role": "check",
+   "atoms": 44,
+   "rms": 0.0129,
+   "max": 0.0443,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0198
+  },
+  "PE_6mer": {
+   "role": "fit",
+   "atoms": 38,
+   "rms": 0.0135,
+   "max": 0.0443,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0209
+  },
+  "PP_5mer": {
+   "role": "fit",
+   "atoms": 47,
+   "rms": 0.02,
+   "max": 0.0463,
+   "max_atom": "c3 6",
+   "rms_heavy": 0.0323
+  },
+  "PIB_5mer": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.025,
+   "max": 0.0493,
+   "max_atom": "c3 15",
+   "rms_heavy": 0.0411
+  },
+  "PP_6mer": {
+   "role": "fit",
+   "atoms": 56,
+   "rms": 0.0199,
+   "max": 0.0468,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.032
+  },
+  "PP_7mer": {
+   "role": "check",
+   "atoms": 65,
+   "rms": 0.0198,
+   "max": 0.0473,
+   "max_atom": "c3 12",
+   "rms_heavy": 0.0319
+  },
+  "PIB_6mer": {
+   "role": "fit",
+   "atoms": 74,
+   "rms": 0.0246,
+   "max": 0.0487,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0403
+  },
+  "PIB_7mer": {
+   "role": "check",
+   "atoms": 86,
+   "rms": 0.0248,
+   "max": 0.0488,
+   "max_atom": "c3 23",
+   "rms_heavy": 0.0407
+  },
+  "PB_5mer": {
+   "role": "fit",
+   "atoms": 52,
+   "rms": 0.007,
+   "max": 0.0142,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.01
+  },
+  "PB_6mer": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.0071,
+   "max": 0.0142,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.01
+  },
+  "PI_5mer": {
+   "role": "fit",
+   "atoms": 67,
+   "rms": 0.0085,
+   "max": 0.0206,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0126
+  },
+  "PB_7mer": {
+   "role": "check",
+   "atoms": 72,
+   "rms": 0.0071,
+   "max": 0.0142,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.01
+  },
+  "PEO_5mer": {
+   "role": "fit",
+   "atoms": 44,
+   "rms": 0.0272,
+   "max": 0.0681,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0398
+  },
+  "PEO_6mer": {
+   "role": "fit",
+   "atoms": 51,
+   "rms": 0.0269,
+   "max": 0.0681,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0395
+  },
+  "PEO_7mer": {
+   "role": "check",
+   "atoms": 58,
+   "rms": 0.0267,
+   "max": 0.0681,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0392
+  },
+  "PI_7mer": {
+   "role": "check",
+   "atoms": 93,
+   "rms": 0.0081,
+   "max": 0.0216,
+   "max_atom": "c3 18",
+   "rms_heavy": 0.0121
+  },
+  "PMMA_5mer": {
+   "role": "fit",
+   "atoms": 77,
+   "rms": 0.0286,
+   "max": 0.0591,
+   "max_atom": "c3 2",
+   "rms_heavy": 0.0387
+  },
+  "PI_6mer": {
+   "role": "fit",
+   "atoms": 80,
+   "rms": 0.0084,
+   "max": 0.0216,
+   "max_atom": "c3 13",
+   "rms_heavy": 0.0124
+  },
+  "PMMA_6mer": {
+   "role": "fit",
+   "atoms": 92,
+   "rms": 0.0293,
+   "max": 0.0591,
+   "max_atom": "c3 16",
+   "rms_heavy": 0.0397
+  },
+  "PVA_5mer": {
+   "role": "fit",
+   "atoms": 37,
+   "rms": 0.0247,
+   "max": 0.0634,
+   "max_atom": "c3 13",
+   "rms_heavy": 0.0352
+  },
+  "PVA_6mer": {
+   "role": "fit",
+   "atoms": 44,
+   "rms": 0.0238,
+   "max": 0.0624,
+   "max_atom": "c3 10",
+   "rms_heavy": 0.0337
+  },
+  "PAN_5mer": {
+   "role": "fit",
+   "atoms": 37,
+   "rms": 0.031,
+   "max": 0.0452,
+   "max_atom": "hc 33",
+   "rms_heavy": 0.0332
+  },
+  "PMA_5mer": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.0331,
+   "max": 0.0602,
+   "max_atom": "hc 40",
+   "rms_heavy": 0.039
+  },
+  "PAN_6mer": {
+   "role": "fit",
+   "atoms": 44,
+   "rms": 0.0313,
+   "max": 0.0522,
+   "max_atom": "hc 31",
+   "rms_heavy": 0.0332
+  },
+  "PTFE_6mer": {
+   "role": "fit",
+   "atoms": 38,
+   "rms": 0.0233,
+   "max": 0.0392,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.0233
+  },
+  "PMA_6mer": {
+   "role": "fit",
+   "atoms": 74,
+   "rms": 0.0334,
+   "max": 0.0672,
+   "max_atom": "hc 46",
+   "rms_heavy": 0.0386
+  },
+  "PTFE_5mer": {
+   "role": "fit",
+   "atoms": 32,
+   "rms": 0.0234,
+   "max": 0.0412,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.0234
+  },
+  "PVC_5mer": {
+   "role": "fit",
+   "atoms": 32,
+   "rms": 0.0308,
+   "max": 0.0486,
+   "max_atom": "c3 8",
+   "rms_heavy": 0.0353
+  },
+  "PVC_6mer": {
+   "role": "fit",
+   "atoms": 38,
+   "rms": 0.0321,
+   "max": 0.0496,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.0363
+  },
+  "PVAc_5mer": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.0337,
+   "max": 0.0621,
+   "max_atom": "os 3",
+   "rms_heavy": 0.0372
+  },
+  "PS_5mer": {
+   "role": "fit",
+   "atoms": 82,
+   "rms": 0.0126,
+   "max": 0.0483,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0169
+  },
+  "PVDF_5mer": {
+   "role": "fit",
+   "atoms": 35,
+   "rms": 0.046,
+   "max": 0.0924,
+   "max_atom": "c3 9",
+   "rms_heavy": 0.049
+  },
+  "PVDF_6mer": {
+   "role": "fit",
+   "atoms": 41,
+   "rms": 0.0464,
+   "max": 0.0944,
+   "max_atom": "c3 13",
+   "rms_heavy": 0.0493
+  },
+  "POM_5mer": {
+   "role": "fit",
+   "atoms": 29,
+   "rms": 0.0181,
+   "max": 0.0401,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0236
+  },
+  "POM_6mer": {
+   "role": "fit",
+   "atoms": 33,
+   "rms": 0.0173,
+   "max": 0.0406,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0226
+  },
+  "PS_6mer": {
+   "role": "fit",
+   "atoms": 98,
+   "rms": 0.0121,
+   "max": 0.0483,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0159
+  },
+  "PVAc_6mer": {
+   "role": "fit",
+   "atoms": 74,
+   "rms": 0.0332,
+   "max": 0.0641,
+   "max_atom": "os 33",
+   "rms_heavy": 0.0361
+  },
+  "PLA_5mer": {
+   "role": "fit",
+   "atoms": 56,
+   "rms": 0.0383,
+   "max": 0.0677,
+   "max_atom": "h1 42",
+   "rms_heavy": 0.0431
+  },
+  "PLA_6mer": {
+   "role": "fit",
+   "atoms": 65,
+   "rms": 0.0387,
+   "max": 0.0723,
+   "max_atom": "c3 10",
+   "rms_heavy": 0.0426
+  },
+  "PET_3mer": {
+   "role": "fit",
+   "atoms": 75,
+   "rms": 0.0386,
+   "max": 0.0711,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0448
+  },
+  "PCL_5mer": {
+   "role": "fit",
+   "atoms": 101,
+   "rms": 0.0244,
+   "max": 0.0551,
+   "max_atom": "os 44",
+   "rms_heavy": 0.0303
+  },
+  "PET_4mer": {
+   "role": "fit",
+   "atoms": 97,
+   "rms": 0.0393,
+   "max": 0.0731,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0451
+  },
+  "PA6_5mer": {
+   "role": "fit",
+   "atoms": 107,
+   "rms": 0.0314,
+   "max": 0.1386,
+   "max_atom": "o 35",
+   "rms_heavy": 0.0455
+  },
+  "PCL_6mer": {
+   "role": "fit",
+   "atoms": 119,
+   "rms": 0.0241,
+   "max": 0.0531,
+   "max_atom": "os 28",
+   "rms_heavy": 0.0298
+  },
+  "PC_3mer": {
+   "role": "fit",
+   "atoms": 108,
+   "rms": 0.0264,
+   "max": 0.0663,
+   "max_atom": "ca 6",
+   "rms_heavy": 0.0334
+  },
+  "PA6_6mer": {
+   "role": "fit",
+   "atoms": 126,
+   "rms": 0.0323,
+   "max": 0.1376,
+   "max_atom": "o 43",
+   "rms_heavy": 0.0467
+  },
+  "PMMA_7mer": {
+   "role": "check",
+   "atoms": 107,
+   "rms": 0.0287,
+   "max": 0.0581,
+   "max_atom": "c3 2",
+   "rms_heavy": 0.0393
+  },
+  "PVA_7mer": {
+   "role": "check",
+   "atoms": 51,
+   "rms": 0.0208,
+   "max": 0.0624,
+   "max_atom": "c3 10",
+   "rms_heavy": 0.0268
+  },
+  "PMA_7mer": {
+   "role": "check",
+   "atoms": 86,
+   "rms": 0.0323,
+   "max": 0.0632,
+   "max_atom": "hc 58",
+   "rms_heavy": 0.0381
+  },
+  "PAN_7mer": {
+   "role": "check",
+   "atoms": 51,
+   "rms": 0.0315,
+   "max": 0.0549,
+   "max_atom": "n1 28",
+   "rms_heavy": 0.033
+  },
+  "PTFE_7mer": {
+   "role": "check",
+   "atoms": 44,
+   "rms": 0.0234,
+   "max": 0.0412,
+   "max_atom": "c3 5",
+   "rms_heavy": 0.0234
+  },
+  "PVC_7mer": {
+   "role": "check",
+   "atoms": 44,
+   "rms": 0.0318,
+   "max": 0.0516,
+   "max_atom": "c3 8",
+   "rms_heavy": 0.0355
+  },
+  "PVAc_7mer": {
+   "role": "check",
+   "atoms": 86,
+   "rms": 0.0351,
+   "max": 0.0631,
+   "max_atom": "os 21",
+   "rms_heavy": 0.0382
+  },
+  "PVDF_7mer": {
+   "role": "check",
+   "atoms": 47,
+   "rms": 0.0479,
+   "max": 0.0944,
+   "max_atom": "c3 9",
+   "rms_heavy": 0.0509
+  },
+  "POM_7mer": {
+   "role": "check",
+   "atoms": 37,
+   "rms": 0.0167,
+   "max": 0.0406,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0216
+  },
+  "PS_7mer": {
+   "role": "check",
+   "atoms": 114,
+   "rms": 0.0124,
+   "max": 0.0463,
+   "max_atom": "c3 1",
+   "rms_heavy": 0.0163
+  },
+  "PLA_7mer": {
+   "role": "check",
+   "atoms": 74,
+   "rms": 0.0387,
+   "max": 0.0887,
+   "max_atom": "h1 44",
+   "rms_heavy": 0.0422
+  },
+  "PC_4mer": {
+   "role": "fit",
+   "atoms": 141,
+   "rms": 0.0271,
+   "max": 0.0844,
+   "max_atom": "os 37",
+   "rms_heavy": 0.034
+  },
+  "PET_5mer": {
+   "role": "check",
+   "atoms": 119,
+   "rms": 0.0386,
+   "max": 0.0731,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0442
+  },
+  "PCL_7mer": {
+   "role": "check",
+   "atoms": 137,
+   "rms": 0.024,
+   "max": 0.0541,
+   "max_atom": "os 60",
+   "rms_heavy": 0.0298
+  },
+  "copoly_EP_6": {
+   "role": "check",
+   "atoms": 47,
+   "rms": 0.0184,
+   "max": 0.0473,
+   "max_atom": "c3 13",
+   "rms_heavy": 0.0294
+  },
+  "copoly_MMA_MA_5": {
+   "role": "check",
+   "atoms": 68,
+   "rms": 0.0324,
+   "max": 0.0692,
+   "max_atom": "hc 44",
+   "rms_heavy": 0.0397
+  }
+ },
+ "fit": {
+  "atoms": 2721,
+  "rms": 0.0278,
+  "max": 0.1386
+ },
+ "check": {
+  "atoms": 1530,
+  "rms": 0.0275,
+  "max": 0.0944
+ },
+ "other_labels": {
+  "depth 1": {
+   "fit": {
+    "rms": 0.0139,
+    "max": 0.0621
+   },
+   "check": {
+    "rms": 0.0143,
+    "max": 0.0465
+   },
+   "increments": 107
+  },
+  "depth 2": {
+   "fit": {
+    "rms": 0.0042,
+    "max": 0.0404
+   },
+   "check": {
+    "rms": 0.0057,
+    "max": 0.0476
+   },
+   "increments": 246
+  }
+ }
+}

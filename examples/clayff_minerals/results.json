@@ -1,0 +1,435 @@
+{
+ "crystals": {
+  "gibbsite": {
+   "source": "Materials Project mp-27540",
+   "atoms": 672,
+   "types": {
+    "ao": 96,
+    "ho": 288,
+    "oh": 288
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9314,
+   "charge_sum": 0.0
+  },
+  "AlOH3_mp-626470": {
+   "source": "Materials Project mp-626470",
+   "atoms": 672,
+   "types": {
+    "ao": 96,
+    "ho": 288,
+    "oh": 288
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9058,
+   "charge_sum": 0.0
+  },
+  "AlOH3_mp-37836": {
+   "source": "Materials Project mp-37836",
+   "atoms": 378,
+   "types": {
+    "ao": 54,
+    "ho": 162,
+    "oh": 162
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9474,
+   "charge_sum": 0.0
+  },
+  "quartz": {
+   "source": "Materials Project mp-7000",
+   "atoms": 162,
+   "types": {
+    "ob": 108,
+    "st": 54
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9786,
+   "charge_sum": 0.0
+  },
+  "cristobalite": {
+   "source": "Materials Project mp-7029",
+   "atoms": 216,
+   "types": {
+    "ob": 144,
+    "st": 72
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9795,
+   "charge_sum": 0.0
+  },
+  "dickite": {
+   "source": "Materials Project mp-721216",
+   "atoms": 306,
+   "types": {
+    "ao": 36,
+    "ho": 72,
+    "ob": 90,
+    "oh": 72,
+    "st": 36
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.999,
+   "charge_sum": 0.0
+  },
+  "Al2Si2O5OH4_mp-698132": {
+   "source": "Materials Project mp-698132",
+   "atoms": 306,
+   "types": {
+    "ao": 36,
+    "ho": 72,
+    "ob": 90,
+    "oh": 72,
+    "st": 36
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.999,
+   "charge_sum": 0.0
+  },
+  "paragonite_mp-1220920": {
+   "source": "Materials Project mp-1220920",
+   "atoms": 378,
+   "types": {
+    "Na": 18,
+    "ao": 36,
+    "at": 18,
+    "ho": 36,
+    "ob": 108,
+    "obts": 72,
+    "oh": 36,
+    "st": 54
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9683,
+   "charge_sum": -0.0036
+  },
+  "paragonite_mp-1198448": {
+   "source": "Materials Project mp-1198448",
+   "atoms": 504,
+   "types": {
+    "Na": 24,
+    "ao": 48,
+    "at": 24,
+    "ho": 48,
+    "ob": 144,
+    "obts": 96,
+    "oh": 48,
+    "st": 72
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9923,
+   "charge_sum": -0.0048
+  },
+  "muscovite_mp-1223717": {
+   "source": "Materials Project mp-1223717",
+   "atoms": 378,
+   "types": {
+    "K": 18,
+    "ao": 36,
+    "at": 18,
+    "ho": 36,
+    "ob": 108,
+    "obts": 72,
+    "oh": 36,
+    "st": 54
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9685,
+   "charge_sum": -0.0036
+  },
+  "muscovite_mp-1200795": {
+   "source": "Materials Project mp-1200795",
+   "atoms": 504,
+   "types": {
+    "K": 24,
+    "ao": 48,
+    "at": 24,
+    "ho": 48,
+    "ob": 144,
+    "obts": 96,
+    "oh": 48,
+    "st": 72
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9928,
+   "charge_sum": -0.0048
+  },
+  "margarite": {
+   "source": "Materials Project mp-24469",
+   "atoms": 378,
+   "types": {
+    "Ca": 18,
+    "ao": 36,
+    "at": 36,
+    "ho": 36,
+    "ob": 36,
+    "obts": 144,
+    "oh": 36,
+    "st": 36
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9693,
+   "charge_sum": -0.0072
+  },
+  "phlogopite_mp-1223564": {
+   "source": "Materials Project mp-1223564",
+   "atoms": 396,
+   "types": {
+    "K": 18,
+    "at": 18,
+    "ho": 36,
+    "mgh": 54,
+    "ob": 108,
+    "obts": 72,
+    "oh": 36,
+    "st": 54
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9694,
+   "charge_sum": -0.0036
+  },
+  "talc_mp-696497": {
+   "source": "Materials Project mp-696497",
+   "atoms": 378,
+   "types": {
+    "ho": 36,
+    "mgh": 54,
+    "ob": 180,
+    "oh": 36,
+    "st": 72
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9968,
+   "charge_sum": 0.0
+  },
+  "brucite_mp-30247": {
+   "source": "Materials Project mp-30247",
+   "atoms": 240,
+   "types": {
+    "ho": 96,
+    "mgh": 48,
+    "oh": 96
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9992,
+   "charge_sum": 0.0
+  },
+  "lizardite_1T": {
+   "source": "Materials Project mp-23764",
+   "atoms": 324,
+   "types": {
+    "ho": 72,
+    "mgh": 54,
+    "ob": 90,
+    "oh": 72,
+    "st": 36
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9973,
+   "charge_sum": 0.0
+  },
+  "lizardite_2H": {
+   "source": "Materials Project mp-24097",
+   "atoms": 324,
+   "types": {
+    "ho": 72,
+    "mgh": 54,
+    "ob": 90,
+    "oh": 72,
+    "st": 36
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9974,
+   "charge_sum": 0.0
+  },
+  "smectite_Fe1": {
+   "source": "ClayCode D21/D228.gro (1860d19)",
+   "atoms": 480,
+   "types": {
+    "ao": 36,
+    "feo": 12,
+    "ho": 48,
+    "ob": 240,
+    "oh": 48,
+    "st": 96
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9942,
+   "charge_sum": 0.0
+  }
+ },
+ "stops": {
+  "nontronite_Mg": {
+   "source": "ClayCode D21/D209.gro (1860d19)",
+   "stopped": true,
+   "message": "84 atoms are not in the library clayff: O6: bonded to Fe1 H1 Mg1, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 (similarity 0.985); O8: bonded to Fe1 H1 Mg1, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 (similarity 0.985); O9: bonded to Fe1 Mg1 Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or F"
+  }
+ },
+ "interface": {
+  "gibbsite_water": {
+   "face": "(0, 0, 1)",
+   "slab_atoms": 672,
+   "water": 355,
+   "packmol_converged": true,
+   "atoms": 1737,
+   "types": {
+    "ao": 96,
+    "ho": 288,
+    "hw": 710,
+    "oh": 288,
+    "ow": 355
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9314,
+   "charge_sum": 0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  }
+ },
+ "md": {
+  "goethite": {
+   "source": "Materials Project mp-605437",
+   "atoms": 384,
+   "frames": 5,
+   "atoms_typed": 1920,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9554,
+   "frames_stopped": [],
+   "mean_temperature_npt": 300.3,
+   "density_dft": 4.244,
+   "density_npt": 3.301
+  },
+  "hematite": {
+   "source": "Materials Project mp-19770",
+   "atoms": 270,
+   "frames": 5,
+   "atoms_typed": 1350,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9635,
+   "frames_stopped": [],
+   "mean_temperature_npt": 302.6,
+   "density_dft": 5.143,
+   "density_npt": 3.961
+  },
+  "nontronite": {
+   "source": "ClayCode D21/D201.gro (1860d19)",
+   "atoms": 480,
+   "frames": 5,
+   "atoms_typed": 1440,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9007,
+   "frames_stopped": [
+    "frame 3: 1 atoms are not in the library clayff: H3: SOAP similarity 0.890 < 0.9 (nearest goethite_bulk.data:5).  Add a reference structure with these environments to the library (envff.add_reference), or check the structure (missing hydrogens, overlapping molecules, close contacts)",
+    "frame 4: 2 atoms are not in the library clayff: H243: SOAP similarity 0.896 < 0.9 (nearest goethite_bulk.data:5); H363: SOAP similarity 0.899 < 0.9 (nearest goethite_bulk.data:5).  Add a reference structure with these environments to the library (envff.add_reference), or check the structure (missing hydrogen"
+   ],
+   "mean_temperature_npt": 300.6,
+   "density_dft": 2.998,
+   "density_npt": 2.945
+  },
+  "boehmite": {
+   "source": "Materials Project mp-625054",
+   "atoms": 384,
+   "frames": 5,
+   "atoms_typed": 1920,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9802,
+   "frames_stopped": [],
+   "mean_temperature_npt": 297.5,
+   "density_dft": 3.146,
+   "density_npt": 2.908
+  },
+  "diaspore": {
+   "source": "Materials Project mp-625152",
+   "atoms": 384,
+   "frames": 5,
+   "atoms_typed": 1920,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9848,
+   "frames_stopped": [],
+   "mean_temperature_npt": 305.6,
+   "density_dft": 3.41,
+   "density_npt": 3.071
+  },
+  "corundum": {
+   "source": "Materials Project mp-1143",
+   "atoms": 270,
+   "frames": 5,
+   "atoms_typed": 1350,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9967,
+   "frames_stopped": [],
+   "mean_temperature_npt": 298.8,
+   "density_dft": 3.873,
+   "density_npt": 3.673
+  },
+  "smectite_Fe2": {
+   "source": "ClayCode D21/D221.gro (1860d19)",
+   "atoms": 480,
+   "frames": 5,
+   "atoms_typed": 2400,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9324,
+   "frames_stopped": [],
+   "mean_temperature_npt": 299.3,
+   "density_dft": 2.989,
+   "density_npt": 2.858
+  },
+  "gibbsite": {
+   "source": "Materials Project mp-27540",
+   "atoms": 672,
+   "frames": 5,
+   "atoms_typed": 2016,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9252,
+   "frames_stopped": [
+    "frame 3: 2 atoms are not in the library clayff: O37: bonded to Al1 H1, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 (similarity 0.959); Al506: bonded to O5, but its type ao has O6 (similarity 0.942).  Add a reference structure with these environments to the library (envff.",
+    "frame 4: 2 atoms are not in the library clayff: Al227: bonded to O5, but its type ao has O6 (similarity 0.941); O264: bonded to Al1 H1, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 (similarity 0.962).  Add a reference structure with these environments to the library (envff"
+   ],
+   "mean_temperature_npt": 302.8,
+   "density_dft": 2.391,
+   "density_npt": 2.335
+  },
+  "quartz": {
+   "source": "Materials Project mp-7000",
+   "atoms": 162,
+   "frames": 5,
+   "atoms_typed": 810,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9715,
+   "frames_stopped": [],
+   "mean_temperature_npt": 301.3,
+   "density_dft": 2.634,
+   "density_npt": 2.533
+  }
+ }
+}

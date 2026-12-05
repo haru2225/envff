@@ -1,0 +1,385 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,10 11 13 15 59 63
+2,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,12 60 78 265 272 320
+3,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,9 12 13 15 25 29
+4,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,10 26 80 139 142 158
+5,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,13
+6,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,14
+7,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,15
+8,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,16
+9,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,3 51 130
+10,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,1 4 52
+11,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,1 17 260
+12,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,2 3 18
+13,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,1 3 5 51
+14,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,6 66 260 308
+15,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,1 3 7 17
+16,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,8 68 130 146
+17,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,11 15 26 27 29 31
+18,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,12 28 94 272 281 288
+19,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,25 28 29 31 41 45
+20,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,26 42 96 155 158 174
+21,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,29
+22,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,30
+23,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,31
+24,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,32
+25,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,3 19 146
+26,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,4 17 20
+27,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,17 33 276
+28,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,18 19 34
+29,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,3 17 19 21
+30,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,22 82 260 276
+31,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,17 19 23 33
+32,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,24 84 146 162
+33,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,27 31 42 43 45 47
+34,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,28 44 110 288 297 304
+35,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,41 44 45 47 57 61
+36,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,42 58 112 171 174 190
+37,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,45
+38,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,46
+39,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,47
+40,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,48
+41,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,19 35 162
+42,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,20 33 36
+43,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,33 49 292
+44,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,34 35 50
+45,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,19 33 35 37
+46,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,38 98 276 292
+47,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,33 35 39 49
+48,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,40 100 162 178
+49,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,43 47 58 59 61 63
+50,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,44 60 126 304 313 320
+51,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,9 13 57 60 61 63
+52,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,10 58 128 142 187 190
+53,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,61
+54,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,62
+55,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,63
+56,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,64
+57,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,35 51 178
+58,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,36 49 52
+59,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,1 49 308
+60,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,2 50 51
+61,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,35 49 51 53
+62,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,54 114 292 308
+63,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,1 49 51 55
+64,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,56 116 130 178
+65,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,74 75 77 79 123 127
+66,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,14 76 124 329 336 384
+67,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,73 76 77 79 89 93
+68,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,16 74 90 203 206 222
+69,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,77
+70,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,78
+71,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,79
+72,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,80
+73,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,67 115 194
+74,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,65 68 116
+75,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,65 81 324
+76,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,66 67 82
+77,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,65 67 69 115
+78,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,2 70 324 372
+79,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,65 67 71 81
+80,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,4 72 194 210
+81,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,75 79 90 91 93 95
+82,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,30 76 92 336 345 352
+83,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,89 92 93 95 105 109
+84,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,32 90 106 219 222 238
+85,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,93
+86,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,94
+87,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,95
+88,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,96
+89,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,67 83 210
+90,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,68 81 84
+91,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,81 97 340
+92,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,82 83 98
+93,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,67 81 83 85
+94,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,18 86 324 340
+95,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,81 83 87 97
+96,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,20 88 210 226
+97,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,91 95 106 107 109 111
+98,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,46 92 108 352 361 368
+99,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,105 108 109 111 121 125
+100,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,48 106 122 235 238 254
+101,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,109
+102,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,110
+103,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,111
+104,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,112
+105,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,83 99 226
+106,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,84 97 100
+107,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,97 113 356
+108,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,98 99 114
+109,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,83 97 99 101
+110,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,34 102 340 356
+111,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,97 99 103 113
+112,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,36 104 226 242
+113,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,107 111 122 123 125 127
+114,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,62 108 124 368 377 384
+115,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,73 77 121 124 125 127
+116,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,64 74 122 206 251 254
+117,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,125
+118,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,126
+119,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,127
+120,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,128
+121,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,99 115 242
+122,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,100 113 116
+123,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,65 113 372
+124,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,66 114 115
+125,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,99 113 115 117
+126,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,50 118 356 372
+127,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,65 113 115 119
+128,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,52 120 194 242
+129,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,138 139 141 143 187 191
+130,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,9 16 64 140 188 206
+131,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,137 140 141 143 153 157
+132,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,138 154 208 267 270 286
+133,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,141
+134,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,142
+135,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,143
+136,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,144
+137,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,131 179 258
+138,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,129 132 180
+139,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,4 129 145
+140,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,130 131 146
+141,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,129 131 133 179
+142,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,4 52 134 194
+143,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,129 131 135 145
+144,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,136 196 258 274
+145,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,139 143 154 155 157 159
+146,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,16 25 32 140 156 222
+147,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,153 156 157 159 169 173
+148,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,154 170 224 283 286 302
+149,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,157
+150,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,158
+151,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,159
+152,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,160
+153,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,131 147 274
+154,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,132 145 148
+155,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,20 145 161
+156,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,146 147 162
+157,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,131 145 147 149
+158,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,4 20 150 210
+159,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,145 147 151 161
+160,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,152 212 274 290
+161,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,155 159 170 171 173 175
+162,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,32 41 48 156 172 238
+163,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,169 172 173 175 185 189
+164,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,170 186 240 299 302 318
+165,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,173
+166,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,174
+167,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,175
+168,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,176
+169,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,147 163 290
+170,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,148 161 164
+171,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,36 161 177
+172,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,162 163 178
+173,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,147 161 163 165
+174,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,20 36 166 226
+175,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,161 163 167 177
+176,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,168 228 290 306
+177,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,171 175 186 187 189 191
+178,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,48 57 64 172 188 254
+179,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,137 141 185 188 189 191
+180,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,138 186 256 270 315 318
+181,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,189
+182,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,190
+183,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,191
+184,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,192
+185,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,163 179 306
+186,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,164 177 180
+187,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,52 129 177
+188,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,130 178 179
+189,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,163 177 179 181
+190,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,36 52 182 242
+191,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,129 177 179 183
+192,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,184 244 258 306
+193,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,202 203 205 207 251 255
+194,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,73 80 128 142 204 252
+195,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,201 204 205 207 217 221
+196,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,144 202 218 331 334 350
+197,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,205
+198,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,206
+199,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,207
+200,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,208
+201,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,195 243 322
+202,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,193 196 244
+203,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,68 193 209
+204,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,194 195 210
+205,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,193 195 197 243
+206,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,68 116 130 198
+207,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,193 195 199 209
+208,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,132 200 322 338
+209,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,203 207 218 219 221 223
+210,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,80 89 96 158 204 220
+211,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,217 220 221 223 233 237
+212,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,160 218 234 347 350 366
+213,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,221
+214,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,222
+215,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,223
+216,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,224
+217,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,195 211 338
+218,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,196 209 212
+219,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,84 209 225
+220,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,210 211 226
+221,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,195 209 211 213
+222,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,68 84 146 214
+223,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,209 211 215 225
+224,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,148 216 338 354
+225,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,219 223 234 235 237 239
+226,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,96 105 112 174 220 236
+227,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,233 236 237 239 249 253
+228,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,176 234 250 363 366 382
+229,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,237
+230,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,238
+231,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,239
+232,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,240
+233,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,211 227 354
+234,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,212 225 228
+235,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,100 225 241
+236,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,226 227 242
+237,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,211 225 227 229
+238,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,84 100 162 230
+239,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,225 227 231 241
+240,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,164 232 354 370
+241,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,235 239 250 251 253 255
+242,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,112 121 128 190 236 252
+243,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,201 205 249 252 253 255
+244,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,192 202 250 334 379 382
+245,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,253
+246,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,254
+247,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,255
+248,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,256
+249,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,227 243 370
+250,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,228 241 244
+251,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,116 193 241
+252,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,194 242 243
+253,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,227 241 243 245
+254,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,100 116 178 246
+255,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,193 241 243 247
+256,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,180 248 322 370
+257,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,266 267 269 271 315 319
+258,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,137 144 192 268 316 334
+259,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,265 268 269 271 281 285
+260,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,11 14 30 266 282 336
+261,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,269
+262,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,270
+263,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,271
+264,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,272
+265,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,2 259 307
+266,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,257 260 308
+267,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,132 257 273
+268,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,258 259 274
+269,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,257 259 261 307
+270,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,132 180 262 322
+271,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,257 259 263 273
+272,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,2 18 264 324
+273,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,267 271 282 283 285 287
+274,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,144 153 160 268 284 350
+275,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,281 284 285 287 297 301
+276,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,27 30 46 282 298 352
+277,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,285
+278,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,286
+279,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,287
+280,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,288
+281,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,18 259 275
+282,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,260 273 276
+283,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,148 273 289
+284,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,274 275 290
+285,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,259 273 275 277
+286,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,132 148 278 338
+287,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,273 275 279 289
+288,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,18 34 280 340
+289,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,283 287 298 299 301 303
+290,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,160 169 176 284 300 366
+291,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,297 300 301 303 313 317
+292,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,43 46 62 298 314 368
+293,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,301
+294,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,302
+295,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,303
+296,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,304
+297,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,34 275 291
+298,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,276 289 292
+299,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,164 289 305
+300,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,290 291 306
+301,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,275 289 291 293
+302,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,148 164 294 354
+303,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,289 291 295 305
+304,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,34 50 296 356
+305,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,299 303 314 315 317 319
+306,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,176 185 192 300 316 382
+307,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,265 269 313 316 317 319
+308,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,14 59 62 266 314 384
+309,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,317
+310,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,318
+311,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,319
+312,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,320
+313,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,50 291 307
+314,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,292 305 308
+315,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,180 257 305
+316,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,258 306 307
+317,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,291 305 307 309
+318,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,164 180 310 370
+319,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,257 305 307 311
+320,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,2 50 312 372
+321,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,330 331 333 335 379 383
+322,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,201 208 256 270 332 380
+323,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,329 332 333 335 345 349
+324,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,75 78 94 272 330 346
+325,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,333
+326,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,334
+327,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,335
+328,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,336
+329,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,66 323 371
+330,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,321 324 372
+331,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,196 321 337
+332,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,322 323 338
+333,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,321 323 325 371
+334,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,196 244 258 326
+335,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,321 323 327 337
+336,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,66 82 260 328
+337,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,331 335 346 347 349 351
+338,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,208 217 224 286 332 348
+339,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,345 348 349 351 361 365
+340,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,91 94 110 288 346 362
+341,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,349
+342,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,350
+343,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,351
+344,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,352
+345,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,82 323 339
+346,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,324 337 340
+347,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,212 337 353
+348,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,338 339 354
+349,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,323 337 339 341
+350,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,196 212 274 342
+351,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,337 339 343 353
+352,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,82 98 276 344
+353,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,347 351 362 363 365 367
+354,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,224 233 240 302 348 364
+355,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,361 364 365 367 377 381
+356,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,107 110 126 304 362 378
+357,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,365
+358,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,366
+359,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,367
+360,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,368
+361,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,98 339 355
+362,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,340 353 356
+363,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,228 353 369
+364,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,354 355 370
+365,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,339 353 355 357
+366,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,212 228 290 358
+367,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,353 355 359 369
+368,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,98 114 292 360
+369,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,363 367 378 379 381 383
+370,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,240 249 256 318 364 380
+371,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,329 333 377 380 381 383
+372,Al,ao,+1.575000,1,soap,1.00000,diaspore_bulk.data:1,0.19256,78 123 126 320 330 378
+373,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,381
+374,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,382
+375,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,383
+376,H,ho,+0.425000,1,soap,1.00000,diaspore_bulk.data:5,0.56770,384
+377,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,114 355 371
+378,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,356 369 372
+379,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,244 321 369
+380,O,ob,-1.050000,1,soap,1.00000,diaspore_bulk.data:9,0.03881,322 370 371
+381,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,355 369 371 373
+382,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,228 244 306 374
+383,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,321 369 371 375
+384,O,oh,-0.950000,1,soap,1.00000,diaspore_bulk.data:13,0.03764,66 114 308 376

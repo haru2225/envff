@@ -1,0 +1,5 @@
+# IFF files and everything made from them: IFF carries no license, so none of it goes into git
+download/
+library/
+out/
+__pycache__/

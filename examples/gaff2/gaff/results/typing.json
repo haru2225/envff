@@ -1,0 +1,1116 @@
+{
+ "library": "gaff (192 references)",
+ "table_seconds": 27.0,
+ "structures": {
+  "cell_PA6": {
+   "atoms": 1212,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9803,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 1206,
+    "angles": 2268,
+    "dihedrals": 2682,
+    "impropers": 132
+   },
+   "seconds": 0.42
+  },
+  "cell_PE": {
+   "atoms": 1812,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9867,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 1806,
+    "angles": 3600,
+    "dihedrals": 5346,
+    "impropers": 0
+   },
+   "seconds": 0.48
+  },
+  "cell_PET": {
+   "atoms": 846,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9483,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 876,
+    "angles": 1446,
+    "dihedrals": 1872,
+    "impropers": 216
+   },
+   "seconds": 0.31
+  },
+  "cell_PMMA": {
+   "atoms": 1362,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.982,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 1356,
+    "angles": 2520,
+    "dihedrals": 2832,
+    "impropers": 90
+   },
+   "seconds": 0.37
+  },
+  "cell_PP": {
+   "atoms": 2172,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9748,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 2166,
+    "angles": 4320,
+    "dihedrals": 6426,
+    "impropers": 0
+   },
+   "seconds": 0.55
+  },
+  "cell_PS": {
+   "atoms": 1932,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9777,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 2046,
+    "angles": 3600,
+    "dihedrals": 4986,
+    "impropers": 720
+   },
+   "seconds": 0.47
+  },
+  "cell_PVA": {
+   "atoms": 1272,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 5,
+   "min_similarity_soap": 0.9568,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 1266,
+    "angles": 2340,
+    "dihedrals": 3726,
+    "impropers": 0
+   },
+   "seconds": 0.37
+  },
+  "chain_PA6": {
+   "atoms": 240,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9781,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 239,
+    "angles": 450,
+    "dihedrals": 535,
+    "impropers": 26
+   },
+   "seconds": 0.21
+  },
+  "chain_PAN": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9875,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "chain_PB": {
+   "atoms": 202,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9956,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 201,
+    "angles": 360,
+    "dihedrals": 333,
+    "impropers": 0
+   },
+   "seconds": 0.2
+  },
+  "chain_PC": {
+   "atoms": 273,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 8,
+   "min_similarity_soap": 0.9982,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 288,
+    "angles": 485,
+    "dihedrals": 598,
+    "impropers": 88
+   },
+   "seconds": 0.22
+  },
+  "chain_PCL": {
+   "atoms": 227,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9925,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 226,
+    "angles": 424,
+    "dihedrals": 524,
+    "impropers": 13
+   },
+   "seconds": 0.23
+  },
+  "chain_PE": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9999,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 600,
+    "dihedrals": 891,
+    "impropers": 0
+   },
+   "seconds": 0.28
+  },
+  "chain_PEO": {
+   "atoms": 149,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9992,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 148,
+    "angles": 273,
+    "dihedrals": 306,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "chain_PET": {
+   "atoms": 185,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9819,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 192,
+    "angles": 317,
+    "dihedrals": 414,
+    "impropers": 48
+   },
+   "seconds": 0.19
+  },
+  "chain_PI": {
+   "atoms": 262,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.98,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 261,
+    "angles": 480,
+    "dihedrals": 393,
+    "impropers": 0
+   },
+   "seconds": 0.21
+  },
+  "chain_PIB": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9922,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 480,
+    "dihedrals": 711,
+    "impropers": 0
+   },
+   "seconds": 0.19
+  },
+  "chain_PLA": {
+   "atoms": 191,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9404,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 190,
+    "angles": 336,
+    "dihedrals": 308,
+    "impropers": 21
+   },
+   "seconds": 0.18
+  },
+  "chain_PMA": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9775,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 472,
+    "impropers": 20
+   },
+   "seconds": 0.21
+  },
+  "chain_PMMA": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9841,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 560,
+    "dihedrals": 632,
+    "impropers": 20
+   },
+   "seconds": 0.2
+  },
+  "chain_POM": {
+   "atoms": 89,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9683,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 88,
+    "angles": 153,
+    "dihedrals": 126,
+    "impropers": 0
+   },
+   "seconds": 0.16
+  },
+  "chain_PP": {
+   "atoms": 182,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9871,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 181,
+    "angles": 360,
+    "dihedrals": 531,
+    "impropers": 0
+   },
+   "seconds": 0.19
+  },
+  "chain_PS": {
+   "atoms": 322,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9843,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 341,
+    "angles": 600,
+    "dihedrals": 831,
+    "impropers": 120
+   },
+   "seconds": 0.21
+  },
+  "chain_PTFE": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9995,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.16
+  },
+  "chain_PVA": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 5,
+   "min_similarity_soap": 0.9648,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 411,
+    "impropers": 0
+   },
+   "seconds": 0.19
+  },
+  "chain_PVAc": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.982,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 511,
+    "impropers": 20
+   },
+   "seconds": 0.19
+  },
+  "chain_PVC": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9804,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.16
+  },
+  "chain_PVDF": {
+   "atoms": 125,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9763,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 124,
+    "angles": 246,
+    "dihedrals": 360,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "copoly_EP": {
+   "atoms": 218,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.99,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 217,
+    "angles": 432,
+    "dihedrals": 639,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "copoly_MMA_MA": {
+   "atoms": 272,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9846,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 271,
+    "angles": 500,
+    "dihedrals": 552,
+    "impropers": 20
+   },
+   "seconds": 0.2
+  },
+  "copoly_S_MMA": {
+   "atoms": 248,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 8,
+   "min_similarity_soap": 0.9839,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 253,
+    "angles": 460,
+    "dihedrals": 564,
+    "impropers": 46
+   },
+   "seconds": 0.22
+  },
+  "copoly_VC_VAc": {
+   "atoms": 170,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9779,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 169,
+    "angles": 320,
+    "dihedrals": 415,
+    "impropers": 8
+   },
+   "seconds": 0.18
+  },
+  "md413K_PA6": {
+   "atoms": 240,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9855,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 239,
+    "angles": 450,
+    "dihedrals": 535,
+    "impropers": 26
+   },
+   "seconds": 0.21
+  },
+  "md413K_PAN": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9754,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md413K_PB": {
+   "atoms": 202,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9864,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 201,
+    "angles": 360,
+    "dihedrals": 333,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md413K_PC": {
+   "atoms": 273,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 8,
+   "min_similarity_soap": 0.9566,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 288,
+    "angles": 485,
+    "dihedrals": 598,
+    "impropers": 88
+   },
+   "seconds": 0.22
+  },
+  "md413K_PCL": {
+   "atoms": 227,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9872,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 226,
+    "angles": 424,
+    "dihedrals": 524,
+    "impropers": 13
+   },
+   "seconds": 0.22
+  },
+  "md413K_PE": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9861,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 600,
+    "dihedrals": 891,
+    "impropers": 0
+   },
+   "seconds": 0.26
+  },
+  "md413K_PEO": {
+   "atoms": 149,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9797,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 148,
+    "angles": 273,
+    "dihedrals": 306,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md413K_PET": {
+   "atoms": 185,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9794,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 192,
+    "angles": 317,
+    "dihedrals": 414,
+    "impropers": 48
+   },
+   "seconds": 0.21
+  },
+  "md413K_PI": {
+   "atoms": 262,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9703,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 261,
+    "angles": 480,
+    "dihedrals": 393,
+    "impropers": 0
+   },
+   "seconds": 0.19
+  },
+  "md413K_PIB": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.989,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 480,
+    "dihedrals": 711,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md413K_PLA": {
+   "atoms": 191,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9703,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 190,
+    "angles": 336,
+    "dihedrals": 308,
+    "impropers": 21
+   },
+   "seconds": 0.19
+  },
+  "md413K_PMA": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9781,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 472,
+    "impropers": 20
+   },
+   "seconds": 0.18
+  },
+  "md413K_PMMA": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9794,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 560,
+    "dihedrals": 632,
+    "impropers": 20
+   },
+   "seconds": 0.2
+  },
+  "md413K_POM": {
+   "atoms": 89,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9798,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 88,
+    "angles": 153,
+    "dihedrals": 126,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md413K_PP": {
+   "atoms": 182,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9799,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 181,
+    "angles": 360,
+    "dihedrals": 531,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md413K_PS": {
+   "atoms": 322,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9608,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 341,
+    "angles": 600,
+    "dihedrals": 831,
+    "impropers": 120
+   },
+   "seconds": 0.21
+  },
+  "md413K_PTFE": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9919,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md413K_PVA": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 5,
+   "min_similarity_soap": 0.9658,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 411,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md413K_PVAc": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9705,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 511,
+    "impropers": 20
+   },
+   "seconds": 0.19
+  },
+  "md413K_PVC": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9737,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md413K_PVDF": {
+   "atoms": 125,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9727,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 124,
+    "angles": 246,
+    "dihedrals": 360,
+    "impropers": 0
+   },
+   "seconds": 0.16
+  },
+  "md600K_PA6": {
+   "atoms": 240,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9826,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 239,
+    "angles": 450,
+    "dihedrals": 535,
+    "impropers": 26
+   },
+   "seconds": 0.21
+  },
+  "md600K_PAN": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9795,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md600K_PB": {
+   "atoms": 202,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9854,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 201,
+    "angles": 360,
+    "dihedrals": 333,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md600K_PC": {
+   "atoms": 273,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 8,
+   "min_similarity_soap": 0.9464,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 288,
+    "angles": 485,
+    "dihedrals": 598,
+    "impropers": 88
+   },
+   "seconds": 0.22
+  },
+  "md600K_PCL": {
+   "atoms": 227,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9745,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 226,
+    "angles": 424,
+    "dihedrals": 524,
+    "impropers": 13
+   },
+   "seconds": 0.23
+  },
+  "md600K_PE": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9796,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 600,
+    "dihedrals": 891,
+    "impropers": 0
+   },
+   "seconds": 0.24
+  },
+  "md600K_PEO": {
+   "atoms": 149,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9713,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 148,
+    "angles": 273,
+    "dihedrals": 306,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md600K_PET": {
+   "atoms": 185,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 7,
+   "min_similarity_soap": 0.9841,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 192,
+    "angles": 317,
+    "dihedrals": 414,
+    "impropers": 48
+   },
+   "seconds": 0.21
+  },
+  "md600K_PI": {
+   "atoms": 262,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.977,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 261,
+    "angles": 480,
+    "dihedrals": 393,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md600K_PIB": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9872,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 480,
+    "dihedrals": 711,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md600K_PLA": {
+   "atoms": 191,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9686,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 190,
+    "angles": 336,
+    "dihedrals": 308,
+    "impropers": 21
+   },
+   "seconds": 0.19
+  },
+  "md600K_PMA": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9769,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 472,
+    "impropers": 20
+   },
+   "seconds": 0.19
+  },
+  "md600K_PMMA": {
+   "atoms": 302,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.9767,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 301,
+    "angles": 560,
+    "dihedrals": 632,
+    "impropers": 20
+   },
+   "seconds": 0.21
+  },
+  "md600K_POM": {
+   "atoms": 89,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.973,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 88,
+    "angles": 153,
+    "dihedrals": 126,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md600K_PP": {
+   "atoms": 182,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9811,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 181,
+    "angles": 360,
+    "dihedrals": 531,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md600K_PS": {
+   "atoms": 322,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9832,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 341,
+    "angles": 600,
+    "dihedrals": 831,
+    "impropers": 120
+   },
+   "seconds": 0.2
+  },
+  "md600K_PTFE": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9911,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md600K_PVA": {
+   "atoms": 142,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 5,
+   "min_similarity_soap": 0.951,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 141,
+    "angles": 260,
+    "dihedrals": 411,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  },
+  "md600K_PVAc": {
+   "atoms": 242,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 6,
+   "min_similarity_soap": 0.972,
+   "net_charge": -0.0,
+   "terms": {
+    "bonds": 241,
+    "angles": 440,
+    "dihedrals": 511,
+    "impropers": 20
+   },
+   "seconds": 0.19
+  },
+  "md600K_PVC": {
+   "atoms": 122,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9643,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 121,
+    "angles": 240,
+    "dihedrals": 351,
+    "impropers": 0
+   },
+   "seconds": 0.18
+  },
+  "md600K_PVDF": {
+   "atoms": 125,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9645,
+   "net_charge": 0.0,
+   "terms": {
+    "bonds": 124,
+    "angles": 246,
+    "dihedrals": 360,
+    "impropers": 0
+   },
+   "seconds": 0.17
+  }
+ }
+}

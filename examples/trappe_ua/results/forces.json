@@ -1,0 +1,182 @@
+{
+ "cell_P1B": {
+  "atoms": 1600,
+  "rms_force": 4.309879850509292,
+  "rms_diff": 5.98249118651124e-06,
+  "max_diff": 1.670773559725447e-05,
+  "max_diff_atom": 170,
+  "max_diff_type": "CH_sp3",
+  "correlation": 0.9999999999990474,
+  "dihedrals_without_parameters": {}
+ },
+ "cell_PE": {
+  "atoms": 1600,
+  "rms_force": 2.2031882135798515,
+  "rms_diff": 8.802917773613497e-06,
+  "max_diff": 1.7440584107963897e-05,
+  "max_diff_atom": 172,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999920515,
+  "dihedrals_without_parameters": {}
+ },
+ "cell_PIB": {
+  "atoms": 1600,
+  "rms_force": 9.083952705744398,
+  "rms_diff": 3.0791485410497218e-06,
+  "max_diff": 9.040035258145451e-06,
+  "max_diff_atom": 957,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999466,
+  "dihedrals_without_parameters": {}
+ },
+ "cell_PP": {
+  "atoms": 1800,
+  "rms_force": 4.3795691793131715,
+  "rms_diff": 5.121436358595045e-06,
+  "max_diff": 1.3457347247336493e-05,
+  "max_diff_atom": 1198,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999993531,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_P1B": {
+  "atoms": 80,
+  "rms_force": 4.853366302657587,
+  "rms_diff": 5.4129253471962e-06,
+  "max_diff": 1.6064102202895114e-05,
+  "max_diff_atom": 78,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999994003,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PE": {
+  "atoms": 100,
+  "rms_force": 0.13714241541655378,
+  "rms_diff": 9.750573684028904e-06,
+  "max_diff": 1.0577779155779288e-05,
+  "max_diff_atom": 98,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.999999999323487,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PIB": {
+  "atoms": 80,
+  "rms_force": 8.848988703145338,
+  "rms_diff": 3.031577842046122e-06,
+  "max_diff": 8.930455169142704e-06,
+  "max_diff_atom": 77,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999439,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PP": {
+  "atoms": 60,
+  "rms_force": 4.435229967738858,
+  "rms_diff": 4.832297503540057e-06,
+  "max_diff": 1.1854969859115272e-05,
+  "max_diff_atom": 58,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999994322,
+  "dihedrals_without_parameters": {}
+ },
+ "copoly_EP": {
+  "atoms": 72,
+  "rms_force": 3.005289738622218,
+  "rms_diff": 7.635512478957105e-06,
+  "max_diff": 1.7169701947039595e-05,
+  "max_diff_atom": 38,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999967768,
+  "dihedrals_without_parameters": {}
+ },
+ "copoly_E_1B": {
+  "atoms": 96,
+  "rms_force": 4.423016341415835,
+  "rms_diff": 6.261052458740611e-06,
+  "max_diff": 1.6205130877189333e-05,
+  "max_diff_atom": 26,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.99999999999902,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_P1B": {
+  "atoms": 80,
+  "rms_force": 27.17148841954928,
+  "rms_diff": 5.623650767875526e-06,
+  "max_diff": 1.4798905189294942e-05,
+  "max_diff_atom": 78,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999782,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PE": {
+  "atoms": 100,
+  "rms_force": 28.205031502553982,
+  "rms_diff": 9.39849826072115e-06,
+  "max_diff": 1.7486565727864445e-05,
+  "max_diff_atom": 36,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.999999999999947,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PIB": {
+  "atoms": 80,
+  "rms_force": 29.87607302443003,
+  "rms_diff": 3.0331896190475916e-06,
+  "max_diff": 9.060074226852066e-06,
+  "max_diff_atom": 77,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999951,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PP": {
+  "atoms": 60,
+  "rms_force": 29.666084061317267,
+  "rms_diff": 5.0089777636045585e-06,
+  "max_diff": 1.297544769940373e-05,
+  "max_diff_atom": 58,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999868,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_P1B": {
+  "atoms": 80,
+  "rms_force": 32.00746321951581,
+  "rms_diff": 5.729637955179481e-06,
+  "max_diff": 1.4878474891233395e-05,
+  "max_diff_atom": 6,
+  "max_diff_type": "CH_sp3",
+  "correlation": 0.9999999999999838,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PE": {
+  "atoms": 100,
+  "rms_force": 35.00907612530177,
+  "rms_diff": 9.267452177291845e-06,
+  "max_diff": 1.689074599653395e-05,
+  "max_diff_atom": 5,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999661,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PIB": {
+  "atoms": 80,
+  "rms_force": 35.1848770070994,
+  "rms_diff": 2.9934649779593005e-06,
+  "max_diff": 8.849057095083879e-06,
+  "max_diff_atom": 57,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.9999999999999968,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PP": {
+  "atoms": 60,
+  "rms_force": 34.202550163009825,
+  "rms_diff": 4.993807760092942e-06,
+  "max_diff": 1.193545298860954e-05,
+  "max_diff_atom": 58,
+  "max_diff_type": "CH2_sp3",
+  "correlation": 0.99999999999999,
+  "dihedrals_without_parameters": {}
+ }
+}

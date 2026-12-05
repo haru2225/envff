@@ -6,8 +6,8 @@
 # the bonds of Foyer; H-O by hand), and the type and charge from the SOAP of the covalent neighbourhood of every atom (atoms
 # within 4 bonds).  OPLS-AA gives every type one charge, and the type of an atom follows from its neighbours (the SMARTS of
 # Foyer look at most 3 bonds away), so the nearest reference atom has the type and the charge.  References: oligomers of
-# 11 polymers typed by Foyer (examples/oplsaa/make_refs.py).  Bonds, angles and dihedrals are given by class (the 6th
-# column of [types]).
+# 19 polymers typed by Foyer (examples/oplsaa/make_refs.py; 8 of them added in envff 2.1).  Bonds, angles and dihedrals
+# are given by class (the 6th column of [types]).
 # 1-4 interactions: special_bonds lj/coul 0 0 0.5; LJ mixing: geometric (sigma and epsilon).
 
 [library]
@@ -25,13 +25,14 @@ threshold = 0.9
 
 [bond_lengths]
 # E1 E2 r(A): two atoms of these elements nearer than r are bonded (step 1).  r lies between the longest bond (d_b)
-# and the shortest distance of two atoms not bonded (d_n) in the references (checked when the table is built); the
-# C pairs halfway.  H-O by hand: in MD at 300 K the H...O of the hydrogen bonds comes to 1.43-1.50 A (in the references not
-# nearer than 1.76 A) and the O-H bonds stretch to 1.12 A.
+# and the shortest distance of two atoms not bonded (d_n) in the references (checked when the table is built).  The C
+# pairs were set halfway with the references of the first 11 polymers; d_b and d_n are those of all 19 (the lengths still
+# lie between them).  H-O by hand: in MD at 300 K the H...O of the hydrogen bonds comes to 1.43-1.50 A (in the references
+# not nearer than 1.76 A) and the O-H bonds stretch to 1.12 A.
 # E1 E2  r       d_b    d_n
-C  C   1.99   # 1.716  2.260
-C  H   1.51   # 1.217  1.797
-C  O   1.86   # 1.545  2.179
+C  C   1.99   # 1.716  2.237
+C  H   1.51   # 1.231  1.797
+C  O   1.86   # 1.545  2.161
 C  N   1.89   # 1.210  2.562
 C  F   1.77   # 1.425  2.110
 H  O   1.25   # 1.021  1.761  (halfway 1.39)
@@ -3324,3 +3325,67 @@ oplsaa/PTFE_8mer_md413K_2.extxyz
 oplsaa/PTFE_8mer_md413K_3.extxyz
 oplsaa/PTFE_8mer_md413K_4.extxyz
 oplsaa/PTFE_8mer_md413K_5.extxyz
+oplsaa/P1B_5mer.extxyz
+oplsaa/P1B_5mer_md413K.extxyz
+oplsaa/P1B_8mer.extxyz
+oplsaa/P1B_8mer_md413K_1.extxyz
+oplsaa/P1B_8mer_md413K_2.extxyz
+oplsaa/P1B_8mer_md413K_3.extxyz
+oplsaa/P1B_8mer_md413K_4.extxyz
+oplsaa/P1B_8mer_md413K_5.extxyz
+oplsaa/PEA_5mer.extxyz
+oplsaa/PEA_5mer_md413K.extxyz
+oplsaa/PEA_8mer.extxyz
+oplsaa/PEA_8mer_md413K_1.extxyz
+oplsaa/PEA_8mer_md413K_2.extxyz
+oplsaa/PEA_8mer_md413K_3.extxyz
+oplsaa/PEA_8mer_md413K_4.extxyz
+oplsaa/PEA_8mer_md413K_5.extxyz
+oplsaa/PBA_5mer.extxyz
+oplsaa/PBA_5mer_md413K.extxyz
+oplsaa/PBA_8mer.extxyz
+oplsaa/PBA_8mer_md413K_1.extxyz
+oplsaa/PBA_8mer_md413K_2.extxyz
+oplsaa/PBA_8mer_md413K_3.extxyz
+oplsaa/PBA_8mer_md413K_4.extxyz
+oplsaa/PBA_8mer_md413K_5.extxyz
+oplsaa/PEMA_5mer.extxyz
+oplsaa/PEMA_5mer_md413K.extxyz
+oplsaa/PEMA_8mer.extxyz
+oplsaa/PEMA_8mer_md413K_1.extxyz
+oplsaa/PEMA_8mer_md413K_2.extxyz
+oplsaa/PEMA_8mer_md413K_3.extxyz
+oplsaa/PEMA_8mer_md413K_4.extxyz
+oplsaa/PEMA_8mer_md413K_5.extxyz
+oplsaa/PBMA_5mer.extxyz
+oplsaa/PBMA_5mer_md413K.extxyz
+oplsaa/PBMA_8mer.extxyz
+oplsaa/PBMA_8mer_md413K_1.extxyz
+oplsaa/PBMA_8mer_md413K_2.extxyz
+oplsaa/PBMA_8mer_md413K_3.extxyz
+oplsaa/PBMA_8mer_md413K_4.extxyz
+oplsaa/PBMA_8mer_md413K_5.extxyz
+oplsaa/PVDF_5mer.extxyz
+oplsaa/PVDF_5mer_md413K.extxyz
+oplsaa/PVDF_8mer.extxyz
+oplsaa/PVDF_8mer_md413K_1.extxyz
+oplsaa/PVDF_8mer_md413K_2.extxyz
+oplsaa/PVDF_8mer_md413K_3.extxyz
+oplsaa/PVDF_8mer_md413K_4.extxyz
+oplsaa/PVDF_8mer_md413K_5.extxyz
+oplsaa/POM_5mer.extxyz
+oplsaa/POM_5mer_md413K.extxyz
+oplsaa/POM_8mer.extxyz
+oplsaa/POM_8mer_md413K_1.extxyz
+oplsaa/POM_8mer_md413K_2.extxyz
+oplsaa/POM_8mer_md413K_3.extxyz
+oplsaa/POM_8mer_md413K_4.extxyz
+oplsaa/POM_8mer_md413K_5.extxyz
+oplsaa/PCL_5mer.extxyz
+oplsaa/PCL_5mer_md413K.extxyz
+oplsaa/PCL_8mer.extxyz
+oplsaa/PCL_8mer_md413K_1.extxyz
+oplsaa/PCL_8mer_md413K_2.extxyz
+oplsaa/PCL_8mer_md413K_3.extxyz
+oplsaa/PCL_8mer_md413K_4.extxyz
+oplsaa/PCL_8mer_md413K_5.extxyz

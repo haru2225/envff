@@ -30,8 +30,24 @@ POLYMERS = {
     "PVA":  "atactic poly(vinyl alcohol)",
     "PAN":  "atactic polyacrylonitrile",
     "PTFE": "polytetrafluoroethylene",
+    # added in envff 2.1: 8 polymers that Foyer's oplsaa.xml types fully (every atom, bond, angle and dihedral, and a
+    # whole-number charge).  Five more that Foyer types fully were tried and left out (README.md)
+    "P1B":  "atactic poly(1-butene)",
+    "PEA":  "atactic poly(ethyl acrylate)",
+    "PBA":  "atactic poly(n-butyl acrylate)",
+    "PEMA": "atactic poly(ethyl methacrylate)",
+    "PBMA": "atactic poly(n-butyl methacrylate)",
+    "PVDF": "poly(vinylidene fluoride), CH3 ends",
+    "POM":  "polyoxymethylene, CH3O- ends",
+    "PCL":  "poly(epsilon-caprolactone), acetyl and methyl ester ends",
 }
-VINYL = {"PP": "C", "PMA": "C(=O)OC", "PVA": "O", "PAN": "C#N"}          # -CH2-CH(R)-
+VINYL = {"PP": "C", "PMA": "C(=O)OC", "PVA": "O", "PAN": "C#N",                 # -CH2-CH(R)-
+         "P1B": "CC", "PEA": "C(=O)OCC", "PBA": "C(=O)OCCCC"}
+METHACRYLATE = {"PMMA": "C(=O)OC", "PEMA": "C(=O)OCC", "PBMA": "C(=O)OCCCC"}     # -CH2-C(CH3)(R)-
+
+
+def _stereo(rng):
+    return "@" if rng.random() < 0.5 else "@@"
 
 
 def unit(p, rng, last=False):
@@ -40,28 +56,37 @@ def unit(p, rng, last=False):
         return "CC"
     if p in VINYL:
         r = VINYL[p]
-        return f"CC({r})" if last else f"C[C{'@' if rng.random() < 0.5 else '@@'}H]({r})"
-    if p == "PMMA":
-        return "CC(C)(C(=O)OC)" if last else f"C[C{'@' if rng.random() < 0.5 else '@@'}](C)(C(=O)OC)"
+        return f"CC({r})" if last else f"C[C{_stereo(rng)}H]({r})"
+    if p in METHACRYLATE:
+        r = METHACRYLATE[p]
+        return f"CC(C)({r})" if last else f"C[C{_stereo(rng)}](C)({r})"
     if p == "PIB":
         return "CC(C)(C)"
     if p == "PB":
         return "C/C=C\\C"
     if p == "PI":
         return "C/C(C)=C\\C"
+    if p == "PVDF":
+        return "CC(F)(F)"
     raise KeyError(p)
 
 
 def chain_smiles(p, n, seed=0, units=None):
     """H-[unit]_n-H of polymer p (PEO: CH3O-[CH2CH2O]_n-CH3, PTFE: F-[CF2CF2]_n-F); units: the polymer of each unit (a
-    copolymer of vinyl and olefin units)"""
+    copolymer of vinyl and olefin units).  The polyethers PEO and POM have CH3O- ends; PVDF has CH3 ends
+    (CH3-CF2-[CH2-CF2]-CH3); PCL has an acetyl and a methyl ester end (CH3C(=O)-[O(CH2)5C(=O)]_n-OCH3)."""
     rng = np.random.default_rng(seed)
     if p == "PEO":
         return "CO" + "CCO" * n + "C"
     if p == "PTFE":
         return "F" + "C(F)(F)C(F)(F)" * n + "F"
+    if p == "POM":
+        return "CO" + "CO" * n + "C"
+    if p == "PCL":
+        return "CC(=O)" + "OCCCCCC(=O)" * n + "OC"
     units = units or [p] * n
-    return "".join(unit(u, rng, last=(i == len(units) - 1)) for i, u in enumerate(units))
+    s = "".join(unit(u, rng, last=(i == len(units) - 1)) for i, u in enumerate(units))
+    return s + "C" if units[-1] == "PVDF" else s
 
 
 # ------------------------------------------------------------------ molecules

@@ -1,0 +1,53 @@
+{
+ "PE": {
+  "fetters_1994": 0.785,
+  "lammps": {
+   "density": 0.7815,
+   "stderr": 0.0008,
+   "temperature": 412.9,
+   "from_ps": 100.1,
+   "to_ps": 500.0
+  },
+  "openmm": {
+   "density": 0.7789,
+   "stderr": 0.001,
+   "temperature": 413.9,
+   "from_ps": 101.0,
+   "to_ps": 500.0
+  }
+ },
+ "PP": {
+  "fetters_1994": 0.791,
+  "lammps": {
+   "density": 0.7976,
+   "stderr": 0.0012,
+   "temperature": 413.1,
+   "from_ps": 100.1,
+   "to_ps": 500.0
+  },
+  "openmm": {
+   "density": 0.7928,
+   "stderr": 0.0018,
+   "temperature": 412.6,
+   "from_ps": 101.0,
+   "to_ps": 500.0
+  }
+ },
+ "PIB": {
+  "fetters_1994": 0.849,
+  "lammps": {
+   "density": 0.8407,
+   "stderr": 0.0019,
+   "temperature": 412.9,
+   "from_ps": 100.1,
+   "to_ps": 500.0
+  },
+  "openmm": {
+   "density": 0.8416,
+   "stderr": 0.0022,
+   "temperature": 413.6,
+   "from_ps": 101.0,
+   "to_ps": 500.0
+  }
+ }
+}

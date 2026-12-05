@@ -1,0 +1,312 @@
+{
+ "library": "trappe_ua (32 references)",
+ "table_seconds": 0.0,
+ "structures": {
+  "cell_P1B": {
+   "atoms": 1600,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9929,
+   "terms": {
+    "bonds": 1590,
+    "angles": 1970,
+    "dihedrals": 2340,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 1.25
+  },
+  "cell_PE": {
+   "atoms": 1600,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9943,
+   "terms": {
+    "bonds": 1584,
+    "angles": 1568,
+    "dihedrals": 1552,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.17
+  },
+  "cell_PIB": {
+   "atoms": 1600,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9978,
+   "terms": {
+    "bonds": 1590,
+    "angles": 2760,
+    "dihedrals": 2330,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.29
+  },
+  "cell_PP": {
+   "atoms": 1800,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9846,
+   "terms": {
+    "bonds": 1788,
+    "angles": 2364,
+    "dihedrals": 2340,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.34
+  },
+  "chain_P1B": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9921,
+   "terms": {
+    "bonds": 79,
+    "angles": 97,
+    "dihedrals": 114,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "chain_PE": {
+   "atoms": 100,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9995,
+   "terms": {
+    "bonds": 99,
+    "angles": 98,
+    "dihedrals": 97,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.04
+  },
+  "chain_PIB": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9982,
+   "terms": {
+    "bonds": 79,
+    "angles": 136,
+    "dihedrals": 113,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "chain_PP": {
+   "atoms": 60,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9975,
+   "terms": {
+    "bonds": 59,
+    "angles": 77,
+    "dihedrals": 75,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "copoly_EP": {
+   "atoms": 72,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9953,
+   "terms": {
+    "bonds": 71,
+    "angles": 81,
+    "dihedrals": 79,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "copoly_E_1B": {
+   "atoms": 96,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9924,
+   "terms": {
+    "bonds": 95,
+    "angles": 111,
+    "dihedrals": 127,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.02
+  },
+  "md413K_P1B": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.994,
+   "terms": {
+    "bonds": 79,
+    "angles": 97,
+    "dihedrals": 114,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "md413K_PE": {
+   "atoms": 100,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 2,
+   "min_similarity_soap": 0.9978,
+   "terms": {
+    "bonds": 99,
+    "angles": 98,
+    "dihedrals": 97,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.03
+  },
+  "md413K_PIB": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9986,
+   "terms": {
+    "bonds": 79,
+    "angles": 136,
+    "dihedrals": 113,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "md413K_PP": {
+   "atoms": 60,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9972,
+   "terms": {
+    "bonds": 59,
+    "angles": 77,
+    "dihedrals": 75,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "md600K_P1B": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9971,
+   "terms": {
+    "bonds": 79,
+    "angles": 97,
+    "dihedrals": 114,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "md600K_PE": {
+   "atoms": 100,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 2,
+   "min_similarity_soap": 0.995,
+   "terms": {
+    "bonds": 99,
+    "angles": 98,
+    "dihedrals": 97,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.04
+  },
+  "md600K_PIB": {
+   "atoms": 80,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 4,
+   "min_similarity_soap": 0.9978,
+   "terms": {
+    "bonds": 79,
+    "angles": 136,
+    "dihedrals": 113,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  },
+  "md600K_PP": {
+   "atoms": 60,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "bonds_differing": 0,
+   "types": 3,
+   "min_similarity_soap": 0.9966,
+   "terms": {
+    "bonds": 59,
+    "angles": 77,
+    "dihedrals": 75,
+    "impropers": 0
+   },
+   "dihedrals_without_parameters": {},
+   "foyer_dihedrals_without_parameters": {},
+   "seconds": 0.01
+  }
+ }
+}

@@ -663,7 +663,8 @@ def topology(nb, types, el, lib):
                         missing["dihedral " + "-".join(key)] += 1      # reported, not an error (no term, as in AMBER)
                     else:
                         out["dihedrals"].append(((i, j, k, l), dcache[key][0]))
-    # impropers: the order of OpenMM's 'amber' ordering, with the atom index in place of the residue and template index
+    # impropers: the atom order of tleap (AMBER): that of the row, the atoms of two positions with the same entry in
+    # increasing index
     for c in range(n):
         if len(nbr[c]) < 3:
             continue
@@ -695,12 +696,14 @@ def _improper(c, trio, types, el, rows, wild="X", cls=None):
                     if types[a2] == types[a3] and a2 > a3:
                         a2, a3 = a3, a2
                 else:
-                    if el[a2] == el[a4] and a2 > a4:
-                        a2, a4 = a4, a2
-                    if el[a3] == el[a4] and a3 > a4:
-                        a3, a4 = a4, a3
-                    if a2 > a3:
-                        a2, a3 = a3, a2
+                    # as tleap: the positions of the row that have the same entry (two wildcards, or a type twice) take
+                    # their atoms in increasing index
+                    pos, ent = [a2, a3, a4], (tk[0], tk[1], tk[3])
+                    for x in set(ent):
+                        idx = [p for p in range(3) if ent[p] == x]
+                        for p, a in zip(idx, sorted(pos[p] for p in idx)):
+                            pos[p] = a
+                    a2, a3, a4 = pos
                 match = ((a2, a3, c, a4), tk)
                 break
     return match

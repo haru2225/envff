@@ -1,0 +1,10 @@
+# the force field (envff)
+include system.settings
+kspace_style ewald 1.0e-4
+thermo_style custom step temp press pe ke etotal vol density lx ly lz
+thermo 1000
+min_style cg
+min_modify dmax 0.01
+minimize 1.0e-4 1.0e-6 1000 10000
+min_modify dmax 0.1
+minimize 1.0e-6 1.0e-6 5000 50000

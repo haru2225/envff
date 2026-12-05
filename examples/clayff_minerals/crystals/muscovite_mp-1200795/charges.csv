@@ -1,0 +1,505 @@
+id,element,type,charge,molecule,source,similarity_soap,nearest_reference,margin_soap,bonded_to
+1,K,K,+1.000000,1,ion,1.00000,muscovite_1M_bulk.data:25,,
+2,K,K,+1.000000,2,ion,1.00000,muscovite_1M_bulk.data:25,,
+3,K,K,+1.000000,3,ion,1.00000,muscovite_1M_bulk.data:25,,
+4,K,K,+1.000000,4,ion,1.00000,muscovite_1M_bulk.data:25,,
+5,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,38 63 74 217 289 327
+6,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,38 40 66 233
+7,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,44 69 80 139 295 333
+8,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,44 46 72 155
+9,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,50 62 75 121 301 315
+10,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,50 52 78 161
+11,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,56 68 81 211 307 321
+12,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,56 58 84 251
+13,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,50 51 61 62 73 123
+14,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,56 57 67 68 79 213
+15,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,38 39 61 73 74 219
+16,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,44 45 67 79 80 141
+17,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,37 41 210 292
+18,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,43 47 132 298
+19,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,49 53 138 304
+20,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,55 59 228 310
+21,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,61 64 65 66
+22,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,41 42 62 64
+23,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,67 70 71 72
+24,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,47 48 68 70
+25,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,73 76 77 78
+26,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,53 54 74 76
+27,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,79 82 83 84
+28,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,59 60 80 82
+29,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,39
+30,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,45
+31,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,51
+32,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,57
+33,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,63
+34,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,69
+35,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,75
+36,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,81
+37,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,17 177 257
+38,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,5 6 15
+39,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,15 29 181
+40,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,6 269
+41,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,17 22
+42,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,22 101
+43,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,18 95 259
+44,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,7 8 16
+45,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,16 30 98
+46,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,8 270
+47,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,18 24
+48,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,24 186
+49,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,19 89 261
+50,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,9 10 13
+51,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,13 31 99
+52,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,10 271
+53,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,19 26
+54,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,26 187
+55,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,20 175 263
+56,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,11 12 14
+57,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,14 32 184
+58,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,12 272
+59,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,20 28
+60,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,28 104
+61,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,13 15 21
+62,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,9 13 22
+63,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,5 33 261
+64,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,21 22
+65,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,21 90
+66,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,6 21
+67,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,14 16 23
+68,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,11 14 24
+69,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,7 34 263
+70,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,23 24
+71,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,23 176
+72,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,8 23
+73,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,13 15 25
+74,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,5 15 26
+75,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,9 35 257
+76,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,25 26
+77,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,25 178
+78,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,10 25
+79,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,14 16 27
+80,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,7 16 28
+81,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,11 36 259
+82,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,27 28
+83,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,27 96
+84,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,12 27
+85,K,K,+1.000000,7,ion,1.00000,muscovite_1M_bulk.data:25,,
+86,K,K,+1.000000,8,ion,1.00000,muscovite_1M_bulk.data:25,,
+87,K,K,+1.000000,9,ion,1.00000,muscovite_1M_bulk.data:25,,
+88,K,K,+1.000000,10,ion,1.00000,muscovite_1M_bulk.data:25,,
+89,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,49 122 147 158 373 411
+90,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,65 122 124 150
+91,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,128 153 164 223 379 417
+92,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,128 130 156 239
+93,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,134 146 159 205 385 399
+94,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,134 136 162 245
+95,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,43 140 152 165 391 405
+96,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,83 140 142 168
+97,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,134 135 145 146 157 207
+98,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,45 140 141 151 152 163
+99,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,51 122 123 145 157 158
+100,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,128 129 151 163 164 225
+101,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,42 121 125 376
+102,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,127 131 216 382
+103,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,133 137 222 388
+104,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,60 139 143 394
+105,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,145 148 149 150
+106,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,125 126 146 148
+107,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,151 154 155 156
+108,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,131 132 152 154
+109,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,157 160 161 162
+110,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,137 138 158 160
+111,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,163 166 167 168
+112,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,143 144 164 166
+113,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,123
+114,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,129
+115,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,135
+116,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,141
+117,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,147
+118,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,153
+119,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,159
+120,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,165
+121,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,9 101 341
+122,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,89 90 99
+123,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,13 99 113
+124,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,90 353
+125,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,101 106
+126,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,106 185
+127,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,102 179 343
+128,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,91 92 100
+129,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,100 114 182
+130,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,92 354
+131,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,102 108
+132,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,18 108
+133,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,103 173 345
+134,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,93 94 97
+135,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,97 115 183
+136,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,94 355
+137,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,103 110
+138,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,19 110
+139,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,7 104 347
+140,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,95 96 98
+141,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,16 98 116
+142,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,96 356
+143,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,104 112
+144,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,112 188
+145,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,97 99 105
+146,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,93 97 106
+147,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,89 117 345
+148,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,105 106
+149,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,105 174
+150,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,90 105
+151,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,98 100 107
+152,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,95 98 108
+153,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,91 118 347
+154,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,107 108
+155,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,8 107
+156,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,92 107
+157,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,97 99 109
+158,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,89 99 110
+159,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,93 119 341
+160,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,109 110
+161,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,10 109
+162,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,94 109
+163,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,98 100 111
+164,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,91 100 112
+165,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,95 120 343
+166,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,111 112
+167,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,111 180
+168,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,96 111
+169,K,K,+1.000000,11,ion,1.00000,muscovite_1M_bulk.data:25,,
+170,K,K,+1.000000,12,ion,1.00000,muscovite_1M_bulk.data:25,,
+171,K,K,+1.000000,13,ion,1.00000,muscovite_1M_bulk.data:25,,
+172,K,K,+1.000000,14,ion,1.00000,muscovite_1M_bulk.data:25,,
+173,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,133 206 231 242 457 495
+174,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,149 206 208 234
+175,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,55 212 237 248 463 501
+176,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,71 212 214 240
+177,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,37 218 230 243 469 483
+178,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,77 218 220 246
+179,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,127 224 236 249 475 489
+180,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,167 224 226 252
+181,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,39 218 219 229 230 241
+182,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,129 224 225 235 236 247
+183,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,135 206 207 229 241 242
+184,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,57 212 213 235 247 248
+185,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,126 205 209 460
+186,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,48 211 215 466
+187,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,54 217 221 472
+188,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,144 223 227 478
+189,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,229 232 233 234
+190,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,209 210 230 232
+191,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,235 238 239 240
+192,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,215 216 236 238
+193,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,241 244 245 246
+194,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,221 222 242 244
+195,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,247 250 251 252
+196,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,227 228 248 250
+197,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,207
+198,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,213
+199,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,219
+200,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,225
+201,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,231
+202,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,237
+203,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,243
+204,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,249
+205,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,93 185 425
+206,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,173 174 183
+207,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,97 183 197
+208,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,174 437
+209,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,185 190
+210,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,17 190
+211,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,11 186 427
+212,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,175 176 184
+213,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,14 184 198
+214,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,176 438
+215,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,186 192
+216,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,102 192
+217,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,5 187 429
+218,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,177 178 181
+219,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,15 181 199
+220,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,178 439
+221,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,187 194
+222,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,103 194
+223,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,91 188 431
+224,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,179 180 182
+225,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,100 182 200
+226,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,180 440
+227,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,188 196
+228,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,20 196
+229,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,181 183 189
+230,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,177 181 190
+231,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,173 201 429
+232,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,189 190
+233,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,6 189
+234,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,174 189
+235,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,182 184 191
+236,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,179 182 192
+237,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,175 202 431
+238,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,191 192
+239,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,92 191
+240,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,176 191
+241,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,181 183 193
+242,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,173 183 194
+243,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,177 203 425
+244,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,193 194
+245,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,94 193
+246,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,178 193
+247,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,182 184 195
+248,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,175 184 196
+249,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,179 204 427
+250,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,195 196
+251,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,12 195
+252,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,180 195
+253,K,K,+1.000000,15,ion,1.00000,muscovite_1M_bulk.data:25,,
+254,K,K,+1.000000,16,ion,1.00000,muscovite_1M_bulk.data:25,,
+255,K,K,+1.000000,17,ion,1.00000,muscovite_1M_bulk.data:25,,
+256,K,K,+1.000000,18,ion,1.00000,muscovite_1M_bulk.data:25,,
+257,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,37 75 290 315 326 469
+258,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,290 292 318 485
+259,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,43 81 296 321 332 391
+260,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,296 298 324 407
+261,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,49 63 302 314 327 373
+262,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,302 304 330 413
+263,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,55 69 308 320 333 463
+264,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,308 310 336 503
+265,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,302 303 313 314 325 375
+266,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,308 309 319 320 331 465
+267,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,290 291 313 325 326 471
+268,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,296 297 319 331 332 393
+269,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,40 289 293 462
+270,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,46 295 299 384
+271,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,52 301 305 390
+272,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,58 307 311 480
+273,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,313 316 317 318
+274,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,293 294 314 316
+275,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,319 322 323 324
+276,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,299 300 320 322
+277,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,325 328 329 330
+278,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,305 306 326 328
+279,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,331 334 335 336
+280,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,311 312 332 334
+281,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,291
+282,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,297
+283,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,303
+284,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,309
+285,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,315
+286,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,321
+287,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,327
+288,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,333
+289,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,5 269 429
+290,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,257 258 267
+291,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,267 281 433
+292,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,17 258
+293,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,269 274
+294,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,274 353
+295,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,7 270 347
+296,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,259 260 268
+297,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,268 282 350
+298,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,18 260
+299,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,270 276
+300,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,276 438
+301,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,9 271 341
+302,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,261 262 265
+303,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,265 283 351
+304,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,19 262
+305,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,271 278
+306,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,278 439
+307,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,11 272 427
+308,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,263 264 266
+309,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,266 284 436
+310,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,20 264
+311,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,272 280
+312,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,280 356
+313,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,265 267 273
+314,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,261 265 274
+315,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,9 257 285
+316,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,273 274
+317,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,273 342
+318,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,258 273
+319,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,266 268 275
+320,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,263 266 276
+321,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,11 259 286
+322,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,275 276
+323,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,275 428
+324,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,260 275
+325,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,265 267 277
+326,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,257 267 278
+327,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,5 261 287
+328,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,277 278
+329,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,277 430
+330,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,262 277
+331,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,266 268 279
+332,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,259 268 280
+333,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,7 263 288
+334,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,279 280
+335,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,279 348
+336,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,264 279
+337,K,K,+1.000000,19,ion,1.00000,muscovite_1M_bulk.data:25,,
+338,K,K,+1.000000,20,ion,1.00000,muscovite_1M_bulk.data:25,,
+339,K,K,+1.000000,21,ion,1.00000,muscovite_1M_bulk.data:25,,
+340,K,K,+1.000000,22,ion,1.00000,muscovite_1M_bulk.data:25,,
+341,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,121 159 301 374 399 410
+342,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,317 374 376 402
+343,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,127 165 380 405 416 475
+344,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,380 382 408 491
+345,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,133 147 386 398 411 457
+346,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,386 388 414 497
+347,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,139 153 295 392 404 417
+348,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,335 392 394 420
+349,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,386 387 397 398 409 459
+350,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,297 392 393 403 404 415
+351,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,303 374 375 397 409 410
+352,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,380 381 403 415 416 477
+353,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,124 294 373 377
+354,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,130 379 383 468
+355,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,136 385 389 474
+356,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,142 312 391 395
+357,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,397 400 401 402
+358,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,377 378 398 400
+359,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,403 406 407 408
+360,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,383 384 404 406
+361,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,409 412 413 414
+362,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,389 390 410 412
+363,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,415 418 419 420
+364,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,395 396 416 418
+365,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,375
+366,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,381
+367,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,387
+368,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,393
+369,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,399
+370,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,405
+371,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,411
+372,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,417
+373,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,89 261 353
+374,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,341 342 351
+375,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,265 351 365
+376,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,101 342
+377,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,353 358
+378,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,358 437
+379,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,91 354 431
+380,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,343 344 352
+381,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,352 366 434
+382,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,102 344
+383,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,354 360
+384,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,270 360
+385,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,93 355 425
+386,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,345 346 349
+387,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,349 367 435
+388,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,103 346
+389,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,355 362
+390,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,271 362
+391,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,95 259 356
+392,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,347 348 350
+393,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,268 350 368
+394,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,104 348
+395,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,356 364
+396,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,364 440
+397,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,349 351 357
+398,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,345 349 358
+399,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,93 341 369
+400,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,357 358
+401,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,357 426
+402,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,342 357
+403,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,350 352 359
+404,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,347 350 360
+405,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,95 343 370
+406,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,359 360
+407,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,260 359
+408,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,344 359
+409,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,349 351 361
+410,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,341 351 362
+411,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,89 345 371
+412,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,361 362
+413,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,262 361
+414,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,346 361
+415,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,350 352 363
+416,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,343 352 364
+417,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,91 347 372
+418,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,363 364
+419,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,363 432
+420,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,348 363
+421,K,K,+1.000000,23,ion,1.00000,muscovite_1M_bulk.data:25,,
+422,K,K,+1.000000,24,ion,1.00000,muscovite_1M_bulk.data:25,,
+423,K,K,+1.000000,25,ion,1.00000,muscovite_1M_bulk.data:25,,
+424,K,K,+1.000000,26,ion,1.00000,muscovite_1M_bulk.data:25,,
+425,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,205 243 385 458 483 494
+426,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,401 458 460 486
+427,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,211 249 307 464 489 500
+428,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,323 464 466 492
+429,Al,ao,+1.575000,5,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,217 231 289 470 482 495
+430,Al,at,+1.575000,5,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,329 470 472 498
+431,Al,ao,+1.575000,6,soap,0.99995,muscovite_1M_bulk.data:3,0.08475,223 237 379 476 488 501
+432,Al,at,+1.575000,6,soap,0.99994,muscovite_1M_bulk.data:5,0.07316,419 476 478 504
+433,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,291 470 471 481 482 493
+434,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,381 476 477 487 488 499
+435,Al,ao,+1.575000,5,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,387 458 459 481 493 494
+436,Al,ao,+1.575000,6,soap,0.99937,muscovite_1M_bulk.data:3,0.08472,309 464 465 487 499 500
+437,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,208 378 457 461
+438,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,214 300 463 467
+439,Si,st,+2.100000,5,soap,0.99991,muscovite_1M_bulk.data:14,,220 306 469 473
+440,Si,st,+2.100000,6,soap,0.99991,muscovite_1M_bulk.data:14,,226 396 475 479
+441,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,481 484 485 486
+442,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,461 462 482 484
+443,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,487 490 491 492
+444,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,467 468 488 490
+445,Si,st,+2.100000,5,soap,0.99281,muscovite_1M_bulk.data:20,,493 496 497 498
+446,Si,st,+2.100000,5,soap,0.99946,kaolinite_bulk.data:5,,473 474 494 496
+447,Si,st,+2.100000,6,soap,0.99281,muscovite_1M_bulk.data:20,,499 502 503 504
+448,Si,st,+2.100000,6,soap,0.99946,kaolinite_bulk.data:5,,479 480 500 502
+449,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,459
+450,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,465
+451,H,ho,+0.425000,5,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,471
+452,H,ho,+0.425000,6,soap,0.99934,muscovite_1M_bulk.data:81,0.41550,477
+453,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,483
+454,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,489
+455,H,ho,+0.425000,5,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,495
+456,H,ho,+0.425000,6,soap,0.99973,muscovite_1M_bulk.data:83,0.40273,501
+457,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,173 345 437
+458,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,425 426 435
+459,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,349 435 449
+460,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,185 426
+461,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,437 442
+462,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,269 442
+463,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,175 263 438
+464,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,427 428 436
+465,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,266 436 450
+466,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,186 428
+467,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,438 444
+468,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,354 444
+469,O,ob,-1.050000,5,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,177 257 439
+470,O,obts,-1.168800,5,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,429 430 433
+471,O,oh,-0.950000,5,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,267 433 451
+472,O,obts,-1.168800,5,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,187 430
+473,O,ob,-1.050000,5,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,439 446
+474,O,ob,-1.050000,5,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,355 446
+475,O,ob,-1.050000,6,soap,0.99980,muscovite_1M_bulk.data:42,0.01563,179 343 440
+476,O,obts,-1.168800,6,soap,0.99990,muscovite_1M_bulk.data:70,0.02868,431 432 434
+477,O,oh,-0.950000,6,soap,0.99981,muscovite_1M_bulk.data:51,0.01960,352 434 452
+478,O,obts,-1.168800,6,soap,0.99999,muscovite_1M_bulk.data:36,0.03934,188 432
+479,O,ob,-1.050000,6,soap,0.99967,muscovite_2M1_bulk.data:100,0.04214,440 448
+480,O,ob,-1.050000,6,soap,0.99976,muscovite_2M1_bulk.data:89,0.03928,272 448
+481,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,433 435 441
+482,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,429 433 442
+483,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,177 425 453
+484,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,441 442
+485,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,258 441
+486,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,426 441
+487,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,434 436 443
+488,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,431 434 444
+489,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,179 427 454
+490,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,443 444
+491,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,344 443
+492,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,428 443
+493,O,ob,-1.050000,5,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,433 435 445
+494,O,ob,-1.050000,5,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,425 435 446
+495,O,oh,-0.950000,5,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,173 429 455
+496,O,ob,-1.050000,5,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,445 446
+497,O,obts,-1.168800,5,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,346 445
+498,O,obts,-1.168800,5,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,430 445
+499,O,ob,-1.050000,6,soap,0.99963,muscovite_1M_bulk.data:43,0.01691,434 436 447
+500,O,ob,-1.050000,6,soap,0.99944,muscovite_1M_bulk.data:46,0.01223,427 436 448
+501,O,oh,-0.950000,6,soap,0.99982,muscovite_1M_bulk.data:49,0.02014,175 431 456
+502,O,ob,-1.050000,6,soap,0.99992,muscovite_2M1_bulk.data:83,0.03971,447 448
+503,O,obts,-1.168800,6,soap,0.99831,muscovite_1M_bulk.data:31,0.04102,264 447
+504,O,obts,-1.168800,6,soap,0.99979,muscovite_1M_bulk.data:34,0.03940,432 447
