@@ -123,7 +123,8 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
                ase.Atoms
     out_dir    the output folder (default: <structure name>_envff in the current folder): system.data, system.settings,
                charges.csv, report.json
-    cutoff     the cutoff of LJ and of the real-space Coulomb (A; default: the library's)
+    cutoff     the cutoff of LJ and of the real-space Coulomb (A; default: the library's; with a hybrid pair_style, that
+               of coul/long only)
     kspace     the long-range Coulomb, e.g. "pppm 1.0e-5" (default: the library's; MSM or slab are chosen for non-periodic
                boundaries)
     boundary   the LAMMPS boundary, e.g. "p p f" (along a non-periodic axis the widest empty gap is moved to the box faces)
@@ -167,7 +168,10 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
     low1 = known & (res["source"] == "soap") & (res["sim1"] < thr)
     odd = np.zeros(len(at), bool)
     odd[res["odd"]] = True
-    bad = ~known | low1 | odd
+    # [fragments]: an atom whose fragment (residue) no reference atom has
+    low2 = (known & (res["source"] == "fragment") & (res["sim_fragment"] < M.FRAGMENT_EXACT)) if "sim_fragment" in res \
+        else np.zeros(len(at), bool)
+    bad = ~known | low1 | odd | low2
     if bad.any():
         idx = np.nonzero(bad)[0]
         species = set(str(x) for x in table["allspecies"])
@@ -180,6 +184,9 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
             if odd[i]:
                 return (f"bonded to {M.coordination(nb, el, i)}, but its type {types[i]} has "
                         f"{' or '.join(res['want'][types[i]])} (similarity {res['sim1'][i]:.3f})")
+            if low2[i]:
+                return (f"its fragment (residue) is in no reference: fragment similarity {res['sim_fragment'][i]:.4f} "
+                        f"(nearest {res['label'][i]})")
             return f"SOAP similarity {res['sim1'][i]:.3f} < {thr} (nearest {res['label'][i]})"
         detail = "; ".join(f"{el[i]}{i + 1}: {why(i)}" for i in idx[:8]) + (" ..." if len(idx) > 8 else "")
         msg = (f"{len(idx)} atoms are not in the library {lib.name}: {detail}.  Add a reference structure with these "
@@ -269,6 +276,9 @@ def build(library, structure, out_dir=None, *, cutoff=None, kspace=None, boundar
                per_type=per, warnings=warn, type_ids=info["type_ids"], type_elements=info["elements"],
                rigid=dict(bonds=info["shake_bonds"], angles=info["shake_angles"]),
                timestep_fs=float(lib.lammps.get("timestep", W.TIMESTEP_FS)))
+    if "sim_fragment" in res:
+        sf = res["sim_fragment"][np.isfinite(res["sim_fragment"])]
+        rep["min_similarity_fragment"] = float(sf.min()) if len(sf) else None
     if topo["not_ff"]:
         # the bonds of step 1 that are not bonds of the force field (a metal of ClayFF and its O), and the charges of the
         # molecules they hold (not checked)

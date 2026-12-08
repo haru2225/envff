@@ -1,0 +1,5 @@
+3
+Lattice="2.849803 0.0 1.645335 0.949934 2.68682 1.645335 0.0 0.0 3.290669" Properties=species:S:1:pos:R:3 source="Materials Project mp-1960" formula=Li2O space_group=Fm-3m pbc="T T T"
+Li       2.84980275       2.01511500       4.93600425
+Li       0.94993425       0.67170500       1.64533475
+O        0.00000000       0.00000000       0.00000000

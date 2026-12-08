@@ -7,7 +7,7 @@ each kind of term, for every test structure.
 
 - chains in vacuum: LAMMPS with system.data and the coefficients of system.settings, lj/cut/coul/cut 999 A and boundary
   f f f (no cutoff); OpenMM: no cutoff;
-- amorphous cells: the force field as written (lj/cut/coul/long 12 A, arithmetic mixing, special_bonds lj 0 0 0.5 coul 0 0
+- amorphous cells and the epoxy network: the force field as written (lj/cut/coul/long 12 A, arithmetic mixing, special_bonds lj 0 0 0.5 coul 0 0
   1/1.2) with Ewald 1e-8 and without the tail correction; OpenMM: PME 1e-8, LJ cut at 12 A, no switching, no dispersion
   correction.
 The energies of LAMMPS (ebond, eangle, edihed, eimp, and evdwl + ecoul + elong) are compared with those of the forces of
@@ -51,14 +51,16 @@ def lammps_run(s, commands):
                                     nonbonded=e["evdwl"] + e["ecoul"] + e["elong"], total=e["pe"])
 
 
-def improper_energy(s, xyz):
-    """the energy of the impropers of a ParmEd structure (kcal/mol): sum PK [1 + cos(n phi - phase)]"""
+def improper_energy(s, xyz, box=None):
+    """the energy of the impropers of a ParmEd structure (kcal/mol): sum PK [1 + cos(n phi - phase)]; with a box, by the
+    minimum image (a network has bonds through the boundary)"""
+    mic = (lambda v: v) if box is None else (lambda v: v - np.asarray(box) * np.round(v / np.asarray(box)))  # noqa: E731
     e = 0.0
     for d in s.dihedrals:
         if not d.improper:
             continue
         a, b, c, x = (xyz[at.idx] for at in (d.atom1, d.atom2, d.atom3, d.atom4))
-        b0, b1, b2 = a - b, c - b, x - c
+        b0, b1, b2 = mic(a - b), mic(c - b), mic(x - c)
         b1 = b1 / np.linalg.norm(b1)
         v, w = b0 - b0.dot(b1) * b1, b2 - b2.dot(b1) * b1
         phi = np.arctan2(np.cross(b1, v).dot(w), v.dot(w))
@@ -83,7 +85,7 @@ def openmm_run(s, xyz, box):
     ctx.setPositions(xyz * 0.1)
     st = ctx.getState(getForces=True, getEnergy=True)
     e = {n: ctx.getState(getEnergy=True, groups={k}).getPotentialEnergy().value_in_unit(KCAL) for n, k in groups.items()}
-    imp = improper_energy(s, xyz)
+    imp = improper_energy(s, xyz, box)
     e = dict(bonds=e.get("bonds", 0.0), angles=e.get("angles", 0.0), dihedrals=e.get("torsions", 0.0) - imp, impropers=imp,
              nonbonded=e.get("nonbonded", 0.0), total=st.getPotentialEnergy().value_in_unit(KCAL))
     return st.getForces(asNumpy=True).value_in_unit(KCAL_A), e
@@ -95,6 +97,10 @@ for f in sorted(glob.glob(os.path.join(T, "*.extxyz"))):
     if name in res:
         continue
     mols, xyz, box, types, charges, _ = P.load(f)
+    if box is not None and min(box) < 24.0:
+        # OpenMM takes no cutoff above half the box, and the force field is written with 12 A (the epoxy network, 22.8 A)
+        print(f"{name:18s} left out: its box ({min(box):.1f} A) is smaller than twice the cutoff of 12 A", flush=True)
+        continue
     if box is None:
         s = envff.build(amber.FF, f, os.path.join(W, name), **quiet)
         S = s.commands()
@@ -109,7 +115,22 @@ for f in sorted(glob.glob(os.path.join(T, "*.extxyz"))):
     else:
         s = envff.build(amber.FF, f, os.path.join(W, name), kspace="ewald 1.0e-8", **quiet)
         fl, el = lammps_run(s, [l.replace(" tail yes", "") for l in s.commands()])
-    ps = amber.structure(mols, xyz, types, charges, box)
+    if json.load(open(f[:-7] + ".json")).get("network"):
+        # the epoxy network, one molecule of 1,140 atoms: tleap with the frcmod of parmchk2 for the molecules of
+        # epoxy.MODELS, which have every kind of atom of the network (parmchk2 on the network takes too long)
+        import epoxy
+        parts, off = [], 0
+        for el, bonds in mols:
+            parts.append(epoxy.prmtop(el, bonds, xyz[off:off + len(el)], types[off:off + len(el)],
+                                      charges[off:off + len(el)]))
+            off += len(el)
+        ps = parts[0]
+        for p in parts[1:]:
+            ps = ps + p
+        ps.coordinates = np.asarray(xyz)
+        ps.box = [box[0], box[1], box[2], 90, 90, 90]
+    else:
+        ps = amber.structure(mols, xyz, types, charges, box)
     fo, eo = openmm_run(ps, xyz, box)
     assert fl.shape == fo.shape, name
     # without the generic torsion terms that tleap adds to some copies of a torsion with its own row (amber.tleap_extra)

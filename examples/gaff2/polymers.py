@@ -36,15 +36,32 @@ POLYMERS = {
     "PET":  "poly(ethylene terephthalate), CH3O- and methyl ester ends",
     "PA6":  "nylon 6, acetyl and N-methyl amide ends",
     "PC":   "bisphenol A polycarbonate, CH3O- and methyl carbonate ends",
+    # added in 2.2.0
+    "PAM":  "atactic polyacrylamide",
+    "PAA":  "atactic poly(acrylic acid), the acid form",
+    "PVP":  "atactic poly(N-vinylpyrrolidone)",
+    "PEEK": "poly(ether ether ketone), CH3O- ends",
+    "PIM":  "Kapton polyimide (PMDA-ODA), N-methyl and phenyl ends",
+    "PU":   "polyurethane of MDI and 1,4-butanediol, CH3O- ends",
+    "CEL":  "cellulose (beta-1,4-D-glucan), a methyl glycoside end",
+    "CHI":  "chitosan (beta-1,4-D-glucosamine, the amine neutral), a methyl glycoside end",
 }
+V210 = list(POLYMERS)[:21]                                                      # the polymers of envff 2.1.0
 VINYL = {"PP": "C", "PMA": "C(=O)OC", "PVA": "O", "PAN": "C#N",                 # -CH2-CH(R)-
-         "PS": "c1ccccc1", "PVC": "Cl", "PVAc": "OC(C)=O"}
+         "PS": "c1ccccc1", "PVC": "Cl", "PVAc": "OC(C)=O", "PAM": "C(N)=O", "PAA": "C(=O)O", "PVP": "N1CCCC1=O"}
 METHACRYLATE = {"PMMA": "C(=O)OC"}                                              # -CH2-C(CH3)(R)-
 # polymers written as a whole: head + unit * n + tail
 WHOLE = {"PEO": ("CO", "CCO", "C"), "POM": ("CO", "CO", "C"), "PTFE": ("F", "C(F)(F)C(F)(F)", "F"),
          "PLA": ("CC(=O)", "O[C@@H](C)C(=O)", "OC"), "PCL": ("CC(=O)", "OCCCCCC(=O)", "OC"),
          "PET": ("C", "OCCOC(=O)c1ccc(cc1)C(=O)", "OC"), "PA6": ("CC(=O)", "NCCCCCC(=O)", "NC"),
-         "PC": ("C", "Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)", "OC")}
+         "PC": ("C", "Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)", "OC"),
+         "PEEK": ("C", "Oc1ccc(cc1)Oc1ccc(cc1)C(=O)c1ccc(cc1)", "OC"),
+         # PMDA-ODA: the pyromellitic diimide (its second N carries the oxydianiline), then the oxydianiline
+         "PIM": ("C", "N1C(=O)c2cc3C(=O)N(C(=O)c3cc2C1=O)c1ccc(cc1)Oc1ccc(cc1)", ""),
+         "PU": ("CO", "C(=O)Nc1ccc(cc1)Cc1ccc(cc1)NC(=O)OCCCCO", "C")}
+# polysaccharides: beta-1,4 links of pyranose rings (sugar_smiles): the unit of methyl beta-D-glucopyranoside
+# CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O, and its C2 substituent (O: glucose, N: glucosamine)
+SUGARS = {"CEL": "O", "CHI": "N"}
 
 
 def _stereo(rng):
@@ -77,12 +94,27 @@ def chain_smiles(p, n, seed=0, units=None):
     units: the polymer of each unit (a random copolymer of the polymers written as H-[unit]_n-H).  PVDF has CH3 ends
     (CH3-CF2-[CH2-CF2]-CH3)."""
     rng = np.random.default_rng(seed)
+    if p in SUGARS:
+        return sugar_smiles(SUGARS[p], n)
     if p in WHOLE:
         head, u, tail = WHOLE[p]
         return head + u * n + tail
     units = units or [p] * n
     s = "".join(unit(u, rng, last=(i == len(units) - 1)) for i, u in enumerate(units))
     return s + "C" if units[-1] == "PVDF" else s
+
+
+def sugar_smiles(x, n):
+    """SMILES of a beta-1,4 chain of n pyranose units with the C2 substituent x (O or N), from the non-reducing end (O4-H)
+    to the reducing end (a methyl glycoside): C1 of each unit bonded to O4 of the next (RDKit molzip keeps the stereo)"""
+    from rdkit import Chem
+    parts = []
+    for k in range(n):
+        c1 = "CO" if k == n - 1 else f"[*:{k + 1}]"                       # the reducing end: the methyl glycoside
+        o4 = "O" if k == 0 else f"O[*:{k}]"                                 # the non-reducing end: O4-H
+        parts.append(f"{c1}[C@@H]1O[C@H](CO)[C@@H]({o4})[C@H](O)[C@H]1{x}")
+    m = Chem.molzip(Chem.MolFromSmiles(".".join(parts)))
+    return Chem.MolToSmiles(m)
 
 
 # ------------------------------------------------------------------ molecules

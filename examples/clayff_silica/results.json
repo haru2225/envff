@@ -1,0 +1,584 @@
+{
+ "surfaces": {
+  "quartz_100": {
+   "source": "quartz face (1, 0, 0) (make_surfaces.py)",
+   "oh_per_nm2": 7.49,
+   "Q2": "20",
+   "Q3": "40",
+   "Q4": "180",
+   "atoms": 840,
+   "types": {
+    "ho": 80,
+    "ob": 440,
+    "oh": 80,
+    "st": 240
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9974,
+   "charge_sum": 0.0
+  },
+  "quartz_011": {
+   "source": "quartz face (0, 1, 1) (make_surfaces.py)",
+   "oh_per_nm2": 5.9,
+   "Q3": "80",
+   "Q4": "220",
+   "atoms": 1020,
+   "types": {
+    "ho": 80,
+    "ob": 560,
+    "oh": 80,
+    "st": 300
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9979,
+   "charge_sum": 0.0
+  },
+  "quartz_110": {
+   "source": "quartz face (1, 1, 0) (make_surfaces.py)",
+   "oh_per_nm2": 8.65,
+   "Q2": "60",
+   "Q3": "40",
+   "Q4": "320",
+   "atoms": 1500,
+   "types": {
+    "ho": 160,
+    "ob": 760,
+    "oh": 160,
+    "st": 420
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9912,
+   "charge_sum": 0.0
+  },
+  "cristobalite_001": {
+   "source": "cristobalite face (0, 0, 1) (make_surfaces.py)",
+   "oh_per_nm2": 8.08,
+   "Q2": "50",
+   "Q4": "250",
+   "atoms": 1050,
+   "types": {
+    "ho": 100,
+    "ob": 550,
+    "oh": 100,
+    "st": 300
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9947,
+   "charge_sum": -0.0
+  },
+  "cristobalite_100": {
+   "source": "cristobalite face (1, 0, 0) (make_surfaces.py)",
+   "oh_per_nm2": 5.82,
+   "Q3": "60",
+   "Q4": "180",
+   "atoms": 810,
+   "types": {
+    "ho": 60,
+    "ob": 450,
+    "oh": 60,
+    "st": 240
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9984,
+   "charge_sum": -0.0
+  },
+  "glass_2_a": {
+   "source": "glass_2 glass (make_surfaces.py)",
+   "oh_per_nm2": 5.79,
+   "Q2": "16",
+   "Q3": "82",
+   "Q4": "293",
+   "inner_silanols": "35",
+   "si_removed": "9",
+   "atoms": 1344,
+   "types": {
+    "ho": 114,
+    "ob": 725,
+    "oh": 114,
+    "st": 391
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9896,
+   "charge_sum": -0.0
+  },
+  "glass_2_b": {
+   "source": "glass_2 glass (make_surfaces.py)",
+   "oh_per_nm2": 7.1,
+   "Q1": "5",
+   "Q2": "24",
+   "Q3": "67",
+   "Q4": "294",
+   "inner_silanols": "36",
+   "si_removed": "9",
+   "atoms": 1374,
+   "types": {
+    "ho": 134,
+    "ob": 715,
+    "oh": 134,
+    "st": 391
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9759,
+   "charge_sum": -0.0
+  },
+  "glass_1_b": {
+   "source": "glass_1 glass (make_surfaces.py)",
+   "oh_per_nm2": 7.1,
+   "Q1": "7",
+   "Q2": "23",
+   "Q3": "63",
+   "Q4": "299",
+   "inner_silanols": "32",
+   "si_removed": "8",
+   "atoms": 1371,
+   "types": {
+    "ho": 130,
+    "ob": 719,
+    "oh": 130,
+    "st": 392
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9946,
+   "charge_sum": -0.0
+  }
+ },
+ "water": {
+  "quartz_100": {
+   "slab_atoms": 840,
+   "water": 446,
+   "packmol_converged": true,
+   "atoms": 2178,
+   "types": {
+    "ho": 80,
+    "hw": 892,
+    "ob": 440,
+    "oh": 80,
+    "ow": 446,
+    "st": 240
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9974,
+   "charge_sum": 0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "quartz_011": {
+   "slab_atoms": 1020,
+   "water": 567,
+   "packmol_converged": true,
+   "atoms": 2721,
+   "types": {
+    "ho": 80,
+    "hw": 1134,
+    "ob": 560,
+    "oh": 80,
+    "ow": 567,
+    "st": 300
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9979,
+   "charge_sum": 0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "quartz_110": {
+   "slab_atoms": 1500,
+   "water": 773,
+   "packmol_converged": true,
+   "atoms": 3819,
+   "types": {
+    "ho": 160,
+    "hw": 1546,
+    "ob": 760,
+    "oh": 160,
+    "ow": 773,
+    "st": 420
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9912,
+   "charge_sum": 0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "cristobalite_001": {
+   "slab_atoms": 1050,
+   "water": 517,
+   "packmol_converged": true,
+   "atoms": 2601,
+   "types": {
+    "ho": 100,
+    "hw": 1034,
+    "ob": 550,
+    "oh": 100,
+    "ow": 517,
+    "st": 300
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9947,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "cristobalite_100": {
+   "slab_atoms": 810,
+   "water": 430,
+   "packmol_converged": true,
+   "atoms": 2100,
+   "types": {
+    "ho": 60,
+    "hw": 860,
+    "ob": 450,
+    "oh": 60,
+    "ow": 430,
+    "st": 240
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9984,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "glass_2_a": {
+   "slab_atoms": 1344,
+   "water": 577,
+   "packmol_converged": true,
+   "atoms": 3075,
+   "types": {
+    "ho": 114,
+    "hw": 1154,
+    "ob": 725,
+    "oh": 114,
+    "ow": 577,
+    "st": 391
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9896,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "glass_2_b": {
+   "slab_atoms": 1374,
+   "water": 577,
+   "packmol_converged": true,
+   "atoms": 3105,
+   "types": {
+    "ho": 134,
+    "hw": 1154,
+    "ob": 715,
+    "oh": 134,
+    "ow": 577,
+    "st": 391
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9759,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  },
+  "glass_1_b": {
+   "slab_atoms": 1371,
+   "water": 577,
+   "packmol_converged": true,
+   "atoms": 3102,
+   "types": {
+    "ho": 130,
+    "hw": 1154,
+    "ob": 719,
+    "oh": 130,
+    "ow": 577,
+    "st": 392
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9946,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ]
+  }
+ },
+ "md": {
+  "quartz_100": {
+   "atoms": 2178,
+   "frames": 5,
+   "atoms_typed": 10890,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9902,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 299.1
+  },
+  "quartz_011": {
+   "atoms": 2721,
+   "frames": 5,
+   "atoms_typed": 13605,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9914,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 299.4
+  },
+  "quartz_110": {
+   "atoms": 3819,
+   "frames": 5,
+   "atoms_typed": 19095,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9665,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 300.2
+  },
+  "cristobalite_001": {
+   "atoms": 2601,
+   "frames": 5,
+   "atoms_typed": 13005,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9889,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 298.3
+  },
+  "cristobalite_100": {
+   "atoms": 2100,
+   "frames": 5,
+   "atoms_typed": 10500,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9898,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 300.4
+  },
+  "glass_2_a": {
+   "atoms": 3075,
+   "frames": 5,
+   "atoms_typed": 15369,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9665,
+   "frames_stopped": [
+    "frame 3: 2 atoms are not in the library clayff: Si657: bonded to O3, but its type st has O4 (similarity 0.981); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.924).  Add a reference structure with these environments to the library (envff.add_reference), or check the structure (missing hydrogens, overlapping molecules, c",
+    "frame 4: 2 atoms are not in the library clayff: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.984); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.939).  Add a reference structure with these environments to the library (envff.add_referenc",
+    "frame 5: 2 atoms are not in the library clayff: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.985); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.955).  Add a reference structure with these environments to the library (envff.add_referenc"
+   ],
+   "atoms_named_in_stops": 6,
+   "mean_temperature": 301.0
+  },
+  "glass_2_b": {
+   "atoms": 3105,
+   "frames": 5,
+   "atoms_typed": 15525,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9711,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 299.1
+  },
+  "glass_1_b": {
+   "atoms": 3102,
+   "frames": 5,
+   "atoms_typed": 15510,
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9855,
+   "frames_stopped": [],
+   "atoms_named_in_stops": 0,
+   "mean_temperature": 301.3
+  }
+ },
+ "polymer": {
+  "glass_2_a_PVA": {
+   "slab": "glass_2_a",
+   "chain": "examples/oplsaa/test/chain_PVA.extxyz",
+   "slab_atoms": 1344,
+   "chain_atoms": 142,
+   "water": 741,
+   "packmol_converged": true,
+   "atoms": 3709,
+   "types": {
+    "ho": 114,
+    "hw": 1482,
+    "ob": 725,
+    "oh": 114,
+    "opls_135": 1,
+    "opls_136": 19,
+    "opls_140": 62,
+    "opls_154": 20,
+    "opls_155": 20,
+    "opls_157": 1,
+    "opls_158": 19,
+    "ow": 741,
+    "st": 391
+   },
+   "wrong": 0,
+   "kinds": {},
+   "min_similarity": 0.9838,
+   "charge_sum": -0.0,
+   "minimization": [
+    "energy tolerance",
+    "energy tolerance"
+   ],
+   "md": {
+    "atoms": 3709,
+    "frames": 5,
+    "atoms_typed": 18535,
+    "wrong": 0,
+    "kinds": {},
+    "min_similarity": 0.9591,
+    "frames_stopped": [
+     "frame 1: 2 atoms are not in the library clayff_oplsaa: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.975); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.948).  Add a reference structure with these environments to the library (envff.add_r",
+     "frame 2: 2 atoms are not in the library clayff_oplsaa: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.978); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.946).  Add a reference structure with these environments to the library (envff.add_r",
+     "frame 3: 2 atoms are not in the library clayff_oplsaa: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.978); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.942).  Add a reference structure with these environments to the library (envff.add_r",
+     "frame 4: 2 atoms are not in the library clayff_oplsaa: O759: bonded to H1 Si2, but its type oh has Al1 Fe1 H1 or Al2 H1 or Al3 H1 or Fe2 H1 or Fe3 H1 or H1 Mg3 or H1 Si1 (similarity 0.983); O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.958).  Add a reference structure with these environments to the library (envff.add_r",
+     "frame 5: 2 atoms are not in the library clayff_oplsaa: O831: bonded to Si1, but its type ob has Al1 Fe1 Si1 or Al2 Si1 or Al3 or Al4 or Fe2 Si1 or Fe3 or Fe4 or Mg3 Si1 or Si2 (similarity 0.961); Si1039: bonded to O3, but its type st has O4 (similarity 0.981).  Add a reference structure with these environments to the library (envff.add_reference), or check the structure (missing hydrogens, overlapping mole"
+    ],
+    "atoms_named_in_stops": 10,
+    "mean_temperature": 299.3
+   }
+  }
+ },
+ "recheck": {
+  "clayff_minerals_crystals": {
+   "gibbsite": {
+    "atoms": 672,
+    "wrong": 0,
+    "min_similarity": 0.9314
+   },
+   "AlOH3_mp-626470": {
+    "atoms": 672,
+    "wrong": 0,
+    "min_similarity": 0.9058
+   },
+   "AlOH3_mp-37836": {
+    "atoms": 378,
+    "wrong": 0,
+    "min_similarity": 0.9474
+   },
+   "quartz": {
+    "atoms": 162,
+    "wrong": 0,
+    "min_similarity": 1.0
+   },
+   "cristobalite": {
+    "atoms": 216,
+    "wrong": 0,
+    "min_similarity": 0.9995
+   },
+   "dickite": {
+    "atoms": 306,
+    "wrong": 0,
+    "min_similarity": 0.999
+   },
+   "Al2Si2O5OH4_mp-698132": {
+    "atoms": 306,
+    "wrong": 0,
+    "min_similarity": 0.999
+   },
+   "paragonite_mp-1220920": {
+    "atoms": 378,
+    "wrong": 0,
+    "min_similarity": 0.9683
+   },
+   "paragonite_mp-1198448": {
+    "atoms": 504,
+    "wrong": 0,
+    "min_similarity": 0.9923
+   },
+   "muscovite_mp-1223717": {
+    "atoms": 378,
+    "wrong": 0,
+    "min_similarity": 0.9685
+   },
+   "muscovite_mp-1200795": {
+    "atoms": 504,
+    "wrong": 0,
+    "min_similarity": 0.9928
+   },
+   "margarite": {
+    "atoms": 378,
+    "wrong": 0,
+    "min_similarity": 0.9693
+   },
+   "phlogopite_mp-1223564": {
+    "atoms": 396,
+    "wrong": 0,
+    "min_similarity": 0.9694
+   },
+   "talc_mp-696497": {
+    "atoms": 378,
+    "wrong": 0,
+    "min_similarity": 0.9968
+   },
+   "brucite_mp-30247": {
+    "atoms": 240,
+    "wrong": 0,
+    "min_similarity": 0.9992
+   },
+   "lizardite_1T": {
+    "atoms": 324,
+    "wrong": 0,
+    "min_similarity": 0.9973
+   },
+   "lizardite_2H": {
+    "atoms": 324,
+    "wrong": 0,
+    "min_similarity": 0.9974
+   },
+   "smectite_Fe1": {
+    "atoms": 480,
+    "wrong": 0,
+    "min_similarity": 0.9942
+   }
+  },
+  "clayff_minerals_stops": {
+   "nontronite_Mg": {
+    "stopped": true
+   }
+  },
+  "clayff_water_md_frames": {
+   "frames": 19,
+   "atoms": 22051,
+   "wrong": 0,
+   "frames_that_stop": 0,
+   "min_similarity": 0.9394,
+   "longest_OH_bond": 1.116,
+   "shortest_HO_not_bonded": 1.431
+  }
+ }
+}

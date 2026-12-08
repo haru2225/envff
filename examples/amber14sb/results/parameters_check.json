@@ -1,0 +1,28 @@
+{
+ "types": [],
+ "bonds": [],
+ "angles": [],
+ "dihedrals": [],
+ "impropers": [],
+ "counts": {
+  "library": {
+   "types": 34,
+   "bonds": 90,
+   "angles": 258,
+   "dihedrals": 179,
+   "impropers": 29
+  },
+  "openmm": {
+   "types": 34,
+   "bonds": 90,
+   "angles": 258,
+   "dihedrals": 202,
+   "impropers": 29
+  }
+ },
+ "impropers_other_order_in_openmm": [
+  "X-CT-N-CX / X-CX-N-CT",
+  "CA-CA-CA-2C / 2C-CA-CA-CA"
+ ],
+ "openmm_rows_not_in_library": []
+}

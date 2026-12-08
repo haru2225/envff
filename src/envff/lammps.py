@@ -16,6 +16,61 @@ def _num(x):
     return f"{x:.10g}"
 
 
+def _is_number(x):
+    try:
+        float(x)
+        return True
+    except ValueError:
+        return False
+
+
+def _pair_cutoff(pair_style):
+    """the cutoff of a pair_style line (A): its first number, or for hybrid styles the largest"""
+    ps = pair_style.split()
+    if ps[0].startswith("hybrid"):
+        return max(float(x) for x in ps[1:] if _is_number(x))
+    return float(ps[1])
+
+
+def _pair_coeffs(lib, tnames, tid):
+    """the pair_coeff lines of a library with [pairs]: the * * rows as they are, a row with one * for every type of the
+    structure, then the rows of the pairs of types of the structure (i <= j).  Every pair must get a row (LAMMPS stops on a
+    pair without coefficients)"""
+    L, covered = [], set()
+    n = len(tnames)
+    every = {(tid[a], tid[b]) if tid[a] <= tid[b] else (tid[b], tid[a]) for a in tnames for b in tnames}
+
+    def line(i, j, r, note):
+        sub = f"{r['style']} " if r["style"] else ""
+        return f"pair_coeff {i} {j} {sub}{' '.join(r['coeffs'])}".rstrip() + f"  # {note}"
+
+    for r in lib.pairs:
+        a, b = r["types"]
+        if a == "*" and b == "*":
+            L.append(line("*", "*", r, "every pair"))
+            covered |= every
+            continue
+        if "*" in (a, b):
+            t = b if a == "*" else a
+            if t not in tid:
+                continue
+            for u in tnames:
+                i, j = sorted((tid[t], tid[u]))
+                L.append(line(i, j, r, f"{t}-{u}"))
+                covered.add((i, j))
+            continue
+        if a in tid and b in tid:
+            i, j = sorted((tid[a], tid[b]))
+            L.append(line(i, j, r, f"{a}-{b}"))
+            covered.add((i, j))
+    miss = sorted(every - covered)
+    if miss:
+        name = {v: k for k, v in tid.items()}
+        raise ValueError(f"[pairs] of {lib.path} has no row for the pairs " + ", ".join(f"{name[i]}-{name[j]}" for i, j in miss[:8])
+                         + f" (of {n} types): give them a row, or a * row (e.g. zero coefficients, or * * coul/long)")
+    return L
+
+
 def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, boundary="p p p", pair_style=None,
           dihedral_style=None, reserve=None, log=print):
     """system.data and system.settings of a typed structure; returns the type ids, the SHAKE bonds and angles and the counts.
@@ -30,7 +85,7 @@ def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, bounda
         at, gaps = center_nonperiodic(at, periodic)
         for ax, g in gaps.items():
             log(f"boundary {' '.join(bnd)}: widest empty gap along {ax} = {g:.2f} A, moved to the box faces")
-            rc = float((pair_style or lm.get("pair_style", "lj/cut/coul/long 10.0")).split()[1]) if cutoff is None else cutoff
+            rc = _pair_cutoff(pair_style or lm.get("pair_style", "lj/cut/coul/long 10.0")) if cutoff is None else cutoff
             if g < rc:
                 warnings.append(f"the empty gap along the non-periodic {ax} axis is only {g:.2f} A (< cutoff {rc:g} A): atoms "
                                 f"on the two faces interacted through the periodic boundary of the given structure, now they "
@@ -114,14 +169,20 @@ def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, bounda
 
     # settings
     ps = (pair_style or lm.get("pair_style", "lj/cut/coul/long 10.0")).split()
+    hybrid = ps[0].startswith("hybrid")
     if cutoff is not None:
-        ps = ps[:1] + [str(cutoff)]
-    long_range = ps[0].endswith("coul/long")
+        if hybrid:      # the cutoff of the real-space Coulomb (coul/long); the other substyles keep those of the model
+            ps = [str(cutoff) if k > 1 and ps[k - 1].endswith("coul/long") and _is_number(x) else x for k, x in enumerate(ps)]
+        else:
+            ps = ps[:1] + [str(cutoff)]
+    clong = [k for k, x in enumerate(ps) if x.endswith("coul/long") and (k == 0 or hybrid)]
+    long_range = bool(clong)
     ks_lines, note = [], None
     if long_range:
         coul, ks_lines, note = kspace_setup(kspace or lm.get("kspace_style", "pppm 1.0e-5"), bnd, periodic, tilted)
         if coul == "msm":
-            ps[0] = ps[0].replace("coul/long", "coul/msm")
+            for k in clong:
+                ps[k] = ps[k].replace("coul/long", "coul/msm")
     S = [f"# envff settings: library {lib.name} ({lib.reference}); types and charges in "
          f"system.data from the references of the library", "units real", "atom_style full", f"boundary {' '.join(bnd)}",
          f"pair_style {' '.join(ps)}"]
@@ -133,9 +194,16 @@ def write(out_dir, at, nb, types, q, topo, lib, cutoff=None, kspace=None, bounda
     if ikeys:
         S.append(f"improper_style {lm.get('improper_style', 'cvff')}")
     S += [f"special_bonds {lm.get('special_bonds', 'lj/coul 0.0 0.0 0.0')}", "read_data system.data"]
-    for t in tnames:
-        x = lib.types[t]
-        S.append(f"pair_coeff {tid[t]} {tid[t]} {_num(x['epsilon'])} {_num(x['sigma'])}  # {t}")
+    if getattr(lib, "pairs", None):
+        rows = _pair_coeffs(lib, tnames, tid)
+        if long_range and coul == "msm":         # the coul/long substyle of the rows, as in pair_style
+            rows = [" ".join(w.replace("coul/long", "coul/msm") if w.endswith("coul/long") else w for w in x.split(" "))
+                    for x in rows]
+        S += rows
+    else:
+        for t in tnames:
+            x = lib.types[t]
+            S.append(f"pair_coeff {tid[t]} {tid[t]} {_num(x['epsilon'])} {_num(x['sigma'])}  # {t}")
     for k in bkeys:
         K, r0 = bpar[k]
         S.append(f"bond_coeff {bid[k]} {_num(K)} {_num(r0)}  # {'-'.join(k)}")

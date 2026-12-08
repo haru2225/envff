@@ -511,5 +511,92 @@
     "min_similarity": 0.9859
    }
   ]
+ },
+ "epoxy_network": {
+  "atoms": 1140,
+  "wrong_start": 0,
+  "ps": 300.0,
+  "density": 1.0939,
+  "stderr": 0.0033,
+  "temperature": 299.8,
+  "frames": 16,
+  "frames_typed": 9,
+  "frames_wrong": 0,
+  "min_similarity": 0.9593,
+  "per_frame": [
+   {
+    "frame": 0,
+    "wrong": 0,
+    "min_similarity": 0.9623
+   },
+   {
+    "frame": 1,
+    "wrong": 0,
+    "min_similarity": 0.9687
+   },
+   {
+    "frame": 2,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge -0.0143 e, smallest margins: C561 c3 (margin 0.0013, nearest epoxy_DGEBA_03_md413K_2.extxyz:22), C708 c3 (margin 0.0045, nearest epoxy_DGEBA_02_cut5.extxyz:26), H537 h1 (margin 0.0048,"
+   },
+   {
+    "frame": 3,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge -0.0143 e, smallest margins: H1017 h1 (margin 0.0003, nearest epoxy_DETA_07_md413K_3.extxyz:45), C365 c3 (margin 0.0005, nearest epoxy_DETA_07_md413K_3.extxyz:10), C561 c3 (margin 0.00"
+   },
+   {
+    "frame": 4,
+    "wrong": 0,
+    "min_similarity": 0.9619
+   },
+   {
+    "frame": 5,
+    "wrong": 0,
+    "min_similarity": 0.9709
+   },
+   {
+    "frame": 6,
+    "wrong": 0,
+    "min_similarity": 0.9675
+   },
+   {
+    "frame": 7,
+    "wrong": 0,
+    "min_similarity": 0.9606
+   },
+   {
+    "frame": 8,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge +0.0143 e, smallest margins: C893 c3 (margin 0.0027, nearest epoxy_DETA_07_md413K_2.extxyz:31), C216 c3 (margin 0.0038, nearest epoxy_DGEBA_01_md413K_1.extxyz:20), H1016 h1 (margin 0.0"
+   },
+   {
+    "frame": 9,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge -0.0287 e, smallest margins: C561 c3 (margin 0.0004, nearest epoxy_DGEBA_03_md413K_2.extxyz:22), C697 c3 (margin 0.0009, nearest epoxy_DGEBA_01_md413K_1.extxyz:11), C1045 c3 (margin 0."
+   },
+   {
+    "frame": 10,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge -0.0143 e, smallest margins: C365 c3 (margin 0.0017, nearest epoxy_DGEBA_01_md413K_1.extxyz:11), C561 c3 (margin 0.0025, nearest epoxy_DETA_08_md413K_2.extxyz:10), C648 c3 (margin 0.00"
+   },
+   {
+    "frame": 11,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge -0.0143 e, smallest margins: C561 c3 (margin 0.0002, nearest epoxy_DETA_07_md413K_1.extxyz:3), C365 c3 (margin 0.0024, nearest epoxy_DGEBA_01_md413K_1.extxyz:11), C254 c3 (margin 0.003"
+   },
+   {
+    "frame": 12,
+    "wrong": 0,
+    "min_similarity": 0.9648
+   },
+   {
+    "frame": 13,
+    "stopped": "1 molecules have a charge that is not a whole number, so atoms in them are mistyped: molecule 1 (1140 atoms) charge +0.0143 e, smallest margins: C1045 c3 (margin 0.0007, nearest epoxy_DETA_07_cut2.extxyz:40), C365 c3 (margin 0.0014, nearest epoxy_DETA_07_md413K_1.extxyz:3), C267 c3 (margin 0.0030, n"
+   },
+   {
+    "frame": 14,
+    "wrong": 0,
+    "min_similarity": 0.9681
+   },
+   {
+    "frame": 15,
+    "wrong": 0,
+    "min_similarity": 0.9593
+   }
+  ]
  }
 }

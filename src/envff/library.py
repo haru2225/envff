@@ -13,6 +13,13 @@ Format (one file per library; '#' starts a comment):
                                  # stops the build; default 0.001 e)
     [lammps]                     key = value: pair_style, pair_modify, kspace_style, bond_style, angle_style, dihedral_style,
                                  # improper_style, special_bonds, rigid (types made rigid by SHAKE), timestep (fs)
+    [fragments]                  key = value, optional: for a force field whose charges belong to a residue (AMBER
+                                 # proteins), not to the type and its surroundings.  cut = T1 T2 [T3 T4 ...]: the bonds
+                                 # between these pairs of types (both sides keeping at least two heavy atoms, not in a
+                                 # ring of up to 9 atoms) cut the molecules into fragments (the peptide bonds: C N);
+                                 # depth = 12: every atom then takes the type and charge of the reference atom with the
+                                 # same fragment (the atoms of each type at each bond distance up to depth), and the build
+                                 # stops when no reference has it
     [types]        type element mass epsilon sigma [class]       (kcal/mol, A; LJ 12-6, sigma not R_min; class: optional,
                                                                   a name the rows below may use in place of the type, as
                                                                   the classes of OPLS-AA; default the type itself.  The
@@ -28,7 +35,18 @@ Format (one file per library; '#' starts a comment):
     [dihedrals]    t1 t2 t3 t4 K1 n1 d1 [K2 n2 d2 ...]           (E = sum K [1 + cos(n phi - d)]; kcal/mol, deg; X = any)
     [impropers]    t1 t2 tc t4 K d n                             (tc: the central atom, bonded to the three others;
                                                                   E = K [1 + d cos(n phi)], LAMMPS cvff; X = any)
-    [bond_lengths] E1 E2 r                                       (A: two atoms of these elements nearer than r are bonded
+    [pairs]        t1 t2 [substyle] coefficients...              (optional: the non-bonded terms of each pair of types,
+                                                                  for a force field whose pairs are not made by a mixing
+                                                                  rule (Buckingham, Morse, Pedone; BKS, ionic oxides).
+                                                                  Written as pair_coeff i j [substyle] coefficients for
+                                                                  every pair of types of the structure, the coefficients
+                                                                  as they are (kcal/mol, A: units real); substyle when
+                                                                  pair_style is hybrid or hybrid/overlay.  t1 or t2 = *:
+                                                                  every type (written first, e.g. "* * coul/long", or a
+                                                                  zero row).  With [pairs], [types] epsilon sigma are not
+                                                                  written and nothing is mixed: a pair with no row has no
+                                                                  short-range term, only what a * row gives it)
+    [bond_lengths] E1 E2 r                                      (A: two atoms of these elements nearer than r are bonded
                                                                   (step 1).  r must lie between the longest bond of the pair
                                                                   and the shortest distance of two of its atoms that are not
                                                                   bonded, in the references (else the table is not built); a
@@ -53,12 +71,21 @@ BUNDLED = os.path.join(HERE, "libraries")
 # changes when the way the table of a library is computed changes (6: one way for every library, no engines)
 DESCRIPTOR_VERSION = "6"
 LIBRARY_KEYS = ("name", "reference", "extends")
-KEYVALUE = ("library", "soap", "lammps")
-TABLES = ("types", "bonds", "angles", "dihedrals", "impropers", "bond_lengths", "references")
+KEYVALUE = ("library", "soap", "lammps", "fragments")
+FRAGMENT_KEYS = ("cut", "depth")
+TABLES = ("types", "bonds", "angles", "dihedrals", "impropers", "pairs", "bond_lengths", "references")
 
 
 class LibraryError(ValueError):
     """a library file that cannot be read or a library that cannot be found"""
+
+
+def _is_number(x):
+    try:
+        float(x)
+        return True
+    except ValueError:
+        return False
 
 
 def search_path():
@@ -177,6 +204,9 @@ class Library:
             setattr(self, s, merged[s])
         self.name = self.library.get("name") or os.path.basename(self.path)[:-4]
         self.reference = self.library.get("reference", "")
+        bad = sorted(set(self.fragments) - set(FRAGMENT_KEYS))
+        if bad:
+            raise LibraryError(f"{self.path}: [fragments] takes {', '.join(FRAGMENT_KEYS)} only, not {', '.join(bad)}")
         self.references = self._references()
         self.bond_lengths = self._bond_lengths()
         # the parameters of the force field
@@ -185,6 +215,7 @@ class Library:
         self.angles = self._table("angles", 3, 2)
         self.dihedrals = self._dihedrals()
         self.impropers = self._table("impropers", 4, 3)
+        self.pairs = self._pairs()
 
     def __repr__(self):
         return f"<envff Library {self.name} ({len(self.references)} references) {self.path}>"
@@ -250,6 +281,36 @@ class Library:
             out.append((key, [(v[i], int(round(v[i + 1])), v[i + 2]) for i in range(0, len(v), 3)]))
         return out
 
+    def _pairs(self):
+        """[pairs] t1 t2 [substyle] coefficients: [dict(types=(t1, t2), style, coeffs)] (the first row of a pair and substyle
+        wins: this file before the parent); the * rows first"""
+        rows = self._rows["pairs"]
+        if not rows:
+            return []
+        ps = self.lammps.get("pair_style", "").split()
+        if not ps:
+            raise LibraryError(f"{self.path}: [pairs] needs the pair_style of [lammps]")
+        hybrid = ps[0].startswith("hybrid")
+        subs = {x for x in ps[1:] if not _is_number(x)}
+        out, seen = [], set()
+        for tok, src, k in rows:
+            for t in tok[:2]:
+                if t != "*" and t not in self.types:
+                    raise LibraryError(f"{src}:{k}: [pairs] type {t} is not in [types]")
+            style = tok[2] if hybrid and len(tok) > 2 else None
+            if hybrid and style not in subs:
+                raise LibraryError(f"{src}:{k}: [pairs] rows of pair_style {ps[0]} name a substyle of "
+                                   f"{' '.join(ps)} after the two types, got {' '.join(tok)!r}")
+            coeffs = tok[3:] if hybrid else tok[2:]
+            if not hybrid and not coeffs:
+                raise LibraryError(f"{src}:{k}: [pairs] rows are t1 t2 coefficients (pair_style {ps[0]})")
+            key = (tuple(sorted(tok[:2])), style)
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(dict(types=tuple(tok[:2]), style=style, coeffs=list(coeffs)))
+        return [r for r in out if "*" in r["types"]] + [r for r in out if "*" not in r["types"]]
+
     # ------------------------------------------------------------------------------------------- the SOAP table
     def soap_params(self):
         s = self.soap
@@ -259,10 +320,13 @@ class Library:
     def recipe(self):
         """everything the table of the library depends on (its hash names the cached table), with the version of dscribe"""
         keep = {k: v for k, v in self.soap.items() if k not in ("threshold", "charge_tolerance")}
-        return dict(version=DESCRIPTOR_VERSION, soap=keep,
-                    references=[dict(sha=_sha(r["path"]), **{k: v for k, v in r.items() if k != "path"})
-                                for r in self.references],
-                    types=sorted(self.types), bond_lengths=sorted(self.bond_lengths.items()), dscribe=dscribe_version())
+        out = dict(version=DESCRIPTOR_VERSION, soap=keep,
+                   references=[dict(sha=_sha(r["path"]), **{k: v for k, v in r.items() if k != "path"})
+                               for r in self.references],
+                   types=sorted(self.types), bond_lengths=sorted(self.bond_lengths.items()), dscribe=dscribe_version())
+        if self.fragments:                    # only a library with [fragments]: the tables of the others keep their hash
+            out["fragments"] = self.fragments
+        return out
 
     def recipe_sha(self):
         return hashlib.sha256(json.dumps(self.recipe(), sort_keys=True).encode()).hexdigest()

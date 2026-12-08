@@ -142,6 +142,13 @@ Foyer's `oplsaa.xml` does not type other common polymers:
 
 The last group cannot be references: envff stops on a charge that is not a whole number.
 
+In envff 2.2 the polymers added to `gaff2` were tried with Foyer as well (2-mers, `oplsaa.xml` of Foyer 1.3.0). None is typed fully, so `oplsaa` has no new polymer:
+- cellulose: every atom typed and a whole-number charge, but no parameters for 6 of the 135 proper dihedrals;
+- chitosan: no parameters for 2 of the 93 angles;
+- Kapton polyimide (PMDA–ODA): a charge of −0.725 e for the neutral 2-mer, and 24 of the 234 dihedrals without parameters;
+- PVP, PEEK, PDMS and the polyurethane: as above;
+- PAA and PAM: typed fully, but left out for the reason given above.
+
 ### User library (`results/user_library.json`)
 
 The junction of a PE-b-PEO block copolymer is in no reference of `oplsaa`. `user_library.py` makes a library that extends `oplsaa` with one reference, a short PE-b-PEO typed by Foyer (`extra/PE4_PEO3.extxyz`: C8 and 3 EO units, 51 atoms), and types a longer one with it (`extra/block_PE_PEO.extxyz`: C20 and 10 EO units, 136 atoms): every atom gets Foyer's type and charge, with similarity 0.999 at least. No parameter line was added: `oplsaa` has the types and terms it needs.

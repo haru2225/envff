@@ -1,0 +1,5 @@
+3
+Lattice="3.35885194 0.0 1.93923424 1.11961665 3.16675563 1.93923424 -0.0 -0.0 3.87846748" Properties=species:S:1:pos:R:3:fftype:S:1:ffcharge:R:1:bonds:S:1 source="Materials Project mp-2352" formula=Na2O space_group=Fm-3m pbc="T T T"
+Na       3.35885144       2.37506672       5.81770197 Na       0.60000000 - 
+Na       1.11961715       0.79168891       1.93923399 Na       0.60000000 - 
+O        0.00000000       0.00000000       0.00000000 O       -1.20000000 - 

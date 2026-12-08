@@ -1,0 +1,612 @@
+{
+ "refs/1AKI": {
+  "atoms": 1960,
+  "residues": 129,
+  "charge": 8.0,
+  "comment": "hen egg-white lysozyme 1AKI (pH 7, OpenMM hydrogens)",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_100-104_NME": {
+  "atoms": 63,
+  "residues": 7,
+  "charge": -1.0,
+  "comment": "1AKI 100-104 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_118-122_NME": {
+  "atoms": 81,
+  "residues": 7,
+  "charge": -1.0,
+  "comment": "1AKI 118-122 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_2-6_NME": {
+  "atoms": 90,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "1AKI 2-6 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_20-24_NME": {
+  "atoms": 96,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "1AKI 20-24 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_40-44_NME": {
+  "atoms": 81,
+  "residues": 7,
+  "charge": 0.0,
+  "comment": "1AKI 40-44 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_60-64_NME": {
+  "atoms": 106,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "1AKI 60-64 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_ACE_80-84_NME": {
+  "atoms": 82,
+  "residues": 7,
+  "charge": 0.0,
+  "comment": "1AKI 80-84 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_HID15_capped": {
+  "atoms": 101,
+  "residues": 7,
+  "charge": 2.0,
+  "comment": "1AKI 13-17 capped, HIS 15 as HID",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_HIE15_capped": {
+  "atoms": 101,
+  "residues": 7,
+  "charge": 2.0,
+  "comment": "1AKI 13-17 capped, HIS 15 as HIE",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/1AKI_HIP15_capped": {
+  "atoms": 102,
+  "residues": 7,
+  "charge": 3.0,
+  "comment": "1AKI 13-17 capped, HIS 15 as HIP",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM": {
+  "atoms": 2643,
+  "residues": 164,
+  "charge": 8.0,
+  "comment": "T4 lysozyme 2LZM (pH 7, OpenMM hydrogens)",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_ASH10_capped": {
+  "atoms": 90,
+  "residues": 7,
+  "charge": 0.0,
+  "comment": "2LZM 8-12 capped, ASP 10 as ASH",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CALA_41": {
+  "atoms": 57,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 38-41",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CARG_8": {
+  "atoms": 78,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 5-8",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CASN_40": {
+  "atoms": 61,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 37-40",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CASP_10": {
+  "atoms": 77,
+  "residues": 4,
+  "charge": -0.0,
+  "comment": "2LZM 7-10",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CCYS_54": {
+  "atoms": 59,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 51-54",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CGLN_69": {
+  "atoms": 73,
+  "residues": 4,
+  "charge": -0.0,
+  "comment": "2LZM 66-69",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CGLU_5": {
+  "atoms": 71,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 2-5",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CGLY_12": {
+  "atoms": 56,
+  "residues": 4,
+  "charge": -2.0,
+  "comment": "2LZM 9-12",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CHID_31": {
+  "atoms": 53,
+  "residues": 4,
+  "charge": -0.0,
+  "comment": "2LZM 28-31",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CHIE_31": {
+  "atoms": 53,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 28-31",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CHIP_31": {
+  "atoms": 54,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 28-31",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CILE_9": {
+  "atoms": 82,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 6-9",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CLEU_7": {
+  "atoms": 74,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 4-7",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CLYS_16": {
+  "atoms": 87,
+  "residues": 4,
+  "charge": 2.0,
+  "comment": "2LZM 13-16",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CMET_6": {
+  "atoms": 74,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 3-6",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CPHE_4": {
+  "atoms": 73,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 1-4",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CPRO_37": {
+  "atoms": 64,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 34-37",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CSER_36": {
+  "atoms": 69,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 33-36",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CTHR_21": {
+  "atoms": 72,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 18-21",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CTRP_126": {
+  "atoms": 90,
+  "residues": 4,
+  "charge": 2.0,
+  "comment": "2LZM 123-126",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CTYR_18": {
+  "atoms": 84,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 15-18",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CVAL_57": {
+  "atoms": 51,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 54-57",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CYS54_capped": {
+  "atoms": 82,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "2LZM 52-56 capped, CYS 54 as CYS",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_CYS97_capped": {
+  "atoms": 100,
+  "residues": 7,
+  "charge": 2.0,
+  "comment": "2LZM 95-99 capped, CYS 97 as CYS",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_GLH11_capped": {
+  "atoms": 85,
+  "residues": 7,
+  "charge": -1.0,
+  "comment": "2LZM 9-13 capped, GLU 11 as GLH",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_HID31_capped": {
+  "atoms": 93,
+  "residues": 7,
+  "charge": 0.0,
+  "comment": "2LZM 29-33 capped, HIS 31 as HID",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_HIE31_capped": {
+  "atoms": 93,
+  "residues": 7,
+  "charge": 0.0,
+  "comment": "2LZM 29-33 capped, HIS 31 as HIE",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_HIP31_capped": {
+  "atoms": 94,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "2LZM 29-33 capped, HIS 31 as HIP",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_LYN16_capped": {
+  "atoms": 116,
+  "residues": 7,
+  "charge": 1.0,
+  "comment": "2LZM 14-18 capped, LYS 16 as LYN",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NALA_41": {
+  "atoms": 56,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 41-44",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NARG_8": {
+  "atoms": 73,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 8-11",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NASN_2": {
+  "atoms": 71,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 2-5",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NASP_10": {
+  "atoms": 56,
+  "residues": 4,
+  "charge": -2.0,
+  "comment": "2LZM 10-13",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NCYS_54": {
+  "atoms": 51,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 54-57",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NGLN_69": {
+  "atoms": 60,
+  "residues": 4,
+  "charge": -2.0,
+  "comment": "2LZM 69-72",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NGLU_5": {
+  "atoms": 78,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 5-8",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NGLY_12": {
+  "atoms": 72,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 12-15",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NHID_31": {
+  "atoms": 72,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 31-34",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NHIE_31": {
+  "atoms": 72,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 31-34",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NHIP_31": {
+  "atoms": 73,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 31-34",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NILE_3": {
+  "atoms": 74,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 3-6",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NLEU_7": {
+  "atoms": 77,
+  "residues": 4,
+  "charge": -0.0,
+  "comment": "2LZM 7-10",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NLYS_16": {
+  "atoms": 87,
+  "residues": 4,
+  "charge": 2.0,
+  "comment": "2LZM 16-19",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NMET_1": {
+  "atoms": 73,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 1-4",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NPHE_4": {
+  "atoms": 74,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 4-7",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NPRO_37": {
+  "atoms": 61,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 37-40",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NSER_36": {
+  "atoms": 58,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 36-39",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NTHR_21": {
+  "atoms": 60,
+  "residues": 4,
+  "charge": -1.0,
+  "comment": "2LZM 21-24",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NTRP_126": {
+  "atoms": 64,
+  "residues": 4,
+  "charge": -2.0,
+  "comment": "2LZM 126-129",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NTYR_18": {
+  "atoms": 72,
+  "residues": 4,
+  "charge": 0.0,
+  "comment": "2LZM 18-21",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "refs/2LZM_NVAL_57": {
+  "atoms": 74,
+  "residues": 4,
+  "charge": 1.0,
+  "comment": "2LZM 57-60",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1CRN": {
+  "atoms": 642,
+  "residues": 46,
+  "charge": 0.0,
+  "comment": "1CRN",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1L2Y": {
+  "atoms": 304,
+  "residues": 20,
+  "charge": 1.0,
+  "comment": "1L2Y",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ": {
+  "atoms": 1231,
+  "residues": 76,
+  "charge": 0.0,
+  "comment": "1UBQ",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_1-5": {
+  "atoms": 92,
+  "residues": 5,
+  "charge": -0.0,
+  "comment": "1UBQ 1-5",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_30-36": {
+  "atoms": 114,
+  "residues": 7,
+  "charge": -1.0,
+  "comment": "1UBQ 30-36",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_70-76": {
+  "atoms": 119,
+  "residues": 7,
+  "charge": 2.0,
+  "comment": "1UBQ 70-76",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_ACE_10-15_NME": {
+  "atoms": 107,
+  "residues": 8,
+  "charge": 1.0,
+  "comment": "1UBQ 10-15 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_ACE_50-55_NME": {
+  "atoms": 103,
+  "residues": 8,
+  "charge": -1.0,
+  "comment": "1UBQ 50-55 capped",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/1UBQ_md300K_10ps": {
+  "atoms": 1231,
+  "residues": 76,
+  "charge": 0.0,
+  "comment": "MD frame of test/1UBQ_md"
+ },
+ "test/1UBQ_md300K_15ps": {
+  "atoms": 1231,
+  "residues": 76,
+  "charge": 0.0,
+  "comment": "MD frame of test/1UBQ_md"
+ },
+ "test/1UBQ_md300K_5ps": {
+  "atoms": 1231,
+  "residues": 76,
+  "charge": 0.0,
+  "comment": "MD frame of test/1UBQ_md"
+ },
+ "test/1UBQ_water": {
+  "atoms": 17177,
+  "residues": 5410,
+  "charge": 0.0,
+  "comment": "1UBQ in TIP3P with 0.15 M NaCl (OpenMM addSolvent, minimised)",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ },
+ "test/5PTI": {
+  "atoms": 892,
+  "residues": 58,
+  "charge": 6.0,
+  "comment": "5PTI",
+  "openmm_differs_from_tleap": 0,
+  "differences": []
+ }
+}

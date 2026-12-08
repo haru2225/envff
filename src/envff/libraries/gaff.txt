@@ -1,16 +1,16 @@
 # envff library: GAFF, the general AMBER force field, for polymers.
 # Parameters: AmberTools' gaff.dat (AMBER General Force Field for organic molecules (Version 1.81, May 2017)),
 # converted by examples/gaff2/make_library_txt.py,
-# and no other row: gaff.dat has every term of the references.  The impropers are those of gaff.dat alone: parmchk2 also
-# suggests impropers by analogy, but its choice depends on the atom order of the molecule (with GAFF2 the ester
-# c3-o-c-os got 1.1 kcal/mol in one polymer and 10.5 in another), so they are left out, as tleap gives them without a
-# frcmod.
+# and the 9 rows that parmchk2 adds for the references (frcmod.polymers: 9 dihedrals, none of them in gaff.dat).  The
+# impropers are those of gaff.dat alone: parmchk2 also suggests impropers by analogy, but its choice depends on the atom
+# order of the molecule (with GAFF2 the ester c3-o-c-os got 1.1 kcal/mol in one polymer and 10.5 in another), so they
+# are left out, as tleap gives them without a frcmod.
 #
 # Types: those of antechamber (-at gaff).  Charges: AM1-BCC gives each molecule its own charges, so here they are bond
 # charge increments (as in MMFF94).  Each bond carries an increment that depends on the GAFF types of its two atoms, and
 # an atom's charge is the sum of the increments of its bonds (+ on one atom, - on the other; none between two atoms of
-# the same type).  The 22 increments were fitted to the AM1-BCC charges of capped oligomers of 21 polymers (RMS
-# difference 0.028 e) (examples/gaff2/make_charges.py --ff=gaff, gaff/bci.json).  Every molecule is then exactly
+# the same type).  The 29 increments were fitted to the AM1-BCC charges of capped oligomers of 21 polymers (RMS
+# difference 0.034 e) (examples/gaff2/make_charges.py --ff=gaff, gaff/bci.json).  Every molecule is then exactly
 # neutral, whatever its length, ends and units, and an atom's charge follows from its type and the types of its bonded
 # atoms, which the SOAP of the atoms within 4 bonds tells apart.  References: oligomers of the 21 polymers, and
 # copolymers of 4 pairs of them (examples/gaff2/make_gaff.py: the structures of the library gaff2).
@@ -6398,6 +6398,17 @@ ca  os  cx     66.300   106.920
 
 [dihedrals]
 # t1 t2 t3 t4  K1 n1 d1 [K2 n2 d2 ...]   E = sum K [1 + cos(n phi - d)] (kcal/mol, deg); K = PK / IDIVF
+# from parmchk2 (frcmod.polymers)
+c3  cx  op  cx   0.383 3 0  0.1 2 180
+cx  cx  op  cx   0.383 3 0  0.1 2 180
+h1  c3  cx  cx   0.16 3 0
+h1  c3  cx  h1   0.15 3 0
+h1  c3  cx  op   0 3 0  0.25 1 0
+h1  cx  op  cx   0.3833333333 3 0
+os  c3  cx  cx   0.1555555556 3 0
+os  c3  cx  h1   0 3 0  0.25 1 0
+os  c3  cx  op   0.144 3 0  1.175 2 0
+# from gaff.dat
 X   c   c   X    0.3 2 180
 X   c   c1  X    0 2 180
 X   c   cg  X    0 2 180
@@ -7263,6 +7274,70 @@ gaff/PC_5mer_md413K_2.extxyz
 gaff/PC_5mer_md413K_3.extxyz
 gaff/PC_5mer_md413K_4.extxyz
 gaff/PC_5mer_md413K_5.extxyz
+gaff/PAM_5mer.extxyz
+gaff/PAM_5mer_md413K.extxyz
+gaff/PAM_8mer.extxyz
+gaff/PAM_8mer_md413K_1.extxyz
+gaff/PAM_8mer_md413K_2.extxyz
+gaff/PAM_8mer_md413K_3.extxyz
+gaff/PAM_8mer_md413K_4.extxyz
+gaff/PAM_8mer_md413K_5.extxyz
+gaff/PAA_5mer.extxyz
+gaff/PAA_5mer_md413K.extxyz
+gaff/PAA_8mer.extxyz
+gaff/PAA_8mer_md413K_1.extxyz
+gaff/PAA_8mer_md413K_2.extxyz
+gaff/PAA_8mer_md413K_3.extxyz
+gaff/PAA_8mer_md413K_4.extxyz
+gaff/PAA_8mer_md413K_5.extxyz
+gaff/PVP_5mer.extxyz
+gaff/PVP_5mer_md413K.extxyz
+gaff/PVP_8mer.extxyz
+gaff/PVP_8mer_md413K_1.extxyz
+gaff/PVP_8mer_md413K_2.extxyz
+gaff/PVP_8mer_md413K_3.extxyz
+gaff/PVP_8mer_md413K_4.extxyz
+gaff/PVP_8mer_md413K_5.extxyz
+gaff/PEEK_3mer.extxyz
+gaff/PEEK_3mer_md413K.extxyz
+gaff/PEEK_5mer.extxyz
+gaff/PEEK_5mer_md413K_1.extxyz
+gaff/PEEK_5mer_md413K_2.extxyz
+gaff/PEEK_5mer_md413K_3.extxyz
+gaff/PEEK_5mer_md413K_4.extxyz
+gaff/PEEK_5mer_md413K_5.extxyz
+gaff/PIM_3mer.extxyz
+gaff/PIM_3mer_md413K.extxyz
+gaff/PIM_5mer.extxyz
+gaff/PIM_5mer_md413K_1.extxyz
+gaff/PIM_5mer_md413K_2.extxyz
+gaff/PIM_5mer_md413K_3.extxyz
+gaff/PIM_5mer_md413K_4.extxyz
+gaff/PIM_5mer_md413K_5.extxyz
+gaff/PU_3mer.extxyz
+gaff/PU_3mer_md413K.extxyz
+gaff/PU_5mer.extxyz
+gaff/PU_5mer_md413K_1.extxyz
+gaff/PU_5mer_md413K_2.extxyz
+gaff/PU_5mer_md413K_3.extxyz
+gaff/PU_5mer_md413K_4.extxyz
+gaff/PU_5mer_md413K_5.extxyz
+gaff/CEL_5mer.extxyz
+gaff/CEL_5mer_md413K.extxyz
+gaff/CEL_8mer.extxyz
+gaff/CEL_8mer_md413K_1.extxyz
+gaff/CEL_8mer_md413K_2.extxyz
+gaff/CEL_8mer_md413K_3.extxyz
+gaff/CEL_8mer_md413K_4.extxyz
+gaff/CEL_8mer_md413K_5.extxyz
+gaff/CHI_5mer.extxyz
+gaff/CHI_5mer_md413K.extxyz
+gaff/CHI_8mer.extxyz
+gaff/CHI_8mer_md413K_1.extxyz
+gaff/CHI_8mer_md413K_2.extxyz
+gaff/CHI_8mer_md413K_3.extxyz
+gaff/CHI_8mer_md413K_4.extxyz
+gaff/CHI_8mer_md413K_5.extxyz
 gaff/copoly_EP_8mer_AABABBBA.extxyz
 gaff/copoly_EP_8mer_BBABAAAB_md413K.extxyz
 gaff/copoly_EP_8mer_ABBAABAA_md413K_1.extxyz
@@ -7287,3 +7362,107 @@ gaff/copoly_VC_VAc_8mer_ABBAABAA_md413K_1.extxyz
 gaff/copoly_VC_VAc_8mer_ABBAABAA_md413K_2.extxyz
 gaff/copoly_VC_VAc_8mer_ABBAABAA_md413K_3.extxyz
 gaff/copoly_VC_VAc_8mer_BAABBABB.extxyz
+gaff/epoxy_DGEBA_01.extxyz
+gaff/epoxy_DGEBA_01_md413K_1.extxyz
+gaff/epoxy_DGEBA_01_md413K_2.extxyz
+gaff/epoxy_DGEBA_01_md413K_3.extxyz
+gaff/epoxy_DGEBA_02.extxyz
+gaff/epoxy_DGEBA_02_md413K_1.extxyz
+gaff/epoxy_DGEBA_02_md413K_2.extxyz
+gaff/epoxy_DGEBA_02_md413K_3.extxyz
+gaff/epoxy_DGEBA_03.extxyz
+gaff/epoxy_DGEBA_03_md413K_1.extxyz
+gaff/epoxy_DGEBA_03_md413K_2.extxyz
+gaff/epoxy_DGEBA_03_md413K_3.extxyz
+gaff/epoxy_DGEBA_02_cut1.extxyz
+gaff/epoxy_DGEBA_01_cut1.extxyz
+gaff/epoxy_DGEBA_04.extxyz
+gaff/epoxy_DGEBA_04_md413K_1.extxyz
+gaff/epoxy_DGEBA_04_md413K_2.extxyz
+gaff/epoxy_DGEBA_04_md413K_3.extxyz
+gaff/epoxy_DGEBA_05.extxyz
+gaff/epoxy_DGEBA_05_md413K_1.extxyz
+gaff/epoxy_DGEBA_05_md413K_2.extxyz
+gaff/epoxy_DGEBA_05_md413K_3.extxyz
+gaff/epoxy_DGEBA_05_cut1.extxyz
+gaff/epoxy_DGEBA_02_cut2.extxyz
+gaff/epoxy_DGEBA_04_cut1.extxyz
+gaff/epoxy_DGEBA_01_cut2.extxyz
+gaff/epoxy_DGEBA_02_cut3.extxyz
+gaff/epoxy_DGEBA_03_cut1.extxyz
+gaff/epoxy_DGEBA_02_cut4.extxyz
+gaff/epoxy_DGEBA_04_cut2.extxyz
+gaff/epoxy_DGEBA_02_cut5.extxyz
+gaff/epoxy_DGEBA_02_cut6.extxyz
+gaff/epoxy_DGEBA_01_cut3.extxyz
+gaff/epoxy_DGEBA_04_cut3.extxyz
+gaff/epoxy_DGEBA_02_cut7.extxyz
+gaff/epoxy_DETA_06.extxyz
+gaff/epoxy_DETA_06_md413K_1.extxyz
+gaff/epoxy_DETA_06_md413K_2.extxyz
+gaff/epoxy_DETA_06_md413K_3.extxyz
+gaff/epoxy_DETA_07.extxyz
+gaff/epoxy_DETA_07_md413K_1.extxyz
+gaff/epoxy_DETA_07_md413K_2.extxyz
+gaff/epoxy_DETA_07_md413K_3.extxyz
+gaff/epoxy_DETA_07_cut1.extxyz
+gaff/epoxy_DETA_07_cut2.extxyz
+gaff/epoxy_DETA_07_cut3.extxyz
+gaff/epoxy_DETA_08.extxyz
+gaff/epoxy_DETA_08_md413K_1.extxyz
+gaff/epoxy_DETA_08_md413K_2.extxyz
+gaff/epoxy_DETA_08_md413K_3.extxyz
+gaff/epoxy_DETA_09.extxyz
+gaff/epoxy_DETA_09_md413K_1.extxyz
+gaff/epoxy_DETA_09_md413K_2.extxyz
+gaff/epoxy_DETA_09_md413K_3.extxyz
+gaff/epoxy_DETA_10.extxyz
+gaff/epoxy_DETA_10_md413K_1.extxyz
+gaff/epoxy_DETA_10_md413K_2.extxyz
+gaff/epoxy_DETA_10_md413K_3.extxyz
+gaff/epoxy_DGEBA_monomer.extxyz
+gaff/epoxy_DGEBA_monomer_md413K_1.extxyz
+gaff/epoxy_DGEBA_monomer_md413K_2.extxyz
+gaff/epoxy_DGEBA_monomer_md413K_3.extxyz
+gaff/epoxy_DETA_monomer.extxyz
+gaff/epoxy_DETA_monomer_md413K_1.extxyz
+gaff/epoxy_DETA_monomer_md413K_2.extxyz
+gaff/epoxy_DETA_monomer_md413K_3.extxyz
+gaff/extra_PLA_5mer_ester_60_60.extxyz
+gaff/extra_PLA_5mer_ester_60_180.extxyz
+gaff/extra_PLA_5mer_ester_60_300.extxyz
+gaff/extra_PLA_5mer_ester_120_60.extxyz
+gaff/extra_PLA_5mer_ester_120_180.extxyz
+gaff/extra_PLA_5mer_ester_120_300.extxyz
+gaff/extra_PLA_5mer_ester_180_60.extxyz
+gaff/extra_PLA_5mer_ester_180_180.extxyz
+gaff/extra_PLA_5mer_ester_240_60.extxyz
+gaff/extra_PLA_5mer_ester_240_180.extxyz
+gaff/extra_PLA_5mer_ester_240_300.extxyz
+gaff/extra_PLA_5mer_ester_300_60.extxyz
+gaff/extra_PLA_5mer_ester_300_180.extxyz
+gaff/extra_PLA_5mer_ester_300_300.extxyz
+gaff/extra_PET_3mer_ester_60_60.extxyz
+gaff/extra_PET_3mer_ester_60_180.extxyz
+gaff/extra_PET_3mer_ester_60_300.extxyz
+gaff/extra_PET_3mer_ester_120_60.extxyz
+gaff/extra_PET_3mer_ester_120_180.extxyz
+gaff/extra_PET_3mer_ester_120_300.extxyz
+gaff/extra_PET_3mer_ester_180_60.extxyz
+gaff/extra_PET_3mer_ester_180_180.extxyz
+gaff/extra_PET_3mer_ester_180_300.extxyz
+gaff/extra_PET_3mer_ester_240_60.extxyz
+gaff/extra_PET_3mer_ester_240_180.extxyz
+gaff/extra_PET_3mer_ester_240_300.extxyz
+gaff/extra_PET_3mer_ester_300_60.extxyz
+gaff/extra_PET_3mer_ester_300_180.extxyz
+gaff/extra_PET_3mer_ester_300_300.extxyz
+gaff/extra_PAM_20mer_md600K_1.extxyz
+gaff/extra_PAM_20mer_md600K_2.extxyz
+gaff/extra_PAM_20mer_md600K_3.extxyz
+gaff/extra_CEL_5mer_OH_60.extxyz
+gaff/extra_CEL_5mer_OH_180.extxyz
+gaff/extra_CEL_5mer_OH_300.extxyz
+gaff/extra_PVA_8mer_OH_60.extxyz
+gaff/extra_PVA_8mer_OH_180.extxyz
+gaff/extra_PVA_8mer_OH_300.extxyz

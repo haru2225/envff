@@ -14,6 +14,12 @@ in two steps:
      structure left out, so that the type does not depend on the conformation or on the molecules around it.  The type and
      charge are those of the most similar row of the same element.  An atom with no bond (an ion) takes the type of the
      reference atom of its element that has no bond either.
+  3. only for a library with [fragments] (a force field whose charges belong to a residue, as the AMBER protein force
+     fields): the molecules are cut into fragments at the bonds between the types of [fragments] cut (the peptide bonds,
+     so that a fragment is a residue), and every atom takes the type and charge of the reference atom whose fragment is the
+     same: the number of atoms of each type at each bond distance, counted from the atom inside its fragment (the atoms
+     across a cut bond counted apart).  This does not depend on the conformation; a fragment in no reference stops the
+     build.
 Every atom must then have bonds that an atom of its type has in the references (else the build stops).  The angles,
 dihedrals and impropers come from the bonds, their parameters from the tables (X = any type; the most specific row wins).
 The bonds of step 1 of a type that no row of [bonds] names (the metals and bridging O of ClayFF, which has no metal-O
@@ -451,18 +457,22 @@ def build_table(lib, out, log=print):
         log(f"  {os.path.basename(r['path'])}: {len(at)} atoms")
     X = np.vstack(X) if X else np.zeros((0, 1), np.float32)
     T, Q, E, L = np.array(T), np.array(Q), np.array(E), np.array(L)
-    keys = np.array([f"{e}|{t}|{q:.6f}" for e, t, q in zip(E, T, Q)])
+    frag = bool(lib.fragments)           # [fragments]: the charges come from the fragments, SOAP gives the type only
+    keys = np.array([f"{e}|{t}" if frag else f"{e}|{t}|{q:.6f}" for e, t, q in zip(E, T, Q)])
     keep = _prune(X, keys, np.array(P)) if len(X) else np.zeros(0, int)
     log(f"  SOAP rows: {len(X)} -> {len(keep)} (pruned at similarity {thr}, or the prune= of a reference, within the same "
-        "element, type and charge)")
+        "element, type" + ("" if frag else " and charge") + ")")
     data = dict(X=X[keep], type=T[keep], q=Q[keep], element=E[keep], label=L[keep], species=np.array(species),
                 soap=json.dumps(dict(params, depth=depth)), iso_element=np.array(list(iso)),
                 iso_type=np.array([v[0] for v in iso.values()]), iso_q=np.array([v[1] for v in iso.values()]),
                 iso_label=np.array([v[2] for v in iso.values()]), library=lib.path,
                 allspecies=np.array(sorted({e for _, at, *_ in refs for e in at.get_chemical_symbols()})),
                 coord=json.dumps(coord), bond_lengths=json.dumps(bl))
+    if frag:
+        data.update(fragment_table(lib, refs, log=log))
     np.savez_compressed(out, **data)
-    log(f"library {lib.name}: {len(bl)} bond lengths, {len(keep)} SOAP rows, {len(iso)} elements without bonds; species {species}")
+    log(f"library {lib.name}: {len(bl)} bond lengths, {len(keep)} SOAP rows"
+        + (f", {len(data['G'])} fragment rows" if frag else "") + f", {len(iso)} elements without bonds; species {species}")
     return out
 
 
@@ -472,6 +482,10 @@ def load_table(path):
     t["soap"] = json.loads(str(t["soap"]))
     t["coord"] = json.loads(str(t["coord"]))
     t["bond_lengths"] = json.loads(str(t["bond_lengths"]))
+    if "gindex" in t:
+        t["gindex"] = json.loads(str(t["gindex"]))
+        t["gcut"] = {frozenset(p) for p in json.loads(str(t["gcut"]))}
+        t["gdepth"] = int(t["gdepth"])
     return t
 
 
@@ -497,6 +511,162 @@ def _nearest(F, el, X, E, block=4000, keys=None):
                 other = np.where(kr[None, :] == kr[a][:, None], -np.inf, S).max(1)
                 s2[b] = np.where(np.isfinite(other), other, np.nan)
     return (j, s, s2) if keys is not None else (j, s)
+
+
+# ------------------------------------------------------------------------------------------------- [fragments]
+FRAGMENT_EXACT = 0.9999              # the fragment of the atom is that of a reference atom (the same counts)
+RING = 8                             # a bond in a ring of up to RING + 1 atoms is never cut
+
+
+def cut_pairs(lib):
+    """[fragments] cut = T1 T2 [T3 T4 ...] -> the set of the pairs of types whose bonds cut the molecules"""
+    tok = lib.fragments.get("cut", "").split()
+    if not tok or len(tok) % 2:
+        raise ValueError(f"{lib.path}: [fragments] cut takes pairs of types, got {lib.fragments.get('cut')!r}")
+    bad = sorted(set(tok) - set(lib.types))
+    if bad:
+        raise ValueError(f"{lib.path}: [fragments] cut names types that are not in [types]: {bad}")
+    return {frozenset((tok[i], tok[i + 1])) for i in range(0, len(tok), 2)}
+
+
+def _side(nb, el, a, b):
+    """the heavy atoms within RING bonds of a on its side of the bond a-b; None when the bond is in a ring of up to RING + 1
+    atoms"""
+    seen = {a}
+    front = [a]
+    heavy = int(el[a] != "H")
+    for _ in range(RING):
+        nxt = []
+        for x in front:
+            for y, _ in nb[x]:
+                if x == a and y == b:
+                    continue
+                if y == b:
+                    return None
+                if y not in seen:
+                    seen.add(y)
+                    nxt.append(y)
+                    heavy += el[y] != "H"
+        front = nxt
+    return heavy
+
+
+def cut_bonds(nb, el, types, pairs):
+    """the bonds (both directions) between the types of a cut pair, both sides keeping >= 2 heavy atoms (the side chain
+    amide C-N of Asn and Gln is not cut), not in a small ring"""
+    cut = set()
+    for a in range(len(nb)):
+        for b, _ in nb[a]:
+            if a < b and frozenset((types[a], types[b])) in pairs:
+                sa, sb = _side(nb, el, a, b), _side(nb, el, b, a)
+                if sa is not None and sb is not None and sa >= 2 and sb >= 2:
+                    cut.add((a, b))
+                    cut.add((b, a))
+    return cut
+
+
+def fragment_rows(nb, types, cut, tindex, depth, centers):
+    """the number of atoms of each type at each bond distance <= depth inside the fragment of each centre, the atoms across
+    a cut bond counted apart and not walked through (sparse: rows, cols)"""
+    rows, cols = [], []
+    w = depth + 1
+    for r, c in enumerate(centers):
+        c = int(c)
+        dist = {c: 0}
+        rows.append(r)
+        cols.append((2 * tindex[types[c]]) * w)
+        front = [c]
+        for d in range(1, depth + 1):
+            nxt = []
+            for a in front:
+                for b, _ in nb[a]:
+                    if b in dist:
+                        continue
+                    dist[b] = d
+                    stub = (a, b) in cut
+                    rows.append(r)
+                    cols.append((2 * tindex[types[b]] + stub) * w + d)
+                    if not stub:
+                        nxt.append(b)
+            front = nxt
+    return np.array(rows, int), np.array(cols, int)
+
+
+def _dense(rows, cols, n, ncol):
+    X = np.zeros((n, ncol), np.float32)
+    np.add.at(X, (rows, cols), 1.0)
+    return X / np.linalg.norm(X, axis=1, keepdims=True)
+
+
+def fragment_table(lib, refs, log=print):
+    """the fragment rows of every bonded reference atom (refs: (r, at, types, charges, labels, nb)).  Identical rows of the
+    same element, type and charge are kept once.  Atoms that the bonds cannot tell apart but that have two charges (the
+    CD1 / CD2 of the N-terminal Leu of ff14SB, -0.4106 / -0.4104) take the mean (the residue keeps its charge)"""
+    depth = int(lib.fragments.get("depth", 12))
+    pairs = cut_pairs(lib)
+    tindex = {t: k for k, t in enumerate(sorted(lib.types))}
+    ncol = 2 * len(tindex) * (depth + 1)
+    G, GT, GQ, GE, GL = [], [], [], [], []
+    for r, at, t, q, lab, nb in refs:
+        el = np.array(at.get_chemical_symbols())
+        cen = np.nonzero([len(x) > 0 for x in nb])[0]
+        if not len(cen):
+            continue
+        rr, cc = fragment_rows(nb, list(t), cut_bonds(nb, el, list(t), pairs), tindex, depth, cen)
+        G.append(_dense(rr, cc, len(cen), ncol))
+        GT += list(t[cen]); GQ += list(q[cen]); GE += list(el[cen]); GL += list(lab[cen])
+    G = np.vstack(G)
+    GT, GQ, GE, GL = np.array(GT), np.array(GQ, float), np.array(GE), np.array(GL)
+    sig = [np.round(g, 5).tobytes() for g in G]
+    first, seen, groups = [], set(), collections.defaultdict(list)
+    for i in range(len(G)):
+        k = (sig[i], GE[i], GT[i], round(float(GQ[i]), 6))
+        if k in seen:
+            continue
+        seen.add(k)
+        first.append(i)
+        groups[(sig[i], GE[i])].append(i)
+    keep = []
+    for key, idx in groups.items():
+        if len(idx) == 1:
+            keep.append(idx[0])
+            continue
+        if len({GT[i] for i in idx}) == 1:
+            GQ[idx] = np.mean(GQ[idx])
+            log(f"  equivalent atoms, mean charge {GQ[idx[0]]:+.6f}: " + ", ".join(str(GL[i]) for i in idx))
+        else:
+            log("  WARNING the same fragment has two types (the first is used): "
+                + ", ".join(f"{GL[i]} {GT[i]}" for i in idx))
+        keep.append(idx[0])
+    keep = np.array(sorted(keep))
+    log(f"  fragment rows: {len(G)} -> {len(keep)} (cut at {' '.join('-'.join(sorted(p)) for p in sorted(pairs, key=sorted))}, "
+        f"depth {depth})")
+    return dict(G=G[keep], gtype=GT[keep], gq=GQ[keep], gelement=GE[keep], glabel=GL[keep], gindex=json.dumps(tindex),
+                gdepth=depth, gcut=json.dumps(sorted(sorted(p) for p in pairs)))
+
+
+def assign_fragments(table, el, nb, cen, res):
+    """[fragments]: every bonded atom takes the type and charge of the reference atom with the most similar fragment, from
+    the types of SOAP and then once more from the types this gives (SOAP may confuse a few types).  Changes res in place
+    (source 'fragment', sim_fragment)"""
+    tindex = table["gindex"]
+    ncol = 2 * len(tindex) * (table["gdepth"] + 1)
+    types, q = res["type"], res["q"]
+    for _ in range(2):
+        ok = np.array([types[i] in tindex for i in cen], bool)
+        cc = cen[ok]
+        if not len(cc):
+            return
+        tt = [x if x in tindex else next(iter(tindex)) for x in types]
+        rr, kk = fragment_rows(nb, tt, cut_bonds(nb, el, tt, table["gcut"]), tindex, table["gdepth"], cc)
+        j, s = _nearest(_dense(rr, kk, len(cc), ncol), el[cc], table["G"], table["gelement"])
+        good = j >= 0
+        c = cc[good]
+        types[c] = table["gtype"][j[good]]
+        q[c] = table["gq"][j[good]]
+        res["sim_fragment"][c] = s[good]
+        res["label"][c] = table["glabel"][j[good]]
+        res["source"][c] = "fragment"
 
 
 # ------------------------------------------------------------------------------------------------- typing
@@ -543,7 +713,8 @@ def assign(lib, table, at, nb, log=print):
     if len(cen):
         p = table["soap"]
         F = soap_rows(at, nb, species, p, int(p["depth"]), cen)
-        keys = np.unique([f"{t}|{x:.6f}" for t, x in zip(table["type"], table["q"])], return_inverse=True)[1]
+        frag = "G" in table
+        keys = np.unique([t if frag else f"{t}|{x:.6f}" for t, x in zip(table["type"], table["q"])], return_inverse=True)[1]
         j, s, s2 = _nearest(F, el[cen], table["X"], table["element"], keys=keys.ravel())
         ok = j >= 0
         c = cen[ok]
@@ -553,7 +724,13 @@ def assign(lib, table, at, nb, log=print):
         margin[c] = s[ok] - s2[ok]
         label[c] = table["label"][j[ok]]
         source[c] = "soap"
-    return dict(type=types, q=q, sim1=sim1, margin=margin, label=label, source=source)
+    res = dict(type=types, q=q, sim1=sim1, margin=margin, label=label, source=source)
+    if "G" in table:
+        # [fragments]: the type and charge of the reference atom with the same fragment
+        res["sim_fragment"] = np.full(n, np.nan)
+        if len(cen):
+            assign_fragments(table, el, nb, cen, res)
+    return res
 
 
 # ------------------------------------------------------------------------------------------------- topology and parameters

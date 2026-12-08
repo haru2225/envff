@@ -1,6 +1,6 @@
 {
  "increments": {
-  "0": 22
+  "0": 47
  },
  "molecules": {
   "PE_5mer": {
@@ -506,40 +506,304 @@
    "max": 0.0692,
    "max_atom": "hc 44",
    "rms_heavy": 0.0397
+  },
+  "PAA_5mer": {
+   "role": "fit",
+   "atoms": 47,
+   "rms": 0.0431,
+   "max": 0.1123,
+   "max_atom": "c3 7",
+   "rms_heavy": 0.0502
+  },
+  "PAM_5mer": {
+   "role": "fit",
+   "atoms": 52,
+   "rms": 0.0489,
+   "max": 0.1336,
+   "max_atom": "o 15",
+   "rms_heavy": 0.0656
+  },
+  "PEEK_2mer": {
+   "role": "fit",
+   "atoms": 77,
+   "rms": 0.0509,
+   "max": 0.1614,
+   "max_atom": "ca 40",
+   "rms_heavy": 0.0636
+  },
+  "PAM_6mer": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.0489,
+   "max": 0.1436,
+   "max_atom": "o 5",
+   "rms_heavy": 0.0654
+  },
+  "PAA_6mer": {
+   "role": "fit",
+   "atoms": 56,
+   "rms": 0.0423,
+   "max": 0.0993,
+   "max_atom": "c3 2",
+   "rms_heavy": 0.0479
+  },
+  "PVP_5mer": {
+   "role": "fit",
+   "atoms": 87,
+   "rms": 0.0337,
+   "max": 0.137,
+   "max_atom": "o 24",
+   "rms_heavy": 0.0463
+  },
+  "PVP_6mer": {
+   "role": "fit",
+   "atoms": 104,
+   "rms": 0.0361,
+   "max": 0.15,
+   "max_atom": "o 40",
+   "rms_heavy": 0.0503
+  },
+  "PU_2mer": {
+   "role": "fit",
+   "atoms": 99,
+   "rms": 0.0308,
+   "max": 0.0711,
+   "max_atom": "os 52",
+   "rms_heavy": 0.0382
+  },
+  "PEEK_3mer": {
+   "role": "fit",
+   "atoms": 111,
+   "rms": 0.0509,
+   "max": 0.1614,
+   "max_atom": "ca 62",
+   "rms_heavy": 0.0628
+  },
+  "CEL_3mer": {
+   "role": "fit",
+   "atoms": 69,
+   "rms": 0.0182,
+   "max": 0.0429,
+   "max_atom": "h2 39",
+   "rms_heavy": 0.0179
+  },
+  "CHI_3mer": {
+   "role": "fit",
+   "atoms": 72,
+   "rms": 0.0164,
+   "max": 0.0479,
+   "max_atom": "os 9",
+   "rms_heavy": 0.0206
+  },
+  "CEL_4mer": {
+   "role": "fit",
+   "atoms": 90,
+   "rms": 0.0199,
+   "max": 0.0518,
+   "max_atom": "c6 37",
+   "rms_heavy": 0.021
+  },
+  "CHI_4mer": {
+   "role": "fit",
+   "atoms": 94,
+   "rms": 0.0154,
+   "max": 0.0479,
+   "max_atom": "os 23",
+   "rms_heavy": 0.0187
+  },
+  "PU_3mer": {
+   "role": "fit",
+   "atoms": 144,
+   "rms": 0.0307,
+   "max": 0.0711,
+   "max_atom": "os 77",
+   "rms_heavy": 0.0378
+  },
+  "PAM_7mer": {
+   "role": "check",
+   "atoms": 72,
+   "rms": 0.048,
+   "max": 0.1366,
+   "max_atom": "o 20",
+   "rms_heavy": 0.0638
+  },
+  "PAA_7mer": {
+   "role": "check",
+   "atoms": 65,
+   "rms": 0.0434,
+   "max": 0.1003,
+   "max_atom": "c3 12",
+   "rms_heavy": 0.0491
+  },
+  "PVP_7mer": {
+   "role": "check",
+   "atoms": 121,
+   "rms": 0.0355,
+   "max": 0.155,
+   "max_atom": "o 8",
+   "rms_heavy": 0.049
+  },
+  "PA6_7mer": {
+   "role": "check",
+   "atoms": 145,
+   "rms": 0.029,
+   "max": 0.1206,
+   "max_atom": "o 35",
+   "rms_heavy": 0.042
+  },
+  "PEEK_4mer": {
+   "role": "check",
+   "atoms": 145,
+   "rms": 0.051,
+   "max": 0.1614,
+   "max_atom": "ca 84",
+   "rms_heavy": 0.0626
+  },
+  "PU_4mer": {
+   "role": "check",
+   "atoms": 189,
+   "rms": 0.0299,
+   "max": 0.0755,
+   "max_atom": "o 79",
+   "rms_heavy": 0.0366
+  },
+  "CEL_5mer": {
+   "role": "check",
+   "atoms": 111,
+   "rms": 0.0214,
+   "max": 0.0601,
+   "max_atom": "os 2",
+   "rms_heavy": 0.0229
+  },
+  "PC_5mer": {
+   "role": "check",
+   "atoms": 174,
+   "rms": 0.0267,
+   "max": 0.0824,
+   "max_atom": "os 40",
+   "rms_heavy": 0.0333
+  },
+  "CHI_5mer": {
+   "role": "check",
+   "atoms": 116,
+   "rms": 0.0166,
+   "max": 0.0479,
+   "max_atom": "os 9",
+   "rms_heavy": 0.0202
+  },
+  "PIM_2mer": {
+   "role": "fit",
+   "atoms": 83,
+   "rms": 0.0438,
+   "max": 0.1243,
+   "max_atom": "ca 35",
+   "rms_heavy": 0.0484
+  },
+  "PIM_3mer": {
+   "role": "fit",
+   "atoms": 122,
+   "rms": 0.0441,
+   "max": 0.1243,
+   "max_atom": "ca 35",
+   "rms_heavy": 0.0482
+  },
+  "EPX_DETA": {
+   "role": "fit",
+   "atoms": 20,
+   "rms": 0.0167,
+   "max": 0.0231,
+   "max_atom": "c3 2",
+   "rms_heavy": 0.0195
+  },
+  "EPX_DETA_t1": {
+   "role": "fit",
+   "atoms": 41,
+   "rms": 0.0215,
+   "max": 0.0529,
+   "max_atom": "c3 11",
+   "rms_heavy": 0.0289
+  },
+  "EPX_DETA_m1": {
+   "role": "fit",
+   "atoms": 41,
+   "rms": 0.0221,
+   "max": 0.0509,
+   "max_atom": "c3 8",
+   "rms_heavy": 0.0314
+  },
+  "EPX_DETA_t2": {
+   "role": "fit",
+   "atoms": 62,
+   "rms": 0.0225,
+   "max": 0.0484,
+   "max_atom": "c3 11",
+   "rms_heavy": 0.0304
+  },
+  "EPX_DGEBA": {
+   "role": "fit",
+   "atoms": 49,
+   "rms": 0.029,
+   "max": 0.0603,
+   "max_atom": "ca 4",
+   "rms_heavy": 0.0393
+  },
+  "EPX_DGEBA_NMe2": {
+   "role": "fit",
+   "atoms": 69,
+   "rms": 0.0283,
+   "max": 0.0613,
+   "max_atom": "ca 4",
+   "rms_heavy": 0.04
+  },
+  "EPX_DGEBA_DETA": {
+   "role": "check",
+   "atoms": 69,
+   "rms": 0.0261,
+   "max": 0.0623,
+   "max_atom": "ca 4",
+   "rms_heavy": 0.0366
+  },
+  "EPX_DETA_3": {
+   "role": "check",
+   "atoms": 83,
+   "rms": 0.0236,
+   "max": 0.0524,
+   "max_atom": "c3 22",
+   "rms_heavy": 0.0322
   }
  },
  "fit": {
-  "atoms": 2721,
-  "rms": 0.0278,
-  "max": 0.1386
+  "atoms": 4372,
+  "rms": 0.0309,
+  "max": 0.1614
  },
  "check": {
-  "atoms": 1530,
-  "rms": 0.0275,
-  "max": 0.0944
+  "atoms": 2820,
+  "rms": 0.0301,
+  "max": 0.1614
  },
  "other_labels": {
   "depth 1": {
    "fit": {
-    "rms": 0.0139,
-    "max": 0.0621
+    "rms": 0.0142,
+    "max": 0.074
    },
    "check": {
-    "rms": 0.0143,
-    "max": 0.0465
+    "rms": 0.015,
+    "max": 0.072
    },
-   "increments": 107
+   "increments": 200
   },
   "depth 2": {
    "fit": {
-    "rms": 0.0042,
-    "max": 0.0404
+    "rms": 0.006,
+    "max": 0.0575
    },
    "check": {
-    "rms": 0.0057,
-    "max": 0.0476
+    "rms": 0.0083,
+    "max": 0.0575
    },
-   "increments": 246
+   "increments": 442
   }
  }
 }

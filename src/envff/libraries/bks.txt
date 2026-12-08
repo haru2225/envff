@@ -1,0 +1,36 @@
+# bks: written by examples/oxides/make_libraries.py from the parameters of the papers (eV x 23.060548 = kcal/mol)
+# BKS for SiO2: Buckingham Si-O and O-O, no Si-Si term, charges Si +2.4 and O -1.2.  The 30-6 term of Saika-Voivod et al. (mie/cut 30 6: E = 4 e [(s/r)^30 - (s/r)^6], its epsilon = 4 e / 1.869186) keeps the
+# atoms out of the r^-6 divergence; the short-range terms are cut and shifted at 10 A.
+# Every atom is typed by its element: the references have no bonds and [bond_lengths] is empty.
+
+[library]
+name      = bks
+reference = B. W. H. van Beest, G. J. Kramer, R. A. van Santen, Phys. Rev. Lett. 64, 1955 (1990); the 30-6 wall of I. Saika-Voivod, F. Sciortino, T. Grande, P. H. Poole, Phys. Rev. E 70, 061507 (2004); the short-range terms cut at 10 A as in that paper
+
+[soap]
+# the charges are partial: an atom alone is a 'molecule' whose charge is not a whole number, so that check is off
+charge_tolerance = 0.5
+
+[lammps]
+pair_style   = hybrid/overlay coul/long 10.0 buck 10.0 mie/cut 10.0
+pair_modify  = shift yes
+kspace_style = pppm 1.0e-5
+timestep     = 1.0
+
+[types]
+# type element mass epsilon sigma  (epsilon and sigma are not used: the pairs are those of [pairs])
+O   O   15.9990  0 0     # charge -1.2
+Si  Si  28.0850  0 0     # charge +2.4
+
+[pairs]
+# t1 t2 [substyle] coefficients as LAMMPS takes them (kcal/mol, A); * = every type
+*  *   coul/long
+Si O   buck     415176.5071 0.2052048149 3079.461765
+O  O   buck     32025.86643 0.3623188406 4035.5959
+Si O   mie/cut  0.1528801968 1.313635 30 6
+O  O   mie/cut  0.05186813952 1.779239 30 6
+
+[references]
+bks/quartz.extxyz
+bks/cristobalite.extxyz
+bks/glass.extxyz

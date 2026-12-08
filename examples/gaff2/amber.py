@@ -180,16 +180,23 @@ def bci_charges(types, bonds, table=None, count=None):
     return np.round(q, 6)
 
 
-def fit_bci(data, decimals=6):
+def fit_bci(data, decimals=6, fixed=None):
     """the increments {depth: {key: b}} fitted by least squares, for each depth of labels on its own, to the charges of the
     molecules data = [(types, bonds, charges)]: the least-norm solution (a ring of increments that adds nothing to any
-    charge is left at zero), rounded"""
+    charge is left at zero), rounded.  fixed {depth: {key: b}}: increments that are kept as they are (their part of the
+    charges is taken out first); the result holds them and the new ones"""
     out = {}
     for depth in DEPTHS:
+        hold = (fixed or {}).get(depth, {})
         keys, rows, cols, vals, y = {}, [], [], [], []
         off = 0
         for types, bonds, q in data:
+            q = np.array(q, dtype=float)
             for i, j, key, s in bci_terms(types, bonds, depth):
+                if key in hold:
+                    q[i] -= s * hold[key]
+                    q[j] += s * hold[key]
+                    continue
                 c = keys.setdefault(key, len(keys))
                 rows += [off + i, off + j]
                 cols += [c, c]
@@ -198,8 +205,8 @@ def fit_bci(data, decimals=6):
             off += len(types)
         A = np.zeros((off, len(keys)))
         np.add.at(A, (rows, cols), vals)
-        b, *_ = np.linalg.lstsq(A, np.array(y), rcond=None)
-        out[depth] = {k: round(float(b[c]), decimals) for k, c in keys.items()}
+        b, *_ = np.linalg.lstsq(A, np.array(y), rcond=None) if keys else (np.zeros(0),)
+        out[depth] = {**hold, **{k: round(float(b[c]), decimals) for k, c in keys.items()}}
     return out
 
 
@@ -324,7 +331,8 @@ def tleap_extra(s, frcmods=()):
 
 def system(s, box=None, cutoff=1.2, pme_tol=1e-6, dispersion=False):
     """the OpenMM System of a ParmEd structure of tleap: no cutoff in vacuum, PME and an LJ cutoff (nm) with a box (no
-    switching; the dispersion correction as given); flexible bonds.  The torsions with K = 0 add nothing; they are left out
+    switching; the dispersion correction as given; the bonded terms by the minimum image, for the bonds of a network
+    through the boundary); flexible bonds.  The torsions with K = 0 add nothing; they are left out
     (OpenMM's force of a torsion is NaN when three of its atoms are on a line, as in a nitrile)"""
     import openmm as mm
     from openmm import app, unit
@@ -337,6 +345,9 @@ def system(s, box=None, cutoff=1.2, pme_tol=1e-6, dispersion=False):
             if isinstance(f, mm.NonbondedForce):
                 f.setUseDispersionCorrection(dispersion)
                 f.setUseSwitchingFunction(False)
+                f.setExceptionsUsePeriodicBoundaryConditions(True)
+            elif isinstance(f, (mm.HarmonicBondForce, mm.HarmonicAngleForce, mm.PeriodicTorsionForce)):
+                f.setUsesPeriodicBoundaryConditions(True)          # a network has bonds through the boundary
     for k, f in enumerate(sysm.getForces()):
         if isinstance(f, mm.PeriodicTorsionForce):
             g = mm.PeriodicTorsionForce()

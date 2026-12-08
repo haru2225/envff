@@ -6,10 +6,13 @@ fitted to them (amber.py) that give every chain its charges.
     python make_charges.py --ff=gaff                    -> gaff/types.json, gaff/bci.json, gaff/results/charges.json
 
 For every polymer of polymers.POLYMERS three oligomers are built (Open Babel) and given AM1-BCC charges by antechamber (AM1
-geometry optimisation by sqm, then the charges): two to fit the increments (n and n + 1 repeat units, n = 5, or 3 for PET and
-PC), and a longer one (n + 2) to check them.  Two short random copolymers are checked too.  The AM1-BCC charges are kept
-in am1bcc.json (a molecule that is there is not computed again: sqm takes about a minute for 80 atoms).  The increments
-are fitted to the charges of all the fit oligomers at once, so that a bond has one increment in every polymer.
+geometry optimisation by sqm, then the charges): two to fit the increments (n and n + 1 repeat units, n = 5; 3 for PET, PC,
+cellulose and chitosan; 2 for PEEK, PIM and PU), and a longer one (n + 2) to check them.  Two short random copolymers are
+checked too.  The AM1-BCC charges are kept in am1bcc.json (a molecule that is there is not computed again: sqm takes about
+a minute for 80 atoms).  The increments are fitted in two steps, so that a bond has one increment in every polymer and the
+charges of envff 2.1.0 stay as they were: first those of the 21 polymers of 2.1.0 (polymers.V210), to all their fit
+oligomers at once; then, with these held fixed, the increments of the new pairs of types, to the fit oligomers of the
+polymers added in 2.2.0 and to the monomers and adducts of the epoxy network (epoxy.MODELS).
 For GAFF (--ff=gaff) the AM1-BCC charges of am1bcc.json are used as they are (they do not depend on the GAFF types:
 antechamber gives the atoms their own AM1-BCC types for the bond charge corrections), the same oligomers are typed again
 with antechamber -at gaff (gaff/types.json), and the increments are fitted to the labels of these types."""
@@ -25,7 +28,10 @@ import polymers as P
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 AM1 = os.path.join(HERE, "am1bcc.json")
-N = {p: 3 if p in ("PET", "PC") else 5 for p in P.POLYMERS}
+N = {p: 3 if p in ("PET", "PC", "CEL", "CHI") else 2 if p in ("PEEK", "PIM", "PU") else 5 for p in P.POLYMERS}
+# no longer oligomer to check: the AM1-BCC of the polyimide 4-mer (161 atoms) did not finish (antechamber still ran after
+# sqm, after 35 h of CPU, on the bond types of its large conjugated system)
+NO_CHECK = {"PIM"}
 COPOLYMERS = {"copoly_EP_6": ["PE", "PP", "PP", "PE", "PP", "PE"], "copoly_MMA_MA_5": ["PMMA", "PMA", "PMA", "PMMA", "PMA"]}
 
 
@@ -36,9 +42,12 @@ def molecules():
         n = N[p]
         out[f"{p}_{n}mer"] = ("fit", P.chain_smiles(p, n, seed=1))
         out[f"{p}_{n + 1}mer"] = ("fit", P.chain_smiles(p, n + 1, seed=2))
-        out[f"{p}_{n + 2}mer"] = ("check", P.chain_smiles(p, n + 2, seed=3))
+        if p not in NO_CHECK:
+            out[f"{p}_{n + 2}mer"] = ("check", P.chain_smiles(p, n + 2, seed=3))
     for k, (name, units) in enumerate(COPOLYMERS.items()):
         out[name] = ("check", P.chain_smiles(None, len(units), seed=40 + k, units=units))
+    import epoxy                                          # the DGEBA-DETA network: monomers and adducts (epoxy.MODELS)
+    out.update(epoxy.MODELS)
     return out
 
 
@@ -89,7 +98,9 @@ if __name__ == "__main__":
     if left:
         print("not computed yet:", " ".join(left))
         assert not any(todo[n][0] == "fit" for n in left), "the fit needs every fit oligomer"
-    table = amber.fit_bci([data[n] for n in data if todo[n][0] == "fit"])
+    old = {n for n in data if todo[n][0] == "fit" and n.rsplit("_", 1)[0] in P.V210}
+    table = amber.fit_bci([data[n] for n in sorted(old)])                         # the increments of 2.1.0
+    table = amber.fit_bci([data[n] for n in sorted(data) if todo[n][0] == "fit" and n not in old], fixed=table)
     json.dump(dict(comment="bond charge increments (e) fitted to the AM1-BCC charges of am1bcc.json (role fit): the charge of "
                            "an atom is the sum of the increments of its bonds, + for the first label of the key, - for the "
                            "second; the key: the types of the two atoms (amber.bci_charges)",

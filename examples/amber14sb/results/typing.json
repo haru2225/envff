@@ -1,0 +1,267 @@
+{
+ "library": "amber14sb (79 references)",
+ "table_seconds": 0.0,
+ "structures": {
+  "1CRN": {
+   "atoms": 642,
+   "residues": 46,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 21,
+   "min_similarity_soap": 0.9703,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 642
+   },
+   "terms": {
+    "bonds": 652,
+    "angles": 1183,
+    "dihedrals": 2164,
+    "impropers": 125
+   },
+   "seconds": 1.89
+  },
+  "1L2Y": {
+   "atoms": 304,
+   "residues": 20,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 26,
+   "min_similarity_soap": 0.9721,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 1.0,
+   "sources": {
+    "fragment": 304
+   },
+   "terms": {
+    "bonds": 310,
+    "angles": 565,
+    "dihedrals": 956,
+    "impropers": 61
+   },
+   "seconds": 0.29
+  },
+  "1UBQ": {
+   "atoms": 1231,
+   "residues": 76,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 28,
+   "min_similarity_soap": 0.9751,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 1231
+   },
+   "terms": {
+    "bonds": 1237,
+    "angles": 2257,
+    "dihedrals": 4044,
+    "impropers": 216
+   },
+   "seconds": 0.81
+  },
+  "1UBQ_1-5": {
+   "atoms": 92,
+   "residues": 5,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 16,
+   "min_similarity_soap": 0.9872,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 92
+   },
+   "terms": {
+    "bonds": 92,
+    "angles": 166,
+    "dihedrals": 289,
+    "impropers": 17
+   },
+   "seconds": 0.16
+  },
+  "1UBQ_30-36": {
+   "atoms": 114,
+   "residues": 7,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 15,
+   "min_similarity_soap": 0.9887,
+   "min_similarity_fragment": 1.0,
+   "net_charge": -1.0,
+   "sources": {
+    "fragment": 114
+   },
+   "terms": {
+    "bonds": 113,
+    "angles": 207,
+    "dihedrals": 356,
+    "impropers": 17
+   },
+   "seconds": 0.17
+  },
+  "1UBQ_70-76": {
+   "atoms": 119,
+   "residues": 7,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 16,
+   "min_similarity_soap": 0.9751,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 2.0,
+   "sources": {
+    "fragment": 119
+   },
+   "terms": {
+    "bonds": 118,
+    "angles": 213,
+    "dihedrals": 322,
+    "impropers": 21
+   },
+   "seconds": 0.18
+  },
+  "1UBQ_ACE_10-15_NME": {
+   "atoms": 107,
+   "residues": 8,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 15,
+   "min_similarity_soap": 0.9843,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 1.0,
+   "sources": {
+    "fragment": 107
+   },
+   "terms": {
+    "bonds": 106,
+    "angles": 194,
+    "dihedrals": 344,
+    "impropers": 14
+   },
+   "seconds": 0.17
+  },
+  "1UBQ_ACE_50-55_NME": {
+   "atoms": 103,
+   "residues": 8,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 17,
+   "min_similarity_soap": 0.987,
+   "min_similarity_fragment": 1.0,
+   "net_charge": -1.0,
+   "sources": {
+    "fragment": 103
+   },
+   "terms": {
+    "bonds": 102,
+    "angles": 181,
+    "dihedrals": 293,
+    "impropers": 20
+   },
+   "seconds": 0.16
+  },
+  "1UBQ_md300K_10ps": {
+   "atoms": 1231,
+   "residues": 76,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 28,
+   "min_similarity_soap": 0.9793,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 1231
+   },
+   "terms": {
+    "bonds": 1237,
+    "angles": 2257,
+    "dihedrals": 4044,
+    "impropers": 216
+   },
+   "seconds": 0.85
+  },
+  "1UBQ_md300K_15ps": {
+   "atoms": 1231,
+   "residues": 76,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 28,
+   "min_similarity_soap": 0.9804,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 1231
+   },
+   "terms": {
+    "bonds": 1237,
+    "angles": 2257,
+    "dihedrals": 4044,
+    "impropers": 216
+   },
+   "seconds": 0.78
+  },
+  "1UBQ_md300K_5ps": {
+   "atoms": 1231,
+   "residues": 76,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 28,
+   "min_similarity_soap": 0.9782,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 1231
+   },
+   "terms": {
+    "bonds": 1237,
+    "angles": 2257,
+    "dihedrals": 4044,
+    "impropers": 216
+   },
+   "seconds": 0.91
+  },
+  "1UBQ_water": {
+   "atoms": 17177,
+   "residues": 5410,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 32,
+   "min_similarity_soap": 0.9743,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 0.0,
+   "sources": {
+    "fragment": 17149,
+    "ion": 28
+   },
+   "terms": {
+    "bonds": 11849,
+    "angles": 7563,
+    "dihedrals": 4044,
+    "impropers": 216
+   },
+   "seconds": 3.92
+  },
+  "5PTI": {
+   "atoms": 892,
+   "residues": 58,
+   "wrong_type": 0,
+   "wrong_charge": 0,
+   "types": 21,
+   "min_similarity_soap": 0.9407,
+   "min_similarity_fragment": 1.0,
+   "net_charge": 6.0,
+   "sources": {
+    "fragment": 892
+   },
+   "terms": {
+    "bonds": 906,
+    "angles": 1626,
+    "dihedrals": 2769,
+    "impropers": 199
+   },
+   "seconds": 0.71
+  }
+ }
+}

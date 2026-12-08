@@ -1,0 +1,1079 @@
+{
+ "forces": {
+  "bks": {
+   "quartz": {
+    "atoms": 243,
+    "rms_force_eV_A": 8.4163,
+    "max_force_difference_eV_A": 2.72e-07,
+    "rms_force_difference_eV_A": 8.56e-08,
+    "energy_eV": -4599.4419,
+    "energy_difference_eV": -7.55e-05
+   },
+   "stishovite": {
+    "atoms": 270,
+    "rms_force_eV_A": 7.4355,
+    "max_force_difference_eV_A": 2.32e-07,
+    "rms_force_difference_eV_A": 5.68e-08,
+    "energy_eV": -5114.5298,
+    "energy_difference_eV": -8.08e-05
+   },
+   "glass": {
+    "atoms": 900,
+    "rms_force_eV_A": 1.6544,
+    "max_force_difference_eV_A": 2e-07,
+    "rms_force_difference_eV_A": 5.72e-08,
+    "energy_eV": -17334.3599,
+    "energy_difference_eV": -0.00028
+   }
+  },
+  "pedone": {
+   "forsterite": {
+    "atoms": 504,
+    "rms_force_eV_A": 4.5463,
+    "max_force_difference_eV_A": 2.58e-07,
+    "rms_force_difference_eV_A": 6.6e-08,
+    "energy_eV": -6075.6956,
+    "energy_difference_eV": -0.000103
+   },
+   "albite": {
+    "atoms": 208,
+    "rms_force_eV_A": 6.7075,
+    "max_force_difference_eV_A": 2.54e-07,
+    "rms_force_difference_eV_A": 7.15e-08,
+    "energy_eV": -3139.1552,
+    "energy_difference_eV": -5.37e-05
+   },
+   "glass": {
+    "atoms": 1008,
+    "rms_force_eV_A": 1.2073,
+    "max_force_difference_eV_A": 1.91e-07,
+    "rms_force_difference_eV_A": 5.51e-08,
+    "energy_eV": -13197.8455,
+    "energy_difference_eV": -0.000224
+   }
+  },
+  "matsui_akaogi": {
+   "rutile": {
+    "atoms": 324,
+    "rms_force_eV_A": 6.3142,
+    "max_force_difference_eV_A": 1e-07,
+    "rms_force_difference_eV_A": 2.93e-08,
+    "energy_eV": -4183.3931,
+    "energy_difference_eV": -7.33e-05
+   },
+   "brookite": {
+    "atoms": 432,
+    "rms_force_eV_A": 6.7005,
+    "max_force_difference_eV_A": 1.08e-07,
+    "rms_force_difference_eV_A": 3.3e-08,
+    "energy_eV": -5541.074,
+    "energy_difference_eV": -9.76e-05
+   }
+  }
+ },
+ "crystals": {
+  "matsui_akaogi": {
+   "rutile": {
+    "source": "Materials Project mp-2657",
+    "atoms": 768,
+    "reps": [
+     4,
+     4,
+     4
+    ],
+    "density_mp": 4.2362,
+    "density_0K": 4.364,
+    "cell_0K": [
+     5.4096,
+     5.4077,
+     5.4061,
+     112.3023,
+     108.053,
+     108.0684
+    ],
+    "density_T": 4.3111,
+    "density_T_sd": 0.0194,
+    "temperature": 708.7,
+    "cell_T": [
+     5.4303,
+     5.4299,
+     5.4301,
+     112.194,
+     108.1323,
+     108.1176
+    ],
+    "conditions": "700 K, 0.75 GPa",
+    "reinhardt_2019": {
+     "density": 4.312,
+     "a": 4.507,
+     "b": 4.507,
+     "c": 3.028
+    }
+   },
+   "anatase": {
+    "source": "Materials Project mp-390",
+    "atoms": 600,
+    "reps": [
+     5,
+     5,
+     4
+    ],
+    "density_mp": 3.8561,
+    "density_0K": 3.8914,
+    "cell_0K": [
+     3.7671,
+     3.7671,
+     5.4921,
+     110.0544,
+     110.0544,
+     90.0001
+    ],
+    "density_T": 3.8518,
+    "density_T_sd": 0.0144,
+    "temperature": 706.4,
+    "cell_T": [
+     3.7767,
+     3.7769,
+     5.5171,
+     110.0123,
+     110.019,
+     89.9897
+    ],
+    "conditions": "700 K, 0.75 GPa",
+    "reinhardt_2019": {
+     "density": 3.851,
+     "a": 3.777,
+     "b": 3.777,
+     "c": 9.653
+    }
+   },
+   "brookite": {
+    "source": "Materials Project mp-1840",
+    "atoms": 576,
+    "reps": [
+     4,
+     3,
+     2
+    ],
+    "density_mp": 4.1051,
+    "density_0K": 4.1824,
+    "cell_0K": [
+     5.1658,
+     5.3826,
+     9.123,
+     90.0004,
+     90.0002,
+     90.0
+    ],
+    "density_T": 4.13,
+    "density_T_sd": 0.0109,
+    "temperature": 698.4,
+    "cell_T": [
+     5.1709,
+     5.4062,
+     9.1897,
+     90.011,
+     90.0118,
+     90.0054
+    ],
+    "conditions": "700 K, 0.75 GPa",
+    "reinhardt_2019": {
+     "density": 4.131,
+     "a": 9.188,
+     "b": 5.406,
+     "c": 5.171
+    }
+   }
+  },
+  "pedone": {
+   "quartz": {
+    "source": "Materials Project mp-7000",
+    "atoms": 432,
+    "reps": [
+     4,
+     4,
+     3
+    ],
+    "density_mp": 2.6342,
+    "density_0K": 2.6356,
+    "cell_0K": [
+     4.9157,
+     4.9151,
+     5.4268,
+     89.9956,
+     90.0118,
+     119.9898
+    ],
+    "density_T": 2.5849,
+    "density_T_sd": 0.0106,
+    "temperature": 300.7,
+    "cell_T": [
+     4.9497,
+     4.9517,
+     5.4566,
+     89.9869,
+     90.039,
+     120.0171
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "corundum": {
+    "source": "Materials Project mp-1143",
+    "atoms": 1250,
+    "reps": [
+     5,
+     5,
+     5
+    ],
+    "density_mp": 3.8735,
+    "density_0K": 4.0619,
+    "cell_0K": [
+     5.1193,
+     5.1201,
+     5.1197,
+     54.7863,
+     54.7854,
+     54.7819
+    ],
+    "density_T": 4.0287,
+    "density_T_sd": 0.0096,
+    "temperature": 299.8,
+    "cell_T": [
+     5.1334,
+     5.1336,
+     5.1337,
+     54.7848,
+     54.7886,
+     54.7892
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "periclase": {
+    "source": "Materials Project mp-1265",
+    "atoms": 686,
+    "reps": [
+     7,
+     7,
+     7
+    ],
+    "density_mp": 3.6289,
+    "density_0K": 3.5113,
+    "cell_0K": [
+     2.9983,
+     2.9983,
+     2.9983,
+     60.0,
+     60.0,
+     60.0001
+    ],
+    "density_T": 3.4656,
+    "density_T_sd": 0.0092,
+    "temperature": 298.5,
+    "cell_T": [
+     3.0118,
+     3.0116,
+     3.0111,
+     60.0083,
+     59.9965,
+     59.9926
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "lime": {
+    "source": "Materials Project mp-2605",
+    "atoms": 432,
+    "reps": [
+     6,
+     6,
+     6
+    ],
+    "density_mp": 3.3531,
+    "density_0K": 3.4217,
+    "cell_0K": [
+     3.3757,
+     3.3772,
+     3.3768,
+     59.9873,
+     59.9879,
+     59.988
+    ],
+    "density_T": 3.3732,
+    "density_T_sd": 0.018,
+    "temperature": 300.7,
+    "cell_T": [
+     3.3925,
+     3.3921,
+     3.3922,
+     60.0132,
+     59.9957,
+     60.004
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "Na2O": {
+    "source": "Materials Project mp-2352",
+    "atoms": 648,
+    "reps": [
+     6,
+     6,
+     6
+    ],
+    "density_mp": 2.4947,
+    "density_0K": 2.7324,
+    "cell_0K": [
+     3.7622,
+     3.7627,
+     3.7628,
+     59.9864,
+     60.0071,
+     60.006
+    ],
+    "density_T": 2.6565,
+    "density_T_sd": 0.0183,
+    "temperature": 301.1,
+    "cell_T": [
+     3.7981,
+     3.7985,
+     3.7985,
+     59.9859,
+     59.9914,
+     59.998
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "Li2O": {
+    "source": "Materials Project mp-1960",
+    "atoms": 648,
+    "reps": [
+     6,
+     6,
+     6
+    ],
+    "density_mp": 1.9691,
+    "density_0K": 2.008,
+    "cell_0K": [
+     3.2693,
+     3.2693,
+     3.2693,
+     59.9991,
+     60.001,
+     60.0015
+    ],
+    "density_T": 1.9562,
+    "density_T_sd": 0.0096,
+    "temperature": 302.9,
+    "cell_T": [
+     3.2981,
+     3.2979,
+     3.2981,
+     59.9972,
+     59.992,
+     60.0031
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "K2O": {
+    "source": "Materials Project mp-971",
+    "atoms": 288,
+    "reps": [
+     3,
+     4,
+     4
+    ],
+    "density_mp": 2.4138,
+    "density_0K": 2.7026,
+    "cell_0K": [
+     6.141,
+     4.3415,
+     4.3416,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "density_T": 2.6188,
+    "density_T_sd": 0.0206,
+    "temperature": 299.5,
+    "cell_T": [
+     6.2072,
+     4.387,
+     4.3873,
+     89.9583,
+     90.0224,
+     89.9853
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "cristobalite": {
+    "source": "Materials Project mp-6945",
+    "atoms": 576,
+    "reps": [
+     4,
+     4,
+     3
+    ],
+    "density_mp": 2.309,
+    "density_0K": 2.3313,
+    "cell_0K": [
+     5.0231,
+     5.023,
+     6.7848,
+     90.0018,
+     89.9953,
+     89.9797
+    ],
+    "density_T": 2.4457,
+    "density_T_sd": 0.0221,
+    "temperature": 302.7,
+    "cell_T": [
+     4.9423,
+     4.9482,
+     6.6729,
+     90.0139,
+     90.0092,
+     89.9989
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "forsterite": {
+    "source": "Materials Project mp-2895",
+    "atoms": 672,
+    "reps": [
+     4,
+     3,
+     2
+    ],
+    "density_mp": 3.2356,
+    "density_0K": 3.1565,
+    "cell_0K": [
+     4.8452,
+     5.9933,
+     10.195,
+     89.9999,
+     89.9998,
+     90.0
+    ],
+    "density_T": 3.1103,
+    "density_T_sd": 0.0059,
+    "temperature": 297.9,
+    "cell_T": [
+     4.8623,
+     6.0301,
+     10.2476,
+     89.9869,
+     90.0041,
+     89.9854
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "spinel": {
+    "source": "Materials Project mp-3536",
+    "atoms": 896,
+    "reps": [
+     4,
+     4,
+     4
+    ],
+    "density_mp": 3.5821,
+    "density_0K": 3.594,
+    "cell_0K": [
+     5.7069,
+     5.7078,
+     5.7073,
+     60.0024,
+     59.9984,
+     60.0012
+    ],
+    "density_T": 3.5622,
+    "density_T_sd": 0.005,
+    "temperature": 301.8,
+    "cell_T": [
+     5.7242,
+     5.7242,
+     5.7242,
+     60.0031,
+     60.0003,
+     60.0033
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "wollastonite": {
+    "source": "Materials Project mp-4428",
+    "atoms": 540,
+    "reps": [
+     3,
+     3,
+     2
+    ],
+    "density_mp": 2.9657,
+    "density_0K": 3.0182,
+    "cell_0K": [
+     6.6626,
+     6.7509,
+     9.3096,
+     70.0505,
+     84.5225,
+     77.0076
+    ],
+    "density_T": 3.0104,
+    "density_T_sd": 0.0074,
+    "temperature": 299.4,
+    "cell_T": [
+     6.6763,
+     6.7594,
+     9.2073,
+     71.1536,
+     85.0139,
+     77.9465
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "diopside": {
+    "source": "Materials Project mp-6766",
+    "atoms": 720,
+    "reps": [
+     3,
+     3,
+     4
+    ],
+    "density_mp": 3.1494,
+    "density_0K": 3.1986,
+    "cell_0K": [
+     6.6572,
+     6.6567,
+     5.3061,
+     78.279,
+     78.2803,
+     83.62
+    ],
+    "density_T": 3.1582,
+    "density_T_sd": 0.0083,
+    "temperature": 299.3,
+    "cell_T": [
+     6.6923,
+     6.6913,
+     5.3264,
+     78.0375,
+     78.0275,
+     83.7453
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "Na2SiO3": {
+    "source": "Materials Project mp-4533",
+    "atoms": 768,
+    "reps": [
+     4,
+     4,
+     4
+    ],
+    "density_mp": 2.6673,
+    "density_0K": 2.6653,
+    "cell_0K": [
+     4.8333,
+     5.9765,
+     6.054,
+     119.5739,
+     90.0169,
+     89.9822
+    ],
+    "density_T": 2.695,
+    "density_T_sd": 0.0108,
+    "temperature": 301.3,
+    "cell_T": [
+     4.8602,
+     6.0172,
+     5.9586,
+     120.3181,
+     90.0134,
+     89.9961
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "albite": {
+    "source": "Materials Project mp-721988",
+    "atoms": 702,
+    "reps": [
+     3,
+     3,
+     3
+    ],
+    "density_mp": 2.6399,
+    "density_0K": 2.7273,
+    "cell_0K": [
+     7.6625,
+     7.4296,
+     7.1998,
+     80.1834,
+     108.5047,
+     62.492
+    ],
+    "density_T": 2.8161,
+    "density_T_sd": 0.0087,
+    "temperature": 303.9,
+    "cell_T": [
+     7.5857,
+     7.3705,
+     7.184,
+     80.2767,
+     107.723,
+     60.9308
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "kyanite": {
+    "source": "Materials Project mp-5065",
+    "atoms": 864,
+    "reps": [
+     3,
+     3,
+     3
+    ],
+    "density_mp": 3.677,
+    "density_0K": 3.7011,
+    "cell_0K": [
+     5.5429,
+     7.1132,
+     7.8271,
+     105.9038,
+     89.9802,
+     101.084
+    ],
+    "density_T": 3.67,
+    "density_T_sd": 0.0099,
+    "temperature": 301.6,
+    "cell_T": [
+     5.5612,
+     7.1323,
+     7.8478,
+     105.9289,
+     89.9497,
+     101.1001
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "sillimanite": {
+    "source": "Materials Project mp-4934",
+    "atoms": 864,
+    "reps": [
+     3,
+     3,
+     3
+    ],
+    "density_mp": 3.2508,
+    "density_0K": 3.3435,
+    "cell_0K": [
+     5.8138,
+     7.4195,
+     7.4629,
+     90.0154,
+     90.0109,
+     90.016
+    ],
+    "density_T": 3.333,
+    "density_T_sd": 0.004,
+    "temperature": 298.7,
+    "cell_T": [
+     5.8384,
+     7.4105,
+     7.4641,
+     90.0011,
+     90.0033,
+     89.996
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "andalusite": {
+    "source": "Materials Project mp-4753",
+    "atoms": 864,
+    "reps": [
+     3,
+     3,
+     3
+    ],
+    "density_mp": 3.1566,
+    "density_0K": 3.1893,
+    "cell_0K": [
+     5.5141,
+     7.6971,
+     7.9514,
+     90.0,
+     89.9967,
+     90.0053
+    ],
+    "density_T": 3.1687,
+    "density_T_sd": 0.0074,
+    "temperature": 298.8,
+    "cell_T": [
+     5.5272,
+     7.6944,
+     7.9869,
+     90.0053,
+     89.9965,
+     89.9991
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "larnite": {
+    "source": "Materials Project mp-4180",
+    "atoms": 672,
+    "reps": [
+     3,
+     4,
+     2
+    ],
+    "density_mp": 3.2197,
+    "density_0K": 3.2687,
+    "cell_0K": [
+     6.7533,
+     5.5924,
+     10.3712,
+     63.3236,
+     90.0033,
+     89.981
+    ],
+    "density_T": 3.22,
+    "density_T_sd": 0.0107,
+    "temperature": 300.6,
+    "cell_T": [
+     6.8021,
+     5.6206,
+     10.39,
+     63.4338,
+     90.0042,
+     90.0069
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   }
+  },
+  "bks": {
+   "quartz": {
+    "source": "Materials Project mp-7000",
+    "atoms": 432,
+    "reps": [
+     4,
+     4,
+     3
+    ],
+    "density_mp": 2.6342,
+    "density_0K": 2.6436,
+    "cell_0K": [
+     4.9083,
+     4.908,
+     5.4265,
+     90.0051,
+     89.9899,
+     119.9925
+    ],
+    "density_T": 2.5696,
+    "density_T_sd": 0.0112,
+    "temperature": 297.2,
+    "cell_T": [
+     4.9625,
+     4.9628,
+     5.4633,
+     89.9784,
+     90.0198,
+     120.0319
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "cristobalite": {
+    "source": "Materials Project mp-6945",
+    "atoms": 576,
+    "reps": [
+     4,
+     4,
+     3
+    ],
+    "density_mp": 2.309,
+    "density_0K": 2.3424,
+    "cell_0K": [
+     5.0223,
+     5.0211,
+     6.7562,
+     90.0014,
+     89.9985,
+     89.9764
+    ],
+    "density_T": 2.4628,
+    "density_T_sd": 0.0099,
+    "temperature": 302.1,
+    "cell_T": [
+     4.9388,
+     4.9377,
+     6.645,
+     89.9959,
+     90.0028,
+     89.9904
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "tridymite": {
+    "source": "Materials Project mp-559091",
+    "atoms": 384,
+    "reps": [
+     4,
+     4,
+     2
+    ],
+    "density_mp": 2.0954,
+    "density_0K": 2.0497,
+    "cell_0K": [
+     5.1206,
+     5.121,
+     8.5744,
+     90.0,
+     90.0,
+     120.0091
+    ],
+    "density_T": 2.4622,
+    "density_T_sd": 0.011,
+    "temperature": 295.9,
+    "cell_T": [
+     4.7192,
+     4.8728,
+     8.0555,
+     90.0088,
+     90.019,
+     118.948
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "coesite": {
+    "source": "Materials Project mp-11684",
+    "atoms": 648,
+    "reps": [
+     3,
+     3,
+     3
+    ],
+    "density_mp": 2.9058,
+    "density_0K": 2.8884,
+    "cell_0K": [
+     7.0904,
+     7.1077,
+     7.1764,
+     60.295,
+     76.3602,
+     61.6033
+    ],
+    "density_T": 2.8613,
+    "density_T_sd": 0.0077,
+    "temperature": 300.3,
+    "cell_T": [
+     7.1469,
+     7.1302,
+     7.1934,
+     60.2868,
+     76.1884,
+     61.1894
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   },
+   "stishovite": {
+    "source": "Materials Project mp-6947",
+    "atoms": 576,
+    "reps": [
+     4,
+     4,
+     6
+    ],
+    "density_mp": 4.1341,
+    "density_0K": 4.3521,
+    "cell_0K": [
+     4.1515,
+     4.1515,
+     2.6603,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "density_T": 4.3353,
+    "density_T_sd": 0.0121,
+    "temperature": 299.3,
+    "cell_T": [
+     4.1541,
+     4.1542,
+     2.6671,
+     90.0001,
+     89.994,
+     90.0183
+    ],
+    "conditions": "300 K, 0.000101325 GPa"
+   }
+  }
+ },
+ "tio2": {
+  "rutile": {
+   "envff": {
+    "density": 4.3111,
+    "a": 4.507,
+    "b": 4.507,
+    "c": 3.029
+   },
+   "reinhardt_2019": {
+    "density": 4.312,
+    "a": 4.507,
+    "b": 4.507,
+    "c": 3.028
+   }
+  },
+  "anatase": {
+   "envff": {
+    "density": 3.8518,
+    "a": 3.777,
+    "b": 3.777,
+    "c": 9.656
+   },
+   "reinhardt_2019": {
+    "density": 3.851,
+    "a": 3.777,
+    "b": 3.777,
+    "c": 9.653
+   }
+  },
+  "brookite": {
+   "envff": {
+    "density": 4.13,
+    "a": 9.19,
+    "b": 5.406,
+    "c": 5.171
+   },
+   "reinhardt_2019": {
+    "density": 4.131,
+    "a": 9.188,
+    "b": 5.406,
+    "c": 5.171
+   }
+  }
+ },
+ "glass": {
+  "bks": {
+   "atoms": 900,
+   "formula": "Si1 O2",
+   "melt_K": 6000.0,
+   "density_300K": 2.6015,
+   "density_sd": 0.0055,
+   "temperature": 299.9,
+   "test_frames": 4
+  },
+  "pedone": {
+   "atoms": 1008,
+   "formula": "Na2 Si2 O5",
+   "melt_K": 4000.0,
+   "density_300K": 2.5725,
+   "density_sd": 0.0085,
+   "temperature": 301.2,
+   "test_frames": 4
+  }
+ },
+ "cao": {
+  "lammps_example": 4.7748,
+  "example_pair_style": {
+   "pair_style": "hybrid/overlay coul/long 15.0 pedone 15.0",
+   "a": 4.7748
+  },
+  "library": {
+   "pair_style": "hybrid/overlay coul/long 10.0 pedone 10.0",
+   "a": 4.775
+  }
+ },
+ "typing": {
+  "bks": {
+   "tridymite": {
+    "atoms": 384,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "coesite": {
+    "atoms": 648,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "stishovite": {
+    "atoms": 576,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "glass_frames": {
+    "frames": 4,
+    "atoms": 3600,
+    "wrong": 0
+   }
+  },
+  "pedone": {
+   "cristobalite": {
+    "atoms": 576,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "forsterite": {
+    "atoms": 672,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "spinel": {
+    "atoms": 896,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "wollastonite": {
+    "atoms": 540,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "diopside": {
+    "atoms": 720,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "Na2SiO3": {
+    "atoms": 768,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "albite": {
+    "atoms": 702,
+    "wrong": 0,
+    "net_charge": 0.0
+   },
+   "kyanite": {
+    "atoms": 864,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "sillimanite": {
+    "atoms": 864,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "andalusite": {
+    "atoms": 864,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "larnite": {
+    "atoms": 672,
+    "wrong": 0,
+    "net_charge": -0.0
+   },
+   "glass_frames": {
+    "frames": 4,
+    "atoms": 4032,
+    "wrong": 0
+   }
+  },
+  "matsui_akaogi": {
+   "brookite": {
+    "atoms": 576,
+    "wrong": 0,
+    "net_charge": 0.0
+   }
+  },
+  "stops": {
+   "rutile with bks": "TypingError: 4 atoms are not in the library bks: Ti1: element not in the library; Ti2: element not in the library; Ti3: element not in the library; Ti4: element not in the library.  Add a reference structure with ",
+   "quartz with matsui_akaogi": "TypingError: 3 atoms are not in the library matsui_akaogi: Si1: element not in the library; Si2: element not in the library; Si3: element not in the library.  Add a reference structure with these environments to t",
+   "rutile with pedone": "TypingError: 4 atoms are not in the library pedone: Ti1: element not in the library; Ti2: element not in the library; Ti3: element not in the library; Ti4: element not in the library.  Add a reference structure wi"
+  }
+ }
+}

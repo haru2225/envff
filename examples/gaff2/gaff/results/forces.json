@@ -2662,5 +2662,977 @@
   "impropers_lammps": 0,
   "impropers_tleap": 0,
   "dihedrals_without_parameters": {}
+ },
+ "cell_CEL": {
+  "atoms": 1044,
+  "wrong_type_or_charge": 0,
+  "rms_force": 3.6946239615512844,
+  "rms_diff": 5.160878756670123e-05,
+  "max_diff": 0.00018967424646731956,
+  "max_diff_atom": 191,
+  "max_diff_type": "c3",
+  "energy_lammps": {
+   "bonds": 47.42155091679386,
+   "angles": 156.31360756542682,
+   "dihedrals": 1044.4156897899343,
+   "impropers": 0.0,
+   "nonbonded": 2023.1456688361995,
+   "total": 3271.2965171083542
+  },
+  "energy_openmm": {
+   "bonds": 47.42155091679369,
+   "angles": 156.3133332678214,
+   "dihedrals": 1044.4157583883848,
+   "impropers": 0.0,
+   "nonbonded": 2023.1465649290255,
+   "total": 3271.2972075020252
+  },
+  "energy_diff": {
+   "bonds": 1.7053025658242404e-13,
+   "angles": 0.00027429760541508585,
+   "dihedrals": -6.859845052531455e-05,
+   "impropers": 0.0,
+   "nonbonded": -0.000896092825996675,
+   "total": -0.0006903936709932168
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "cell_PAM": {
+  "atoms": 1212,
+  "wrong_type_or_charge": 0,
+  "rms_force": 4.359047693124948,
+  "rms_diff": 2.484128880683425e-05,
+  "max_diff": 0.0001283210259743761,
+  "max_diff_atom": 645,
+  "max_diff_type": "n",
+  "energy_lammps": {
+   "bonds": 98.5138888535295,
+   "angles": 177.76549669409692,
+   "dihedrals": 827.244390344403,
+   "impropers": 9.851674962356283,
+   "nonbonded": -3977.3562157300585,
+   "total": -2863.9807648756732
+  },
+  "energy_openmm": {
+   "bonds": 98.51388885352922,
+   "angles": 177.76567917869608,
+   "dihedrals": 827.2443517382897,
+   "impropers": 9.851678112810118,
+   "nonbonded": -3977.356318512198,
+   "total": -2863.980720628873
+  },
+  "energy_diff": {
+   "bonds": 2.7000623958883807e-13,
+   "angles": -0.0001824845991507118,
+   "dihedrals": 3.860611332129338e-05,
+   "impropers": -3.150453835587541e-06,
+   "nonbonded": 0.00010278213949277415,
+   "total": -4.424680037118378e-05
+  },
+  "impropers_lammps": 240,
+  "impropers_tleap": 240,
+  "dihedrals_without_parameters": {}
+ },
+ "cell_PEEK": {
+  "atoms": 870,
+  "wrong_type_or_charge": 0,
+  "rms_force": 0.9395952934479366,
+  "rms_diff": 3.094309485484134e-05,
+  "max_diff": 0.00015337381969793284,
+  "max_diff_atom": 176,
+  "max_diff_type": "os",
+  "energy_lammps": {
+   "bonds": 30.161911915397635,
+   "angles": 27.418844239587667,
+   "dihedrals": 291.34212750329675,
+   "impropers": 0.582600831876873,
+   "nonbonded": 360.3309583404516,
+   "total": 709.8364428306099
+  },
+  "energy_openmm": {
+   "bonds": 30.161911915397834,
+   "angles": 27.4183823607861,
+   "dihedrals": 291.34207772038206,
+   "impropers": 0.5826025050959818,
+   "nonbonded": 360.33097058978296,
+   "total": 709.835945091445
+  },
+  "energy_diff": {
+   "bonds": -1.9895196601282805e-13,
+   "angles": 0.00046187880156622896,
+   "dihedrals": 4.978291468660245e-05,
+   "impropers": -1.6732191088220105e-06,
+   "nonbonded": -1.2249331348357373e-05,
+   "total": 0.0004977391649845231
+  },
+  "impropers_lammps": 312,
+  "impropers_tleap": 312,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_CEL": {
+  "atoms": 216,
+  "wrong_type_or_charge": 0,
+  "rms_force": 3.5262717743506875,
+  "rms_diff": 5.104218524787446e-05,
+  "max_diff": 0.00016737163461222337,
+  "max_diff_atom": 24,
+  "max_diff_type": "c3",
+  "energy_lammps": {
+   "bonds": 11.896674087022019,
+   "angles": 39.47259121916049,
+   "dihedrals": 210.14090504598764,
+   "impropers": 0.0,
+   "nonbonded": 444.34526970594305,
+   "total": 705.8554400581132
+  },
+  "energy_openmm": {
+   "bonds": 11.896674087022136,
+   "angles": 39.472511647324,
+   "dihedrals": 210.140923116709,
+   "impropers": 0.0,
+   "nonbonded": 444.34528093160077,
+   "total": 705.855389782656
+  },
+  "energy_diff": {
+   "bonds": -1.1723955140041653e-13,
+   "angles": 7.957183649409671e-05,
+   "dihedrals": -1.807072135306953e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.122565771538575e-05,
+   "total": 5.027545728353289e-05
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_CHI": {
+  "atoms": 226,
+  "wrong_type_or_charge": 0,
+  "rms_force": 4.075157705704905,
+  "rms_diff": 4.6913809798916674e-05,
+  "max_diff": 0.00017487301182006476,
+  "max_diff_atom": 108,
+  "max_diff_type": "n3",
+  "energy_lammps": {
+   "bonds": 17.69042840506935,
+   "angles": 44.58704609741029,
+   "dihedrals": 198.78670877785464,
+   "impropers": 0.0,
+   "nonbonded": 666.1349733658151,
+   "total": 927.1991566461494
+  },
+  "energy_openmm": {
+   "bonds": 17.690428405069405,
+   "angles": 44.586904462441325,
+   "dihedrals": 198.7867424946661,
+   "impropers": 0.0,
+   "nonbonded": 666.1349885016917,
+   "total": 927.1990638638686
+  },
+  "energy_diff": {
+   "bonds": -5.3290705182007514e-14,
+   "angles": 0.00014163496896202332,
+   "dihedrals": -3.371681145836192e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.5135876651584113e-05,
+   "total": 9.278228083076101e-05
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PAA": {
+  "atoms": 182,
+  "wrong_type_or_charge": 0,
+  "rms_force": 2.0996817283697116,
+  "rms_diff": 3.5936201807968275e-05,
+  "max_diff": 0.00013200957779369027,
+  "max_diff_atom": 70,
+  "max_diff_type": "oh",
+  "energy_lammps": {
+   "bonds": 11.53375695179966,
+   "angles": 34.22117729872078,
+   "dihedrals": 74.0103771685776,
+   "impropers": 1.4528203351103706,
+   "nonbonded": -435.36461250400447,
+   "total": -314.14648074979607
+  },
+  "energy_openmm": {
+   "bonds": 11.533756951799715,
+   "angles": 34.22129011056322,
+   "dihedrals": 74.01037408713027,
+   "impropers": 1.452821615271372,
+   "nonbonded": -435.3646176423586,
+   "total": -314.146374877594
+  },
+  "energy_diff": {
+   "bonds": -5.5067062021407764e-14,
+   "angles": -0.00011281184243472353,
+   "dihedrals": 3.081447331965137e-06,
+   "impropers": -1.280161001426805e-06,
+   "nonbonded": 5.138354140399315e-06,
+   "total": -0.0001058722020843561
+  },
+  "impropers_lammps": 20,
+  "impropers_tleap": 20,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PAM": {
+  "atoms": 202,
+  "wrong_type_or_charge": 0,
+  "rms_force": 4.376938948947829,
+  "rms_diff": 2.405243360890771e-05,
+  "max_diff": 7.521126310505721e-05,
+  "max_diff_atom": 48,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 16.99754969567597,
+   "angles": 31.709685006411025,
+   "dihedrals": 141.2203584731878,
+   "impropers": 2.042251271161256,
+   "nonbonded": -635.2121663685991,
+   "total": -443.24232192216306
+  },
+  "energy_openmm": {
+   "bonds": 16.997549695675815,
+   "angles": 31.709713459358227,
+   "dihedrals": 141.22034954373345,
+   "impropers": 2.0422559801073663,
+   "nonbonded": -635.2121709599994,
+   "total": -443.24230228112447
+  },
+  "energy_diff": {
+   "bonds": 1.5631940186722204e-13,
+   "angles": -2.8452947201884626e-05,
+   "dihedrals": 8.929454338613141e-06,
+   "impropers": -4.708946110376644e-06,
+   "nonbonded": 4.59140028397087e-06,
+   "total": -1.9641038591089455e-05
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PEEK": {
+  "atoms": 213,
+  "wrong_type_or_charge": 0,
+  "rms_force": 0.9700327925654565,
+  "rms_diff": 3.220699163589948e-05,
+  "max_diff": 0.00014685519334811659,
+  "max_diff_atom": 75,
+  "max_diff_type": "os",
+  "energy_lammps": {
+   "bonds": 7.904722318425397,
+   "angles": 8.007491208773933,
+   "dihedrals": 57.510984350044204,
+   "impropers": 0.028540968721199392,
+   "nonbonded": 133.46976599704783,
+   "total": 206.92150484301254
+  },
+  "energy_openmm": {
+   "bonds": 7.9047223184251605,
+   "angles": 8.00735398858663,
+   "dihedrals": 57.510943996178234,
+   "impropers": 0.028541057073111664,
+   "nonbonded": 133.4697681995597,
+   "total": 206.92132955982282
+  },
+  "energy_diff": {
+   "bonds": 2.362554596402333e-13,
+   "angles": 0.000137220187303555,
+   "dihedrals": 4.035386596967783e-05,
+   "impropers": -8.835191227241079e-08,
+   "nonbonded": -2.2025118653346e-06,
+   "total": 0.00017528318971926637
+  },
+  "impropers_lammps": 78,
+  "impropers_tleap": 78,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PIM": {
+  "atoms": 200,
+  "wrong_type_or_charge": 0,
+  "rms_force": 2.9020061744572945,
+  "rms_diff": 2.6236099599600598e-05,
+  "max_diff": 0.00014203989748251544,
+  "max_diff_atom": 82,
+  "max_diff_type": "os",
+  "energy_lammps": {
+   "bonds": 10.984132531319563,
+   "angles": 201.97166019843527,
+   "dihedrals": 26.62229917521613,
+   "impropers": 0.11440037900153696,
+   "nonbonded": -266.76602446244095,
+   "total": -27.073532178468437
+  },
+  "energy_openmm": {
+   "bonds": 10.984132531319824,
+   "angles": 201.97191111178694,
+   "dihedrals": 26.622298829297023,
+   "impropers": 0.11440408890213627,
+   "nonbonded": -266.7660257710857,
+   "total": -27.07327920977976
+  },
+  "energy_diff": {
+   "bonds": -2.611244553918368e-13,
+   "angles": -0.00025091335166393947,
+   "dihedrals": 3.4591910846870633e-07,
+   "impropers": -3.7099005993079803e-06,
+   "nonbonded": 1.308644755226851e-06,
+   "total": -0.00025296868867741296
+  },
+  "impropers_lammps": 71,
+  "impropers_tleap": 71,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PU": {
+  "atoms": 234,
+  "wrong_type_or_charge": 0,
+  "rms_force": 1.8903492719379855,
+  "rms_diff": 0.00022558607781165702,
+  "max_diff": 0.002740978514975956,
+  "max_diff_atom": 59,
+  "max_diff_type": "ca",
+  "energy_lammps": {
+   "bonds": 3.4500447801966665,
+   "angles": 30.843693684053335,
+   "dihedrals": 16.12318700616767,
+   "impropers": 0.03548375224260068,
+   "nonbonded": -473.4350341170817,
+   "total": -422.98262489442146
+  },
+  "energy_openmm": {
+   "bonds": 3.450044780196672,
+   "angles": 30.843460884214956,
+   "dihedrals": 16.123185346624123,
+   "impropers": 0.035489776731588554,
+   "nonbonded": -473.43503816626026,
+   "total": -422.98285737849295
+  },
+  "energy_diff": {
+   "bonds": -5.329070518200751e-15,
+   "angles": 0.00023279983837909413,
+   "dihedrals": 1.65954354613973e-06,
+   "impropers": -6.024488987871335e-06,
+   "nonbonded": 4.04917852847575e-06,
+   "total": 0.0002324840714891252
+  },
+  "impropers_lammps": 70,
+  "impropers_tleap": 70,
+  "dihedrals_without_parameters": {}
+ },
+ "chain_PVP": {
+  "atoms": 342,
+  "wrong_type_or_charge": 0,
+  "rms_force": 8.080912620739491,
+  "rms_diff": 2.1623300933748593e-05,
+  "max_diff": 8.491867827675748e-05,
+  "max_diff_atom": 119,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 14.054807606134878,
+   "angles": 276.7525363401933,
+   "dihedrals": 246.6971103848404,
+   "impropers": 16.084484143825414,
+   "nonbonded": -430.27812721841,
+   "total": 123.31081125658397
+  },
+  "energy_openmm": {
+   "bonds": 14.054807606134734,
+   "angles": 276.75300634662767,
+   "dihedrals": 246.69701734246576,
+   "impropers": 16.08459564708072,
+   "nonbonded": -430.27812585027857,
+   "total": 123.3113010920303
+  },
+  "energy_diff": {
+   "bonds": 1.438849039914203e-13,
+   "angles": -0.0004700064343978738,
+   "dihedrals": 9.304237465812548e-05,
+   "impropers": -0.00011150325530806526,
+   "nonbonded": -1.3681314499081054e-06,
+   "total": -0.0004898354463307442
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_CEL": {
+  "atoms": 216,
+  "wrong_type_or_charge": 0,
+  "rms_force": 23.881973976732066,
+  "rms_diff": 5.169744638045442e-05,
+  "max_diff": 0.00016804705187922764,
+  "max_diff_atom": 17,
+  "max_diff_type": "c3",
+  "energy_lammps": {
+   "bonds": 124.39744232135331,
+   "angles": 137.92084677045642,
+   "dihedrals": 230.66988182344042,
+   "impropers": 0.0,
+   "nonbonded": 464.79570964899114,
+   "total": 957.7838805642411
+  },
+  "energy_openmm": {
+   "bonds": 124.39744232135173,
+   "angles": 137.92078859438587,
+   "dihedrals": 230.6698962938697,
+   "impropers": 0.0,
+   "nonbonded": 464.7957215240541,
+   "total": 957.7838487336614
+  },
+  "energy_diff": {
+   "bonds": 1.5774048733874224e-12,
+   "angles": 5.8176070552917736e-05,
+   "dihedrals": -1.4470429277935182e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.187506296673746e-05,
+   "total": 3.1830579700908856e-05
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_CHI": {
+  "atoms": 226,
+  "wrong_type_or_charge": 0,
+  "rms_force": 24.80522137468586,
+  "rms_diff": 4.75831874581354e-05,
+  "max_diff": 0.00019787436054485852,
+  "max_diff_atom": 108,
+  "max_diff_type": "n3",
+  "energy_lammps": {
+   "bonds": 119.20922198664374,
+   "angles": 185.38778219693145,
+   "dihedrals": 210.36308835607562,
+   "impropers": 0.0,
+   "nonbonded": 704.6897236694757,
+   "total": 1219.6498162091264
+  },
+  "energy_openmm": {
+   "bonds": 119.2092219866435,
+   "angles": 185.38758218860806,
+   "dihedrals": 210.36312442208506,
+   "impropers": 0.0,
+   "nonbonded": 704.6897389901817,
+   "total": 1219.6496675875183
+  },
+  "energy_diff": {
+   "bonds": 2.4158453015843406e-13,
+   "angles": 0.00020000832338951113,
+   "dihedrals": -3.606600944294769e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.532070598386781e-05,
+   "total": 0.00014862160810480418
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PAA": {
+  "atoms": 182,
+  "wrong_type_or_charge": 0,
+  "rms_force": 27.640050829065537,
+  "rms_diff": 3.709669489005003e-05,
+  "max_diff": 0.00012530638629826285,
+  "max_diff_atom": 68,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 119.91140728953367,
+   "angles": 128.3868491243331,
+   "dihedrals": 94.92746888796991,
+   "impropers": 2.999811056546009,
+   "nonbonded": -428.0210518810417,
+   "total": -81.79551552265904
+  },
+  "energy_openmm": {
+   "bonds": 119.91140728953438,
+   "angles": 128.3870214592634,
+   "dihedrals": 94.92747467810881,
+   "impropers": 2.9998121876912065,
+   "nonbonded": -428.02105743412903,
+   "total": -81.79534181953125
+  },
+  "energy_diff": {
+   "bonds": -7.105427357601002e-13,
+   "angles": -0.0001723349302835686,
+   "dihedrals": -5.7901388998971015e-06,
+   "impropers": -1.131145197508232e-06,
+   "nonbonded": 5.5530873055431584e-06,
+   "total": -0.0001737031277997403
+  },
+  "impropers_lammps": 20,
+  "impropers_tleap": 20,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PAM": {
+  "atoms": 202,
+  "wrong_type_or_charge": 0,
+  "rms_force": 24.491517878966967,
+  "rms_diff": 2.8288120758705506e-05,
+  "max_diff": 0.0001374170765728877,
+  "max_diff_atom": 74,
+  "max_diff_type": "n",
+  "energy_lammps": {
+   "bonds": 87.5475559572781,
+   "angles": 132.30664228035008,
+   "dihedrals": 169.89432283289227,
+   "impropers": 16.686315207585583,
+   "nonbonded": -596.5637622692461,
+   "total": -190.12892599114005
+  },
+  "energy_openmm": {
+   "bonds": 87.54755595727825,
+   "angles": 132.3067935413043,
+   "dihedrals": 169.89430090092722,
+   "impropers": 16.68628124205629,
+   "nonbonded": -596.563767269345,
+   "total": -190.12883562777895
+  },
+  "energy_diff": {
+   "bonds": -1.4210854715202004e-13,
+   "angles": -0.00015126095422601793,
+   "dihedrals": 2.193196505118067e-05,
+   "impropers": 3.396552929402219e-05,
+   "nonbonded": 5.000098894925031e-06,
+   "total": -9.036336109602416e-05
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PEEK": {
+  "atoms": 213,
+  "wrong_type_or_charge": 0,
+  "rms_force": 29.193959881689775,
+  "rms_diff": 3.740392060040463e-05,
+  "max_diff": 0.00017004818153054657,
+  "max_diff_atom": 50,
+  "max_diff_type": "ca",
+  "energy_lammps": {
+   "bonds": 121.04018261367507,
+   "angles": 81.53954174516699,
+   "dihedrals": 150.868080064464,
+   "impropers": 7.687172495261303,
+   "nonbonded": 136.12021466386992,
+   "total": 497.2551915824373
+  },
+  "energy_openmm": {
+   "bonds": 121.04018261367536,
+   "angles": 81.5395440798149,
+   "dihedrals": 150.868097588443,
+   "impropers": 7.687182189498868,
+   "nonbonded": 136.12021709473353,
+   "total": 497.2552235661656
+  },
+  "energy_diff": {
+   "bonds": -2.8421709430404007e-13,
+   "angles": -2.3346479167685175e-06,
+   "dihedrals": -1.7523978982580957e-05,
+   "impropers": -9.694237564694674e-06,
+   "nonbonded": -2.4308636170644604e-06,
+   "total": -3.1983728320028604e-05
+  },
+  "impropers_lammps": 78,
+  "impropers_tleap": 78,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PIM": {
+  "atoms": 200,
+  "wrong_type_or_charge": 0,
+  "rms_force": 27.806937143264552,
+  "rms_diff": 2.937731742828295e-05,
+  "max_diff": 0.00013839184843789099,
+  "max_diff_atom": 53,
+  "max_diff_type": "os",
+  "energy_lammps": {
+   "bonds": 103.28498046963688,
+   "angles": 276.1496108589843,
+   "dihedrals": 92.72172396638327,
+   "impropers": 6.870656392753214,
+   "nonbonded": -260.00082171339545,
+   "total": 219.0261499743622
+  },
+  "energy_openmm": {
+   "bonds": 103.28498046963679,
+   "angles": 276.1499829101114,
+   "dihedrals": 92.72172006754192,
+   "impropers": 6.87062783572882,
+   "nonbonded": -260.0008234016594,
+   "total": 219.02648788135957
+  },
+  "energy_diff": {
+   "bonds": 8.526512829121202e-14,
+   "angles": -0.0003720511271012583,
+   "dihedrals": 3.898841342220294e-06,
+   "impropers": 2.8557024394082475e-05,
+   "nonbonded": 1.6882639215509698e-06,
+   "total": -0.0003379069973732385
+  },
+  "impropers_lammps": 71,
+  "impropers_tleap": 71,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PU": {
+  "atoms": 234,
+  "wrong_type_or_charge": 0,
+  "rms_force": 27.17536191774859,
+  "rms_diff": 0.035171025951461314,
+  "max_diff": 0.39527401608976076,
+  "max_diff_atom": 59,
+  "max_diff_type": "ca",
+  "energy_lammps": {
+   "bonds": 120.29880268961415,
+   "angles": 119.13051411930893,
+   "dihedrals": 81.00180633037913,
+   "impropers": 7.794225742101579,
+   "nonbonded": -454.1068361967146,
+   "total": -125.88148731531082
+  },
+  "energy_openmm": {
+   "bonds": 120.29880268961266,
+   "angles": 119.13042344051445,
+   "dihedrals": 81.00177048077524,
+   "impropers": 7.778696291486078,
+   "nonbonded": -454.10683959605046,
+   "total": -125.89714669366204
+  },
+  "energy_diff": {
+   "bonds": 1.4921397450962104e-12,
+   "angles": 9.067879447854921e-05,
+   "dihedrals": 3.584960388991476e-05,
+   "impropers": 0.015529450615501261,
+   "nonbonded": 3.399335867015907e-06,
+   "total": 0.015659378351216446
+  },
+  "impropers_lammps": 70,
+  "impropers_tleap": 70,
+  "dihedrals_without_parameters": {}
+ },
+ "md413K_PVP": {
+  "atoms": 342,
+  "wrong_type_or_charge": 0,
+  "rms_force": 26.581408027522013,
+  "rms_diff": 2.4164194162240215e-05,
+  "max_diff": 0.00011952095811196273,
+  "max_diff_atom": 39,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 171.7635280752516,
+   "angles": 470.3657025391797,
+   "dihedrals": 261.03253227272086,
+   "impropers": 35.90960922509339,
+   "nonbonded": -404.57311963012177,
+   "total": 534.4982524821238
+  },
+  "energy_openmm": {
+   "bonds": 171.76352807525097,
+   "angles": 470.36634496132706,
+   "dihedrals": 261.03250458948776,
+   "impropers": 35.90961562348073,
+   "nonbonded": -404.5731174625135,
+   "total": 534.4988757870331
+  },
+  "energy_diff": {
+   "bonds": 6.252776074688882e-13,
+   "angles": -0.0006424221473366742,
+   "dihedrals": 2.768323309965126e-05,
+   "impropers": -6.398387341732814e-06,
+   "nonbonded": -2.1676082724297885e-06,
+   "total": -0.0006233049092543297
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_CEL": {
+  "atoms": 216,
+  "wrong_type_or_charge": 0,
+  "rms_force": 28.237065484100206,
+  "rms_diff": 5.441949457284846e-05,
+  "max_diff": 0.00017704963461184775,
+  "max_diff_atom": 52,
+  "max_diff_type": "c3",
+  "energy_lammps": {
+   "bonds": 149.94736900497804,
+   "angles": 211.43256002518714,
+   "dihedrals": 236.4048111521413,
+   "impropers": 0.0,
+   "nonbonded": 495.13258721574806,
+   "total": 1092.9173273980546
+  },
+  "energy_openmm": {
+   "bonds": 149.94736900497793,
+   "angles": 211.4325695235746,
+   "dihedrals": 236.40482514929258,
+   "impropers": 0.0,
+   "nonbonded": 495.13260070444437,
+   "total": 1092.9173643822894
+  },
+  "energy_diff": {
+   "bonds": 1.1368683772161603e-13,
+   "angles": -9.498387470330272e-06,
+   "dihedrals": -1.3997151285138898e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.3488696311014792e-05,
+   "total": -3.6984234839110286e-05
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_CHI": {
+  "atoms": 226,
+  "wrong_type_or_charge": 0,
+  "rms_force": 28.04715497261544,
+  "rms_diff": 4.8194998091824595e-05,
+  "max_diff": 0.00019417645717112464,
+  "max_diff_atom": 112,
+  "max_diff_type": "n3",
+  "energy_lammps": {
+   "bonds": 148.5568145336813,
+   "angles": 229.30658647358987,
+   "dihedrals": 225.66945593206714,
+   "impropers": 0.0,
+   "nonbonded": 708.4292547092214,
+   "total": 1311.9621116485598
+  },
+  "energy_openmm": {
+   "bonds": 148.55681453368072,
+   "angles": 229.30646328182357,
+   "dihedrals": 225.66948989546074,
+   "impropers": 0.0,
+   "nonbonded": 708.4292704260579,
+   "total": 1311.962038137023
+  },
+  "energy_diff": {
+   "bonds": 5.684341886080801e-13,
+   "angles": 0.00012319176630626316,
+   "dihedrals": -3.3963393605063175e-05,
+   "impropers": 0.0,
+   "nonbonded": -1.5716836514911847e-05,
+   "total": 7.351153681156575e-05
+  },
+  "impropers_lammps": 0,
+  "impropers_tleap": 0,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PAA": {
+  "atoms": 182,
+  "wrong_type_or_charge": 0,
+  "rms_force": 31.629760359565644,
+  "rms_diff": 3.8095167070016554e-05,
+  "max_diff": 0.0001445202895489217,
+  "max_diff_atom": 48,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 157.64773552772462,
+   "angles": 159.07230261954632,
+   "dihedrals": 108.17496120239896,
+   "impropers": 4.441220000265908,
+   "nonbonded": -395.004888977438,
+   "total": 34.331330372497824
+  },
+  "energy_openmm": {
+   "bonds": 157.64773552772397,
+   "angles": 159.0726059282656,
+   "dihedrals": 108.17495255027677,
+   "impropers": 4.44121546200095,
+   "nonbonded": -395.0048941760381,
+   "total": 34.33161529222924
+  },
+  "energy_diff": {
+   "bonds": 6.536993168992922e-13,
+   "angles": -0.00030330871928185843,
+   "dihedrals": 8.652122190255795e-06,
+   "impropers": 4.538264957609783e-06,
+   "nonbonded": 5.198600092626293e-06,
+   "total": -0.0002849197314134244
+  },
+  "impropers_lammps": 20,
+  "impropers_tleap": 20,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PAM": {
+  "atoms": 202,
+  "wrong_type_or_charge": 0,
+  "rms_force": 29.879778757772176,
+  "rms_diff": 2.9145277240996148e-05,
+  "max_diff": 0.0001460631358440878,
+  "max_diff_atom": 33,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 146.3456205169169,
+   "angles": 181.23837016220943,
+   "dihedrals": 167.0183373656603,
+   "impropers": 12.454836223940337,
+   "nonbonded": -586.315795487585,
+   "total": -79.25863121885797
+  },
+  "energy_openmm": {
+   "bonds": 146.345620516917,
+   "angles": 181.2385050177805,
+   "dihedrals": 167.01832118042972,
+   "impropers": 12.454822614876093,
+   "nonbonded": -586.3157997069409,
+   "total": -79.25853037693751
+  },
+  "energy_diff": {
+   "bonds": -8.526512829121202e-14,
+   "angles": -0.00013485557107628665,
+   "dihedrals": 1.618523057800303e-05,
+   "impropers": 1.3609064243524926e-05,
+   "nonbonded": 4.219355901113886e-06,
+   "total": -0.0001008419204566735
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PEEK": {
+  "atoms": 213,
+  "wrong_type_or_charge": 0,
+  "rms_force": 33.843106312276426,
+  "rms_diff": 4.155061345548204e-05,
+  "max_diff": 0.00022079737070157535,
+  "max_diff_atom": 87,
+  "max_diff_type": "ca",
+  "energy_lammps": {
+   "bonds": 150.64691756157976,
+   "angles": 116.52035447920393,
+   "dihedrals": 186.68623270518626,
+   "impropers": 7.585743417616904,
+   "nonbonded": 135.96131423786602,
+   "total": 597.4005624014528
+  },
+  "energy_openmm": {
+   "bonds": 150.64691756157976,
+   "angles": 116.52041414507788,
+   "dihedrals": 186.68621846069504,
+   "impropers": 7.585734117816243,
+   "nonbonded": 135.96131644379076,
+   "total": 597.4006007289597
+  },
+  "energy_diff": {
+   "bonds": 0.0,
+   "angles": -5.966587394823364e-05,
+   "dihedrals": 1.4244491211456989e-05,
+   "impropers": 9.299800660222957e-06,
+   "nonbonded": -2.2059247442030028e-06,
+   "total": -3.8327506899804575e-05
+  },
+  "impropers_lammps": 78,
+  "impropers_tleap": 78,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PIM": {
+  "atoms": 200,
+  "wrong_type_or_charge": 0,
+  "rms_force": 35.76758404043111,
+  "rms_diff": 3.7968073549180275e-05,
+  "max_diff": 0.00015039331938737632,
+  "max_diff_atom": 124,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 155.66008977094,
+   "angles": 308.32818750997734,
+   "dihedrals": 125.26459392314132,
+   "impropers": 10.53170911280722,
+   "nonbonded": -254.45513094410015,
+   "total": 345.32944937276574
+  },
+  "energy_openmm": {
+   "bonds": 155.66008977094046,
+   "angles": 308.32862666705046,
+   "dihedrals": 125.26458111884064,
+   "impropers": 10.531725888924523,
+   "nonbonded": -254.45513246745526,
+   "total": 345.3298909783008
+  },
+  "energy_diff": {
+   "bonds": -4.547473508864641e-13,
+   "angles": -0.0004391570731172578,
+   "dihedrals": 1.2804300681068526e-05,
+   "impropers": -1.6776117302441662e-05,
+   "nonbonded": 1.523355109611657e-06,
+   "total": -0.00044160553505889766
+  },
+  "impropers_lammps": 71,
+  "impropers_tleap": 71,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PU": {
+  "atoms": 234,
+  "wrong_type_or_charge": 0,
+  "rms_force": 30.935094027907958,
+  "rms_diff": 0.053119290888514824,
+  "max_diff": 0.6548387212965565,
+  "max_diff_atom": 63,
+  "max_diff_type": "ca",
+  "energy_lammps": {
+   "bonds": 167.65943027430043,
+   "angles": 186.57787847300193,
+   "dihedrals": 96.34974247296286,
+   "impropers": 10.478980651334712,
+   "nonbonded": -463.475265554335,
+   "total": -2.409233682735046
+  },
+  "energy_openmm": {
+   "bonds": 167.65943027429813,
+   "angles": 186.5777660240169,
+   "dihedrals": 96.34973973151953,
+   "impropers": 10.539247180433723,
+   "nonbonded": -463.47526854941594,
+   "total": -2.349085339147633
+  },
+  "energy_diff": {
+   "bonds": 2.3021584638627246e-12,
+   "angles": 0.00011244898502127398,
+   "dihedrals": 2.7414433247940906e-06,
+   "impropers": -0.06026652909901031,
+   "nonbonded": 2.9950809334877704e-06,
+   "total": -0.06014834358741261
+  },
+  "impropers_lammps": 70,
+  "impropers_tleap": 70,
+  "dihedrals_without_parameters": {}
+ },
+ "md600K_PVP": {
+  "atoms": 342,
+  "wrong_type_or_charge": 0,
+  "rms_force": 31.474529815334837,
+  "rms_diff": 2.6666530757726914e-05,
+  "max_diff": 0.00012815154643774918,
+  "max_diff_atom": 55,
+  "max_diff_type": "c",
+  "energy_lammps": {
+   "bonds": 263.24618546045946,
+   "angles": 550.119618989843,
+   "dihedrals": 270.90732741174594,
+   "impropers": 34.86335596228362,
+   "nonbonded": -392.27323371765226,
+   "total": 726.8632541066798
+  },
+  "energy_openmm": {
+   "bonds": 263.2461854604592,
+   "angles": 550.1202962626221,
+   "dihedrals": 270.9073313788864,
+   "impropers": 34.863354816809085,
+   "nonbonded": -392.2732308540027,
+   "total": 726.863937064774
+  },
+  "energy_diff": {
+   "bonds": 2.8421709430404007e-13,
+   "angles": -0.0006772727790576027,
+   "dihedrals": -3.967140457916685e-06,
+   "impropers": 1.1454745347805328e-06,
+   "nonbonded": -2.8636495699174702e-06,
+   "total": -0.0006829580941030144
+  },
+  "impropers_lammps": 40,
+  "impropers_tleap": 40,
+  "dihedrals_without_parameters": {}
  }
 }

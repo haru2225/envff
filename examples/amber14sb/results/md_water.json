@@ -1,0 +1,60 @@
+{
+ "atoms": 17177,
+ "wrong_start": 0,
+ "minimisation": {
+  "steps": 4,
+  "pe_start": -67235.762,
+  "pe_end": -68536.813
+ },
+ "nvt_ps": 2.0,
+ "temperature_last_half": 299.4,
+ "frames": 5,
+ "frames_typed": 5,
+ "wrong": 0,
+ "per_frame": [
+  {
+   "frame": 0,
+   "ps": 0.0,
+   "wrong": 0,
+   "min_similarity_soap": 0.9743,
+   "min_similarity_fragment": 1.0
+  },
+  {
+   "frame": 1,
+   "ps": 0.5,
+   "wrong": 0,
+   "min_similarity_soap": 0.9739,
+   "min_similarity_fragment": 1.0
+  },
+  {
+   "frame": 2,
+   "ps": 1.0,
+   "wrong": 0,
+   "min_similarity_soap": 0.9712,
+   "min_similarity_fragment": 1.0
+  },
+  {
+   "frame": 3,
+   "ps": 1.5,
+   "wrong": 0,
+   "min_similarity_soap": 0.9806,
+   "min_similarity_fragment": 1.0
+  },
+  {
+   "frame": 4,
+   "ps": 2.0,
+   "wrong": 0,
+   "min_similarity_soap": 0.9743,
+   "min_similarity_fragment": 1.0
+  }
+ ],
+ "rigid": {
+  "bonds": [
+   56
+  ],
+  "angles": [
+   119
+  ]
+ },
+ "seconds": 236
+}

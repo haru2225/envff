@@ -4,8 +4,8 @@
     python make_cells.py --ff=gaff gaff/test [P ...]          (the same with GAFF)
 
 Chains of PE (6 x C100), atactic PP (6 x 40 units), atactic PS (6 x 20), atactic PMMA (6 x 15), PET (6 x 6), nylon 6 (6 x
-10) and atactic PVA (6 x 30): every chain built as in make_refs.py (Open Babel, typed by antechamber, the charges of the
-increments, minimised with GAFF2), made compact by 15 ps of MD at 600 K in a sphere, packed by packmol with periodic
+10) and atactic PVA (6 x 30), and since 2.2.0 atactic PAM (6 x 20), PEEK (6 x 4) and cellulose (6 x 8): every chain
+built as in make_refs.py (Open Babel, typed by antechamber, the charges of the increments, minimised with GAFF2), made compact by 15 ps of MD at 600 K in a sphere, packed by packmol with periodic
 boundaries at 0.25 g/cm3, and the cell minimised with GAFF2 (PME; the bonds and angles of the 600 K MD relax, the compact
 shapes stay).  A cell that exists is kept.  The chains are whole (they may stick out of the box)."""
 import os
@@ -17,7 +17,8 @@ import polymers as P
 
 ARGS = amber.args()
 T = os.path.abspath(ARGS[0])
-CELLS = {"PE": (50, 6), "PP": (40, 6), "PS": (20, 6), "PMMA": (15, 6), "PET": (6, 6), "PA6": (10, 6), "PVA": (30, 6)}
+CELLS = {"PE": (50, 6), "PP": (40, 6), "PS": (20, 6), "PMMA": (15, 6), "PET": (6, 6), "PA6": (10, 6), "PVA": (30, 6),
+         "PAM": (20, 6), "PEEK": (4, 6), "CEL": (8, 6)}                       # the last three added in 2.2.0
 for p in ARGS[1:] or CELLS:
     n, k = CELLS[p]
     name = f"cell_{p}"

@@ -1,0 +1,50 @@
+# pedone: written by examples/oxides/make_libraries.py from the parameters of the papers (eV x 23.060548 = kcal/mol)
+# Pedone (PMMCS) for oxides, silicates and silica-based glasses: each cation with O and O with O by Morse + C/r^12 (LAMMPS pair_style pedone, since 17Apr2024),
+# no cation-cation term; partial charges, O -1.2; the short-range terms cut at 10 A.
+# Every atom is typed by its element: the references have no bonds and [bond_lengths] is empty.
+
+[library]
+name      = pedone
+reference = A. Pedone, G. Malavasi, M. C. Menziani, A. N. Cormack, U. Segre, J. Phys. Chem. B 110, 11780 (2006)
+
+[soap]
+# the charges are partial: an atom alone is a 'molecule' whose charge is not a whole number, so that check is off
+charge_tolerance = 0.5
+
+[lammps]
+pair_style   = hybrid/overlay coul/long 10.0 pedone 10.0
+kspace_style = pppm 1.0e-5
+timestep     = 1.0
+
+[types]
+# type element mass epsilon sigma  (epsilon and sigma are not used: the pairs are those of [pairs])
+Li  Li  6.9400  0 0     # charge +0.6
+O   O   15.9990  0 0     # charge -1.2
+Na  Na  22.9898  0 0     # charge +0.6
+Mg  Mg  24.3050  0 0     # charge +1.2
+Al  Al  26.9815  0 0     # charge +1.8
+Si  Si  28.0850  0 0     # charge +2.4
+K   K   39.0983  0 0     # charge +0.6
+Ca  Ca  40.0780  0 0     # charge +1.2
+
+[pairs]
+# t1 t2 [substyle] coefficients as LAMMPS takes them (kcal/mol, A); * = every type
+*  *   coul/long
+Li O   pedone   0.02568945047 3.429506 2.68136 23.060548
+Na O   pedone   0.5387635829 1.763867 3.006315 115.30274
+K  O   pedone   0.2677790834 2.062605 3.305308 115.30274
+Mg O   pedone   0.8972398016 2.281 2.586153 115.30274
+Ca O   pedone   0.6966822156 2.241334 2.923245 115.30274
+Al O   pedone   8.338256006 1.900442 2.164818 20.7544932
+Si O   pedone   7.853361864 2.0067 2.1 23.060548
+O  O   pedone   0.9776519325 1.379316 3.618701 507.332056
+
+[references]
+pedone/quartz.extxyz
+pedone/corundum.extxyz
+pedone/periclase.extxyz
+pedone/lime.extxyz
+pedone/Na2O.extxyz
+pedone/Li2O.extxyz
+pedone/K2O.extxyz
+pedone/glass.extxyz

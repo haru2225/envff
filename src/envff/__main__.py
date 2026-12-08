@@ -52,8 +52,8 @@ def cmd_info(a):
     if lib.types:
         print(f"types        {len(lib.types)}: {' '.join(sorted(lib.types))}")
         print(f"terms        {len(lib.bonds)} bonds, {len(lib.angles)} angles, {len(lib.dihedrals)} dihedrals, "
-              f"{len(lib.impropers)} impropers")
-    for sec in ("soap", "lammps"):
+              f"{len(lib.impropers)} impropers" + (f", {len(lib.pairs)} pair rows" if getattr(lib, "pairs", None) else ""))
+    for sec in ("soap", "lammps", "fragments"):
         d = getattr(lib, sec)
         if d:
             print(f"[{sec}]".ljust(13) + "  ".join(f"{k}={v}" for k, v in d.items()))
@@ -103,7 +103,8 @@ def parser():
     s.add_argument("library", help="name (envff list) or path of a library .txt file")
     s.add_argument("structure", help="any structure file ASE reads (cif, xyz, extxyz, pdb, POSCAR, ...) or a LAMMPS data file")
     s.add_argument("-o", "--out", help="output folder (default: <structure>_envff)")
-    s.add_argument("--cutoff", type=float, help="pair cutoff, A (default: that of the library)")
+    s.add_argument("--cutoff", type=float, help="pair cutoff, A (default: that of the library; with a hybrid "
+                   "pair_style, only that of coul/long)")
     s.add_argument("--kspace", help="e.g. 'pppm 1.0e-5', 'ewald 1.0e-6', none (default: that of the library)")
     s.add_argument("--boundary", default="p p p", help="LAMMPS boundary (default 'p p p')")
     s.add_argument("--no-strict", action="store_true", help="write the force field even when atoms are not in the library "

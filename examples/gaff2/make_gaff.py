@@ -29,6 +29,13 @@ frcmod = collections.defaultdict(dict)
 
 def retype(src, dst):
     mols, xyz, box, t2, _, smiles = P.load(src)
+    meta = json.load(open(src[:-7] + ".json"))
+    if meta.get("network"):                     # a periodic network: the types of its capped fragments (epoxy.py)
+        import epoxy
+        el, bonds, xyz, box, res, t2, _ = epoxy.load_network(src)
+        types, charges, diff = epoxy.save_network(dst, el, bonds, xyz, box, res, comment=meta.get("comment", ""))
+        changed.update(f"{a}->{b}" for a, b in zip(t2, types) if a != b)
+        return mols, xyz, types, charges
     types, charges, off = [], [], 0
     for el, bonds in mols:
         key = (" ".join(el), tuple(bonds))
