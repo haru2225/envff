@@ -2,7 +2,7 @@
 
 envff is a Python package that turns a structure file into a force field for LAMMPS. It assigns a force-field type and a charge to every atom. It does this by comparing each atom's local environment, as a descriptor, with reference structures whose types and charges are known. It then writes the LAMMPS data and settings files. The method does not depend on the descriptor; this version uses SOAP.
 
-envff was called soapff up to version 1.0.1 (tags `v1.0.0`, `v1.0.1`). Version 2.0.0 renames the package (`import envff`, the command `envff`, `$ENVFF_CACHE`, `$ENVFF_LIBRARY_PATH`, `~/.envff/libraries`); the typing code is that of 1.0.1. Files written before the rename (the `report.json`, `system.settings`, logs and inputs stored in the examples) carry the old name.
+envff was called soapff up to soapff 1.0.1 (tags `soapff-v1.0.0`, `soapff-v1.0.1`). envff 1.0.0 renames the package (`import envff`, the command `envff`, `$ENVFF_CACHE`, `$ENVFF_LIBRARY_PATH`, `~/.envff/libraries`); the typing code is that of soapff 1.0.1. envff 1.0.0 was first published as version 2.0.0 (commit 0f1df04, 2026-11-24) and renumbered on 2026-12-11; only the version number changed. Files written before the rename (the `report.json`, `system.settings`, logs and inputs stored in the examples) carry the old name.
 
 envff stops there. The simulation itself (minimisation, NVT, NPT, output, analysis) is written in LAMMPS, for example with the LAMMPS Python module:
 
