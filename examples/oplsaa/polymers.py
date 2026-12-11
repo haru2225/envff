@@ -30,7 +30,7 @@ POLYMERS = {
     "PVA":  "atactic poly(vinyl alcohol)",
     "PAN":  "atactic polyacrylonitrile",
     "PTFE": "polytetrafluoroethylene",
-    # added in envff 2.1: 8 polymers that Foyer's oplsaa.xml types fully (every atom, bond, angle and dihedral, and a
+    # added in envff 1.1: 8 polymers that Foyer's oplsaa.xml types fully (every atom, bond, angle and dihedral, and a
     # whole-number charge).  Five more that Foyer types fully were tried and left out (README.md)
     "P1B":  "atactic poly(1-butene)",
     "PEA":  "atactic poly(ethyl acrylate)",

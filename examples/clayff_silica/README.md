@@ -124,7 +124,7 @@ The PVA chain of the OPLS-AA tests (`examples/oplsaa/test/chain_PVA.extxyz`: 20 
 
 envff tells the silanols of the silica (`oh`, `ho`) from the alcohol groups of PVA (`opls_154`, `opls_155`). The written force field minimises in LAMMPS, and both stages stop at the energy tolerance. All 5 MD frames stop on 2 atoms, at the same site of `glass_2_a` as in water (O759, O831, and in frame 5 a Si with three O). The other atoms of each frame are typed right.
 
-### The tests of clayff 2.1.0, again (`run.py recheck`)
+### The tests of clayff 1.1.0, again (`run.py recheck`)
 
 The tests of the earlier `clayff` that are quick to run were typed again with the silica references. Their results did not change, except that quartz and cristobalite are now closer to a reference:
 

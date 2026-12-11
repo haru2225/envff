@@ -1,6 +1,6 @@
 # Oxides and silicates: BKS, Pedone and Matsui–Akaogi (`bks`, `pedone`, `matsui_akaogi`)
 
-Three libraries of ionic force fields, added in envff 2.2:
+Three libraries of ionic force fields, added in envff 1.2:
 
 | Library | Force field | Elements | `pair_style` (units real) |
 |---|---|---|---|
@@ -15,7 +15,7 @@ In these force fields every atom of an element has the same type and charge, so 
 - it stops the build when the structure has an element that the library does not have;
 - it writes the pair terms from the new `[pairs]` section.
 
-The pairs of these force fields are not mixed from per-type ε and σ. Each pair of elements has its own Buckingham or Morse term, or none. Before 2.2, a library could only give LJ per type, so these force fields could not be written.
+The pairs of these force fields are not mixed from per-type ε and σ. Each pair of elements has its own Buckingham or Morse term, or none. Before 1.2, a library could only give LJ per type, so these force fields could not be written.
 
 ## `[pairs]`
 
@@ -30,7 +30,7 @@ Si O   mie/cut  0.1528801968 1.313635 30 6
 O  O   mie/cut  0.05186813952 1.779239 30 6
 ```
 
-A library without `[pairs]` writes the same files as before; the bundled libraries of 2.1 write the same `system.data` and `system.settings` byte for byte. With a hybrid `pair_style`, `cutoff=` (`--cutoff`) changes only the cutoff of `coul/long`; the other substyles keep those of the model.
+A library without `[pairs]` writes the same files as before; the bundled libraries of 1.1 write the same `system.data` and `system.settings` byte for byte. With a hybrid `pair_style`, `cutoff=` (`--cutoff`) changes only the cutoff of `coul/long`; the other substyles keep those of the model.
 
 ## Parameters and their sources
 

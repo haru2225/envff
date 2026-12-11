@@ -1,6 +1,6 @@
 # Polymers with OPLS-AA (`oplsaa`)
 
-The library `oplsaa` assigns OPLS-AA types and charges (Jorgensen, Maxwell, Tirado-Rives, J. Am. Chem. Soc. 118, 11225 (1996)) from the SOAP of each atom alone. It uses no SMARTS and no bond orders. Its parameters come from Foyer's `oplsaa.xml` (Foyer 1.3.0). Its 152 reference structures are oligomers of 19 polymers, typed by Foyer. Eight of the polymers were added in envff 2.1.
+The library `oplsaa` assigns OPLS-AA types and charges (Jorgensen, Maxwell, Tirado-Rives, J. Am. Chem. Soc. 118, 11225 (1996)) from the SOAP of each atom alone. It uses no SMARTS and no bond orders. Its parameters come from Foyer's `oplsaa.xml` (Foyer 1.3.0). Its 152 reference structures are oligomers of 19 polymers, typed by Foyer. Eight of the polymers were added in envff 1.1.
 
 This folder makes the library and tests it in four ways:
 - the types and charges against Foyer;
@@ -19,7 +19,7 @@ The polymers are listed in `polymers.POLYMERS`:
 - poly(ε-caprolactone) (PCL), with an acetyl end and a methyl ester end;
 - PTFE, and poly(vinylidene fluoride) (PVDF) with CH3 ends.
 
-P1B, POM, PEA, PBA, PEMA, PBMA, PCL and PVDF were added in envff 2.1. Five more polymers were tried then and left out (see [Polymers left out](#polymers-left-out)).
+P1B, POM, PEA, PBA, PEMA, PBMA, PCL and PVDF were added in envff 1.1. Five more polymers were tried then and left out (see [Polymers left out](#polymers-left-out)).
 
 ## Files
 
@@ -90,7 +90,7 @@ Each reference carries Foyer's bonds as well as its types and charges (the per-a
 | C–F | 1.425 | 2.110 | 1.77 |
 | H–O | 1.021 | 1.761 | 1.25, by hand (halfway: 1.39) |
 
-The longest bonds are those of the 413 K MD frames of the references. The bond lengths were set halfway with the references of the first 11 polymers (envff 2.0). They were kept when the 8 polymers were added, as they still lie between the two distances of all 19. H–O is set by hand because of hydrogen bonds. In MD at 300 K, an H comes to 1.43–1.50 Å from an O it is not bonded to: 1.50 Å for PVA in TIP3P water, 1.43 Å for clay with flexible SPC water. Meanwhile O–H bonds stretch to 1.12 Å. 1.25 Å lies between the two. The tip3p and spce libraries use the same value.
+The longest bonds are those of the 413 K MD frames of the references. The bond lengths were set halfway with the references of the first 11 polymers (envff 1.0). They were kept when the 8 polymers were added, as they still lie between the two distances of all 19. H–O is set by hand because of hydrogen bonds. In MD at 300 K, an H comes to 1.43–1.50 Å from an O it is not bonded to: 1.50 Å for PVA in TIP3P water, 1.43 Å for clay with flexible SPC water. Meanwhile O–H bonds stretch to 1.12 Å. 1.25 Å lies between the two. The tip3p and spce libraries use the same value.
 
 Types and charges then come in two steps:
 1. The bonds: two atoms closer than the bond length of their pair of elements are bonded. A pair never bonded in the references (H–H, O–O) is never bonded.
@@ -110,7 +110,7 @@ None of these structures is a reference.
 | 5 random copolymers: ethylene–propylene, MMA–MA, ethylene–1-butene, EA–BA and MMA–BMA | 218–374 | 0 | 0 | 0.982–0.994 |
 | 8 amorphous cells: PE, PP, PIB, PEO, PMMA, PVDF, PCL and PEMA, periodic | 1,192–2,892 | 0 | 0 | 0.974–0.995 |
 
-In total, the 70 structures hold 31,077 atoms, and every one gets Foyer's type and charge. The bonds made from the bond lengths are Foyer's bonds in all 70 structures. The 40 structures of envff 2.0 are among them: with the 8 new polymers among the references, none of their types or terms changed.
+In total, the 70 structures hold 31,077 atoms, and every one gets Foyer's type and charge. The bonds made from the bond lengths are Foyer's bonds in all 70 structures. The 40 structures of envff 1.0 are among them: with the 8 new polymers among the references, none of their types or terms changed.
 
 Foyer's `oplsaa.xml` has no parameters for the PB and PI backbone dihedrals CM–CT–CT–CM and HC–CM–CT–CT. Like Foyer, envff leaves them out and reports them in `report.json`.
 
@@ -124,11 +124,11 @@ envff stops (`TypingError`) in four cases:
 
 None of the tests here stopped. The charge and bond checks do not see a confusion of two types with the same charge and the same bonded atoms. opls_185 and opls_469 are both +0.03 e and bonded to one C, with ε 0.03 and 0.015 kcal/mol. None happened with the settings of `oplsaa`; with SOAP depth 3, 115 H were typed so (see Depth below).
 
-How near is the next answer? For every atom, the margin is the similarity of the nearest row minus that of the nearest row with another type or charge. The smallest margin in the 70 structures is 0.0010, an H of the 413 K PVA chain. It was the same with the 11 polymers of envff 2.0.
+How near is the next answer? For every atom, the margin is the similarity of the nearest row minus that of the nearest row with another type or charge. The smallest margin in the 70 structures is 0.0010, an H of the 413 K PVA chain. It was the same with the 11 polymers of envff 1.0.
 
 ### Polymers left out
 
-Foyer's `oplsaa.xml` types five more polymers fully: poly(vinyl methyl ether) (PVME), poly(acrylic acid) (PAA), polyacrylamide (PAM), poly(propylene oxide) (PPO) and poly(tetramethylene oxide) (PTMO). They were tried in envff 2.1 and left out. With them among the references, 17 of the 87 test structures went wrong. In each case, two types of H differ only in an atom three or four bonds away, and the SOAP of the atoms within 4 bonds did not always tell them apart.
+Foyer's `oplsaa.xml` types five more polymers fully: poly(vinyl methyl ether) (PVME), poly(acrylic acid) (PAA), polyacrylamide (PAM), poly(propylene oxide) (PPO) and poly(tetramethylene oxide) (PTMO). They were tried in envff 1.1 and left out. With them among the references, 17 of the 87 test structures went wrong. In each case, two types of H differ only in an atom three or four bonds away, and the SOAP of the atoms within 4 bonds did not always tell them apart.
 - **PVME and PVA.** The H on the C bonded to the O is opls_185 in the ether and opls_140 in the alcohol (+0.03 and +0.06 e). Both got mixed up, so the charges were not whole numbers and envff stopped, for PVA as well. PVA is one of the first 11 polymers.
 - **PAA and PAM against the acrylates.** The H on the C next to the C=O is opls_140 in the acid and the amide, but opls_282 in the esters, PMA among them. Both have +0.06 e, so no check sees a mix-up: 1 to 8 H per structure got the wrong type.
 - **PPO and PTMO against PBA, PBMA and PCL.** The H on a C bonded to an ether O is opls_185, and on a C bonded to an ester O, opls_469. Both have +0.03 e. Up to 8 H per structure got the wrong type, and a PPO chain at 600 K stopped.
@@ -142,7 +142,7 @@ Foyer's `oplsaa.xml` does not type other common polymers:
 
 The last group cannot be references: envff stops on a charge that is not a whole number.
 
-In envff 2.2 the polymers added to `gaff2` were tried with Foyer as well (2-mers, `oplsaa.xml` of Foyer 1.3.0). None is typed fully, so `oplsaa` has no new polymer:
+In envff 1.2 the polymers added to `gaff2` were tried with Foyer as well (2-mers, `oplsaa.xml` of Foyer 1.3.0). None is typed fully, so `oplsaa` has no new polymer:
 - cellulose: every atom typed and a whole-number charge, but no parameters for 6 of the 135 proper dihedrals;
 - chitosan: no parameters for 2 of the 93 angles;
 - Kapton polyimide (PMDA–ODA): a charge of −0.725 e for the neutral 2-mer, and 24 of the 234 dihedrals without parameters;
@@ -157,7 +157,7 @@ The junction of a PE-b-PEO block copolymer is in no reference of `oplsaa`. `user
 
 `test_frames.py` types every frame of the NPT MD of the PE, PP and PIB melts at 413 K in LAMMPS (`md_lammps.py`; a frame every 10 ps) from its elements, positions and box alone, and compares with Foyer's types and charges of the start.
 
-With the 88 references of envff 2.0, the 51 frames of a 500 ps run of each melt (424,422 atoms) were all right. Those trajectories were not kept. For the 152 references of envff 2.1, `md_lammps.py` was run again from the same starts, and stopped early on a busy computer:
+With the 88 references of envff 1.0, the 51 frames of a 500 ps run of each melt (424,422 atoms) were all right. Those trajectories were not kept. For the 152 references of envff 1.1, `md_lammps.py` was run again from the same starts, and stopped early on a busy computer:
 
 | Melt | Frames | Atoms typed | Wrong | Frames that stop | Lowest similarity | Lowest margin |
 |---|---|---|---|---|---|---|
@@ -165,8 +165,8 @@ With the 88 references of envff 2.0, the 51 frames of a 500 ps run of each melt 
 | PP (50 units × 6) | 9 (0–80 ps) | 24,408 | 0 | 0 | 0.983 | 0.0080 |
 | PIB (40 units × 6) | 7 (0–60 ps) | 20,244 | 0 | 0 | 0.992 | 0.0126 |
 
-The bonds come from the bond lengths (C–C 1.99 Å, C–H 1.51 Å). In every frame they are Foyer's bonds of the start (`frames_with_bonds_differing`: 0). The longest C–H bond in these frames is 1.24 Å, and the longest C–C bond 1.72 Å, well below 1.51 and 1.99 Å (in the 500 ps runs of envff 2.0, C–H bonds came to 1.26 Å).
+The bonds come from the bond lengths (C–C 1.99 Å, C–H 1.51 Å). In every frame they are Foyer's bonds of the start (`frames_with_bonds_differing`: 0). The longest C–H bond in these frames is 1.24 Å, and the longest C–C bond 1.72 Å, well below 1.51 and 1.99 Å (in the 500 ps runs of envff 1.0, C–H bonds came to 1.26 Å).
 
 ### Depth (`results/depth.json`)
 
-The SOAP of step 2 is computed on the atoms within 4 bonds. With 3 bonds (the other settings of `oplsaa`), 115 H are mistyped, in the PEO, POM, PMA, PMMA and PCL structures and the MMA–MA and MMA–BMA copolymers: the H of an ester O–CH3 or O–CH2 (opls_469) and the H on a C bonded to an ether O (opls_185) are exchanged. Both have +0.03 e, so the charges stay right and envff does not stop. What tells them apart is the carbonyl O, four bonds from the H. With 4 bonds every atom of the 70 structures is right (`depth.py`; the 115 H are in 16 of the 70 structures, and none stops). With the 11 polymers of envff 2.0, depth 3 mistyped 87 H in 11 of 40 structures.
+The SOAP of step 2 is computed on the atoms within 4 bonds. With 3 bonds (the other settings of `oplsaa`), 115 H are mistyped, in the PEO, POM, PMA, PMMA and PCL structures and the MMA–MA and MMA–BMA copolymers: the H of an ester O–CH3 or O–CH2 (opls_469) and the H on a C bonded to an ether O (opls_185) are exchanged. Both have +0.03 e, so the charges stay right and envff does not stop. What tells them apart is the carbonyl O, four bonds from the H. With 4 bonds every atom of the 70 structures is right (`depth.py`; the 115 H are in 16 of the 70 structures, and none stops). With the 11 polymers of envff 1.0, depth 3 mistyped 87 H in 11 of 40 structures.

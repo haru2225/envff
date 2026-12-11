@@ -12,7 +12,7 @@ depth = 12
 
 The molecules are cut at the bonds between atoms of types C and N, where both sides keep at least two heavy atoms and the bond is not in a ring. These are the peptide bonds (and the bonds to the ACE and NME caps); the side-chain amide C–N of Asn and Gln is not cut. Each fragment is then a residue. An atom takes the type and charge of the reference atom whose fragment is the same: the same number of atoms of each type at each bond distance, counted from the atom inside its fragment, up to 12 bonds. This does not depend on the conformation. A residue that no reference has stops the build, and the error names the atoms.
 
-A library without `[fragments]` is typed as before, and writes the same files as envff 2.1.0.
+A library without `[fragments]` is typed as before, and writes the same files as envff 1.1.0.
 
 The types still come from the SOAP first. The fragments are then described with these types, the nearest fragment of the references gives the type and charge, and this is done once more with the new types. Where ff14SB gives two equivalent atoms different charges (CD1 and CD2 of an N-terminal Leu; CD1/CD2 and CE1/CE2 of an N-terminal Phe), both get their mean charge, which changes no molecule's charge. A fragment whose similarity to the nearest reference is below 0.9999 stops the build.
 

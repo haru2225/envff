@@ -36,7 +36,7 @@ POLYMERS = {
     "PET":  "poly(ethylene terephthalate), CH3O- and methyl ester ends",
     "PA6":  "nylon 6, acetyl and N-methyl amide ends",
     "PC":   "bisphenol A polycarbonate, CH3O- and methyl carbonate ends",
-    # added in 2.2.0
+    # added in 1.2.0
     "PAM":  "atactic polyacrylamide",
     "PAA":  "atactic poly(acrylic acid), the acid form",
     "PVP":  "atactic poly(N-vinylpyrrolidone)",
@@ -46,7 +46,7 @@ POLYMERS = {
     "CEL":  "cellulose (beta-1,4-D-glucan), a methyl glycoside end",
     "CHI":  "chitosan (beta-1,4-D-glucosamine, the amine neutral), a methyl glycoside end",
 }
-V210 = list(POLYMERS)[:21]                                                      # the polymers of envff 2.1.0
+V110 = list(POLYMERS)[:21]                                                      # the polymers of envff 1.1.0
 VINYL = {"PP": "C", "PMA": "C(=O)OC", "PVA": "O", "PAN": "C#N",                 # -CH2-CH(R)-
          "PS": "c1ccccc1", "PVC": "Cl", "PVAc": "OC(C)=O", "PAM": "C(N)=O", "PAA": "C(=O)O", "PVP": "N1CCCC1=O"}
 METHACRYLATE = {"PMMA": "C(=O)OC"}                                              # -CH2-C(CH3)(R)-

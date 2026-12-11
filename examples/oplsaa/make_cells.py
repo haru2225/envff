@@ -3,7 +3,7 @@
     python make_cells.py TESTDIR [P ...]       (rdkit, openbabel, foyer, openmm, packmol) -> TESTDIR/cell_<p>.extxyz (+ .json)
 
 Chains of PE (9 x C100), atactic PP (6 x 50 units), PIB (6 x 40), PEO (8 x 20) and atactic PMMA (6 x 15), and, added in
-envff 2.1, PVDF (6 x 40), PCL (8 x 10) and atactic PEMA (6 x 15): every chain built as in make_refs.py (Open Babel,
+envff 1.1, PVDF (6 x 40), PCL (8 x 10) and atactic PEMA (6 x 15): every chain built as in make_refs.py (Open Babel,
 minimised with Foyer's force field), made compact by 15 ps of MD at 600 K in a sphere (polymers.cell), packed by packmol
 with periodic boundaries at 0.25 g/cm3, and the cell minimised with Foyer's force field (PME; the bonds and angles of the
 600 K MD relax, the compact shapes stay).  md_prepare.py compresses the cell to the melt.

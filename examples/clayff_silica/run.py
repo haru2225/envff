@@ -213,7 +213,7 @@ def polymer():
 
 
 def recheck():
-    """the 2.1.0 tests of clayff that are quick to type: ../clayff_minerals crystals and stops, ../clayff/water_md_frames"""
+    """the 1.1.0 tests of clayff that are quick to type: ../clayff_minerals crystals and stops, ../clayff/water_md_frames"""
     sys.path.insert(0, os.path.join(silica.HERE, "..", "clayff_minerals"))
     import minerals
     import importlib.util

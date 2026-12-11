@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "envff"
-version = "2.2.0"
+version = "1.2.0"
 description = "envff: atom types, charges and the LAMMPS force field of any structure from a library of reference structures (a descriptor of the local environment: SOAP) - ClayFF, OPLS-AA, GAFF2, GAFF, TraPPE-UA, AMBER ff14SB, BKS, Pedone, TIP3P, SPC/E, and libraries users write"
 readme = "README.md"
 license = {text = "MIT"}

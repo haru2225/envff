@@ -14,7 +14,7 @@ a PE-b-PEO block copolymer (its junction is in no reference of oplsaa) and a sho
 library.  The amorphous cells are made by make_cells.py.  The minimisation and the MD use Foyer's force field in OpenMM
 (polymers.system).  Open Babel's --gen3d is not deterministic: a new run gives other (equally good) structures.
 
-With polymers P given (e.g. the 8 added in envff 2.1: P1B PEA PBA PEMA PBMA PVDF POM PCL), only their references, their
+With polymers P given (e.g. the 8 added in envff 1.1: P1B PEA PBA PEMA PBMA PVDF POM PCL), only their references, their
 long chains and the copolymers with one of them are made; the [references] lines of the other polymers are kept, so their
 references are not made again.  The seed of the MD of a long chain follows the place of the polymer in polymers.POLYMERS,
 so it does not depend on the polymers given."""
@@ -82,21 +82,21 @@ open(txt, "w").write(lib)
 # ------------------------------------------------------------------ test structures
 chains = {f"chain_{p}": P.chain_smiles(p, 50 if p == "PE" else 20, seed=11) for p in SEL}
 seeds = {f"chain_{p}": k for k, p in enumerate(P.POLYMERS)}
-# random copolymers: name -> (polymers of the units, SMILES).  The first two draw from one generator, as before envff 2.1
+# random copolymers: name -> (polymers of the units, SMILES).  The first two draw from one generator, as before envff 1.1
 rng = np.random.default_rng(5)
 units_EP = list(rng.choice(["PE", "PP"], 30))
 units_MMA_MA = list(rng.choice(["PMMA", "PMA"], 20))
 COPOLYMERS = {
     "copoly_EP": (("PE", "PP"), P.chain_smiles(None, 30, seed=12, units=units_EP)),
     "copoly_MMA_MA": (("PMMA", "PMA"), P.chain_smiles(None, 20, seed=13, units=units_MMA_MA)),
-    # added in envff 2.1
+    # added in envff 1.1
     "copoly_E_1B": (("PE", "P1B"), P.chain_smiles(None, 30, seed=14, units=list(np.random.default_rng(6).choice(["PE", "P1B"], 30)))),
     "copoly_EA_BA": (("PEA", "PBA"), P.chain_smiles(None, 20, seed=15, units=list(np.random.default_rng(7).choice(["PEA", "PBA"], 20)))),
     "copoly_MMA_BMA": (("PMMA", "PBMA"), P.chain_smiles(None, 20, seed=16, units=list(np.random.default_rng(8).choice(["PMMA", "PBMA"], 20)))),
 }
 new_in_21 = set(list(P.POLYMERS)[11:])
 for name, (ps, smi) in COPOLYMERS.items():
-    # all copolymers for a full run; with polymers given, those with one of them (the two of before 2.1 need both)
+    # all copolymers for a full run; with polymers given, those with one of them (the two of before 1.1 need both)
     if set(ps) & set(SEL) and (set(ps) <= set(SEL) or set(ps) & new_in_21):
         chains[name] = smi
 for name, smi in chains.items():

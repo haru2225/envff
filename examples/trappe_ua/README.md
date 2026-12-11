@@ -1,6 +1,6 @@
 # Polyolefins with TraPPE-UA (`trappe_ua`)
 
-The library `trappe_ua` assigns the united-atom types of TraPPE-UA from the SOAP of each site alone (M. G. Martin and J. I. Siepmann, J. Phys. Chem. B 102, 2569 (1998) and 103, 4508 (1999)). A united atom is a carbon with its hydrogens: CH3, CH2, CH or a C with no H. The structure gives each site as a C atom at the position of the carbon, with no H. An all-atom structure with its H removed will do. The parameters come from Foyer's `trappe-ua.xml` (Foyer 1.3.0). The 32 reference structures are oligomers of 4 polymers, typed by Foyer. The library was added in envff 2.1.
+The library `trappe_ua` assigns the united-atom types of TraPPE-UA from the SOAP of each site alone (M. G. Martin and J. I. Siepmann, J. Phys. Chem. B 102, 2569 (1998) and 103, 4508 (1999)). A united atom is a carbon with its hydrogens: CH3, CH2, CH or a C with no H. The structure gives each site as a C atom at the position of the carbon, with no H. An all-atom structure with its H removed will do. The parameters come from Foyer's `trappe-ua.xml` (Foyer 1.3.0). The 32 reference structures are oligomers of 4 polymers, typed by Foyer. The library was added in envff 1.1.
 
 The polymers are listed in `uapolymers.POLYMERS`:
 - PE;

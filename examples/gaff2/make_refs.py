@@ -114,7 +114,7 @@ if EPOXY:
         refs["epoxy"].append(f"{FF}/{name}.extxyz")
         report("ref ", name, q)
 
-# extra references (since 2.2.0), for environments that the oligomers above miss and that the typing test found (it
+# extra references (since 1.2.0), for environments that the oligomers above miss and that the typing test found (it
 # stopped there on a molecule whose charge was not a whole number): an ester turned out of its plane, which Open Babel
 # builds now and then (the long PLA chain of the test has one, with O=C-O-C at 124 degrees), PAM at 600 K, and the OH of
 # cellulose and PVA turned (the cellulose cell).

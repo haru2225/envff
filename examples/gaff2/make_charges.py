@@ -10,9 +10,9 @@ geometry optimisation by sqm, then the charges): two to fit the increments (n an
 cellulose and chitosan; 2 for PEEK, PIM and PU), and a longer one (n + 2) to check them.  Two short random copolymers are
 checked too.  The AM1-BCC charges are kept in am1bcc.json (a molecule that is there is not computed again: sqm takes about
 a minute for 80 atoms).  The increments are fitted in two steps, so that a bond has one increment in every polymer and the
-charges of envff 2.1.0 stay as they were: first those of the 21 polymers of 2.1.0 (polymers.V210), to all their fit
+charges of envff 1.1.0 stay as they were: first those of the 21 polymers of 1.1.0 (polymers.V110), to all their fit
 oligomers at once; then, with these held fixed, the increments of the new pairs of types, to the fit oligomers of the
-polymers added in 2.2.0 and to the monomers and adducts of the epoxy network (epoxy.MODELS).
+polymers added in 1.2.0 and to the monomers and adducts of the epoxy network (epoxy.MODELS).
 For GAFF (--ff=gaff) the AM1-BCC charges of am1bcc.json are used as they are (they do not depend on the GAFF types:
 antechamber gives the atoms their own AM1-BCC types for the bond charge corrections), the same oligomers are typed again
 with antechamber -at gaff (gaff/types.json), and the increments are fitted to the labels of these types."""
@@ -98,8 +98,8 @@ if __name__ == "__main__":
     if left:
         print("not computed yet:", " ".join(left))
         assert not any(todo[n][0] == "fit" for n in left), "the fit needs every fit oligomer"
-    old = {n for n in data if todo[n][0] == "fit" and n.rsplit("_", 1)[0] in P.V210}
-    table = amber.fit_bci([data[n] for n in sorted(old)])                         # the increments of 2.1.0
+    old = {n for n in data if todo[n][0] == "fit" and n.rsplit("_", 1)[0] in P.V110}
+    table = amber.fit_bci([data[n] for n in sorted(old)])                         # the increments of 1.1.0
     table = amber.fit_bci([data[n] for n in sorted(data) if todo[n][0] == "fit" and n not in old], fixed=table)
     json.dump(dict(comment="bond charge increments (e) fitted to the AM1-BCC charges of am1bcc.json (role fit): the charge of "
                            "an atom is the sum of the increments of its bonds, + for the first label of the key, - for the "
